@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-02T06:35:30.077434+00:00",
+ "updated": "2026-12-02T06:40:33.298762+00:00",
  "day_ct": "2026-12-02",
- "items": [],
+ "items": [
+  {
+   "id": "gn:CBMikAFBVV95cUxPblgtc3cxTlZodEdsZDB5cmlXTllQaWFYSU12OXBYNUtpdUpXLUgwb0hOcnlUa1oyWjd2RUlsdGxfajZ2ckh6bzdVbWpiYjZpUURLMXU0alRaTTRnc2lROWwwRDdibDJJYlZLeHkwb0xnbERXSHpoUFJ4NEc0RXAyZ1I5YTdQOFktYlBJUFZaNjk",
+   "co": "Tesla",
+   "tier": "just",
+   "title": "Welcome to Vice City: Tesla Cybercab gets a Miami launch date",
+   "ts": "2026-12-02T06:35:30+00:00",
+   "ts_kind": "published",
+   "src": "Teslarati via Google News",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPblgtc3cxTlZodEdsZDB5cmlXTllQaWFYSU12OXBYNUtpdUpXLUgwb0hOcnlUa1oyWjd2RUlsdGxfajZ2ckh6bzdVbWpiYjZpUURLMXU0alRaTTRnc2lROWwwRDdibDJJYlZLeHkwb0xnbERXSHpoUFJ4NEc0RXAyZ1I5YTdQOFktYlBJUFZaNjk?oc=5",
+   "video": null,
+   "expires": "2026-12-02T09:40:33.298762+00:00"
+  }
+ ],
  "sources": {
   "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
