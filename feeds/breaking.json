@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:53:07.577357+00:00",
+ "updated": "2026-12-02T14:03:35.438760+00:00",
  "day_ct": "2026-12-02",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Investor's Business Daily via Google News",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2hqY2RMNWw0YmNLMnV5R2NkSmhEazR6S2NaSmFoc0FFTzJDci0xZHptcmVFbWdaUzZ3Z29GUGNHWVFjbGJBb2JwT1RSLTNuWEdoUWROUEMwZ05pUU81QXh4MEFKOTY5NkF1WldvY1Q1aFM0VGtISWphWWVEVGRkZENnWGtLV0ktRlE?oc=5",
    "video": null,
-   "expires": "2026-12-02T16:53:07.577357+00:00"
+   "expires": "2026-12-02T17:03:35.438760+00:00"
   }
  ],
  "sources": {
@@ -29,7 +29,7 @@
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
-  "gnews:Neuralink": "fail",
+  "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
