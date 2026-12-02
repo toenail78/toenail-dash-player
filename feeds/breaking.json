@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:20:15.973595+00:00",
+ "updated": "2026-12-02T20:26:38.759314+00:00",
  "day_ct": "2026-12-02",
  "items": [
   {
@@ -14,19 +14,7 @@
     "kind": "youtube",
     "id": "jF0t9DdQr7U"
    },
-   "expires": "2026-12-02T23:20:15.973595+00:00"
-  },
-  {
-   "id": "gn:CBMilwFBVV95cUxNQUk4NlJ0S1RReGltTWRrSmkxLTRxV2lfX2dKTENFYWVoem1QYUNWRlNxZTk4c0s1eXhabnFLOG5uTDBDam1FcUNFd29id2xfUnctNHFqT0dYVzZRTnBLc0JMd2Fja2JEWk9tZFU1dGhrOS1UYU1ZYjd3Q1FkUFhOenRacEtUeWNZb3Q3MEJMblhSZmpGWHNZ",
-   "co": "SpaceX",
-   "tier": "today",
-   "title": "Nvidia and SpaceX Will Launch a Vera Rubin Into Orbit in 2027. Nomura Already Calls SpaceX Its Largest Customer",
-   "ts": "2026-12-02T14:05:37+00:00",
-   "ts_kind": "published",
-   "src": "Yahoo Finance via Google News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQUk4NlJ0S1RReGltTWRrSmkxLTRxV2lfX2dKTENFYWVoem1QYUNWRlNxZTk4c0s1eXhabnFLOG5uTDBDam1FcUNFd29id2xfUnctNHFqT0dYVzZRTnBLc0JMd2Fja2JEWk9tZFU1dGhrOS1UYU1ZYjd3Q1FkUFhOenRacEtUeWNZb3Q3MEJMblhSZmpGWHNZ?oc=5",
-   "video": null,
-   "expires": "2026-12-02T23:20:15.973595+00:00"
+   "expires": "2026-12-02T23:26:38.759314+00:00"
   }
  ],
  "sources": {
@@ -39,9 +27,9 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "fail",
-  "gnews:SpaceX": "ok",
+  "gnews:SpaceX": "fail",
   "gnews:Starlink": "fail",
-  "gnews:xAI": "ok",
+  "gnews:xAI": "fail",
   "gnews:X": "ok",
   "gnews:Neuralink": "fail",
   "gnews:Boring Co": "ok",
