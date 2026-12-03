@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-03T07:03:45.381444+00:00",
+ "updated": "2026-12-03T12:34:39.391476+00:00",
  "day_ct": "2026-12-03",
- "items": [],
+ "items": [
+  {
+   "id": "gn:CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c",
+   "co": "Tesla",
+   "tier": "today",
+   "title": "Tesla Finally Breaks Its 13-Month Sales Losing Streak in Europe",
+   "ts": "2026-12-03T10:26:35+00:00",
+   "ts_kind": "published",
+   "src": "InsideEVs via Google News",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
+   "video": null,
+   "expires": "2026-12-03T15:34:39.391476+00:00"
+  }
+ ],
  "sources": {
   "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
