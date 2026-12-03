@@ -1,20 +1,7 @@
 {
- "updated": "2026-12-03T06:32:55.146279+00:00",
+ "updated": "2026-12-03T06:43:00.204779+00:00",
  "day_ct": "2026-12-03",
- "items": [
-  {
-   "id": "gn:CBMijAFBVV95cUxQcWZKYnRPQllWTXRaakdXaXMzVWxJbWlwZHM3cGFtcnV6TVFTby10QnNIUlhDdnY3alNZQ2IxV1c1ano5TlltbjlKZzNqaXRta2dOWWZBLVlQT09mTkRrSUk0djkwOFlkcnczX2wwQVdncWRFU3p6Umg1X21ESXJaU2p3RGlMZlhqVmx2Uw",
-   "co": "SpaceX",
-   "tier": "just",
-   "title": "Elon Musk says SpaceX will make another Starship process autonomous",
-   "ts": "2026-12-03T05:59:03+00:00",
-   "ts_kind": "published",
-   "src": "Teslarati via Google News",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcWZKYnRPQllWTXRaakdXaXMzVWxJbWlwZHM3cGFtcnV6TVFTby10QnNIUlhDdnY3alNZQ2IxV1c1ano5TlltbjlKZzNqaXRta2dOWWZBLVlQT09mTkRrSUk0djkwOFlkcnczX2wwQVdncWRFU3p6Umg1X21ESXJaU2p3RGlMZlhqVmx2Uw?oc=5",
-   "video": null,
-   "expires": "2026-12-03T09:32:55.146279+00:00"
-  }
- ],
+ "items": [],
  "sources": {
   "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
