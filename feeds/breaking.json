@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:13:48.427646+00:00",
+ "updated": "2026-12-03T15:18:52.183565+00:00",
  "day_ct": "2026-12-03",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEdZcUZ0LXMwVm5DaEp5R3J3V05fZndyTFJnU2FHWnpLSExmbzh1bzRYd1M3UFE0UUtSeGt0MTRjS0czem9EbC1wVzhuQkRjbTFrb0t4RlA4Y2Iwenc4ckNBMVB4cmZLdFdOUGFDQ2JkNHlXcVg2NmFKVDYzQmsyODhUT3lvdHZ0YWVZdExMVHNGYlZEWmNYRlVHb1JvNFMyNXRJ?oc=5",
    "video": null,
-   "expires": "2026-12-03T18:13:48.427646+00:00"
+   "expires": "2026-12-03T18:18:52.183565+00:00"
   },
   {
    "id": "gn:CBMiygFBVV95cUxNYUkyNXU2X3VyZlhGeGMwdVU5cUcxenRMMlZIcFRrcklxczJlZ1Q2MUpVSjVKSXlUdU55VUpWaVZ3NTl4cVdUMGVkcWlsWlBOQXV3dTZOczJOcWRHX3ZFU2pMVF9VU092NExueEF6MFRuVHplVzdVWWJHYUJLblJHUUZseXEybDM4MS1MRWpZQXBLSERSWFZYNnZTWlo1R3BkcmlpS3A2MVJoclBvalZXTVJtb0hnTGxwdjZvTXpvUFVmRGktODJRRjBR",
@@ -24,19 +24,19 @@
    "src": "Reuters via Google News",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYUkyNXU2X3VyZlhGeGMwdVU5cUcxenRMMlZIcFRrcklxczJlZ1Q2MUpVSjVKSXlUdU55VUpWaVZ3NTl4cVdUMGVkcWlsWlBOQXV3dTZOczJOcWRHX3ZFU2pMVF9VU092NExueEF6MFRuVHplVzdVWWJHYUJLblJHUUZseXEybDM4MS1MRWpZQXBLSERSWFZYNnZTWlo1R3BkcmlpS3A2MVJoclBvalZXTVJtb0hnTGxwdjZvTXpvUFVmRGktODJRRjBR?oc=5",
    "video": null,
-   "expires": "2026-12-03T18:13:48.427646+00:00"
+   "expires": "2026-12-03T18:18:52.183565+00:00"
   },
   {
-   "id": "gn:CBMifEFVX3lxTE43ZFpIZy16dnlBMDZNRGpkNmtKYnQzTXAtdUF2Vmo0X0pUZjFwMzVIVmxaeDZhbmE3S2lwc1pubGVVQUtxQnl4OGFaLVdkcmx6WE1CbkVJSmtZYTNXaEZ2eExQNE0wN0RwUkY0aHZSZW50UHFpZnlLelc2Yks",
+   "id": "gn:CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c",
    "co": "Tesla",
    "tier": "today",
-   "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
-   "ts": "2026-12-03T06:46:09+00:00",
+   "title": "Tesla Finally Breaks Its 13-Month Sales Losing Streak in Europe",
+   "ts": "2026-12-03T10:26:35+00:00",
    "ts_kind": "published",
-   "src": "Teslarati via Google News",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43ZFpIZy16dnlBMDZNRGpkNmtKYnQzTXAtdUF2Vmo0X0pUZjFwMzVIVmxaeDZhbmE3S2lwc1pubGVVQUtxQnl4OGFaLVdkcmx6WE1CbkVJSmtZYTNXaEZ2eExQNE0wN0RwUkY0aHZSZW50UHFpZnlLelc2Yks?oc=5",
+   "src": "InsideEVs via Google News",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
    "video": null,
-   "expires": "2026-12-03T18:13:48.427646+00:00"
+   "expires": "2026-12-03T18:18:52.183565+00:00"
   }
  ],
  "sources": {
@@ -54,7 +54,7 @@
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "fail",
+  "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
