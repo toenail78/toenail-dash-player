@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:41:36.639535+00:00",
+ "updated": "2026-12-03T03:51:42.204506+00:00",
  "day_ct": "2026-12-02",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Investor's Business Daily via Google News",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2hqY2RMNWw0YmNLMnV5R2NkSmhEazR6S2NaSmFoc0FFTzJDci0xZHptcmVFbWdaUzZ3Z29GUGNHWVFjbGJBb2JwT1RSLTNuWEdoUWROUEMwZ05pUU81QXh4MEFKOTY5NkF1WldvY1Q1aFM0VGtISWphWWVEVGRkZENnWGtLV0ktRlE?oc=5",
    "video": null,
-   "expires": "2026-12-03T06:41:36.639535+00:00"
+   "expires": "2026-12-03T06:51:42.204506+00:00"
   },
   {
    "id": "yt:jF0t9DdQr7U",
@@ -26,19 +26,7 @@
     "kind": "youtube",
     "id": "jF0t9DdQr7U"
    },
-   "expires": "2026-12-03T06:41:36.639535+00:00"
-  },
-  {
-   "id": "gn:CBMiVEFVX3lxTE5hM25SdXlZS1QxTGpqeC1nenNWS3Flem9kNnBvUHFpbk9ORU1SdElpVWl1ZTctSHFWbDBGazJZQlI2VEtvS3RoelJkSmJNSWNvdUZuMQ",
-   "co": "SpaceX",
-   "tier": "today",
-   "title": "Without SpaceX, China becomes 'leader at launch' | Inside ETFs",
-   "ts": "2026-12-02T15:12:22+00:00",
-   "ts_kind": "published",
-   "src": "Reuters via Google News",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hM25SdXlZS1QxTGpqeC1nenNWS3Flem9kNnBvUHFpbk9ORU1SdElpVWl1ZTctSHFWbDBGazJZQlI2VEtvS3RoelJkSmJNSWNvdUZuMQ?oc=5",
-   "video": null,
-   "expires": "2026-12-03T06:41:36.639535+00:00"
+   "expires": "2026-12-03T06:51:42.204506+00:00"
   }
  ],
  "sources": {
@@ -51,12 +39,12 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
-  "gnews:SpaceX": "ok",
+  "gnews:SpaceX": "fail",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "fail",
+  "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
