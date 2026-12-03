@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:40:42.491928+00:00",
+ "updated": "2026-12-03T12:45:45.180775+00:00",
  "day_ct": "2026-12-03",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
    "video": null,
-   "expires": "2026-12-03T15:40:42.491928+00:00"
+   "expires": "2026-12-03T15:45:45.180775+00:00"
   }
  ],
  "sources": {
@@ -28,9 +28,9 @@
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
-  "gnews:X": "ok",
+  "gnews:X": "fail",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "ok",
+  "gnews:Boring Co": "fail",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
