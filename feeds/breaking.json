@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:40:13.806748+00:00",
+ "updated": "2026-12-03T14:45:47.292461+00:00",
  "day_ct": "2026-12-03",
  "items": [
   {
@@ -12,19 +12,19 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEdZcUZ0LXMwVm5DaEp5R3J3V05fZndyTFJnU2FHWnpLSExmbzh1bzRYd1M3UFE0UUtSeGt0MTRjS0czem9EbC1wVzhuQkRjbTFrb0t4RlA4Y2Iwenc4ckNBMVB4cmZLdFdOUGFDQ2JkNHlXcVg2NmFKVDYzQmsyODhUT3lvdHZ0YWVZdExMVHNGYlZEWmNYRlVHb1JvNFMyNXRJ?oc=5",
    "video": null,
-   "expires": "2026-12-03T17:40:13.806748+00:00"
+   "expires": "2026-12-03T17:45:47.292461+00:00"
   },
   {
-   "id": "gn:CBMifEFVX3lxTE43ZFpIZy16dnlBMDZNRGpkNmtKYnQzTXAtdUF2Vmo0X0pUZjFwMzVIVmxaeDZhbmE3S2lwc1pubGVVQUtxQnl4OGFaLVdkcmx6WE1CbkVJSmtZYTNXaEZ2eExQNE0wN0RwUkY0aHZSZW50UHFpZnlLelc2Yks",
-   "co": "Tesla",
-   "tier": "today",
-   "title": "Tesla FSD could let you pick your parking spot as soon as this weekend",
-   "ts": "2026-12-03T06:46:09+00:00",
+   "id": "gn:CBMiygFBVV95cUxNYUkyNXU2X3VyZlhGeGMwdVU5cUcxenRMMlZIcFRrcklxczJlZ1Q2MUpVSjVKSXlUdU55VUpWaVZ3NTl4cVdUMGVkcWlsWlBOQXV3dTZOczJOcWRHX3ZFU2pMVF9VU092NExueEF6MFRuVHplVzdVWWJHYUJLblJHUUZseXEybDM4MS1MRWpZQXBLSERSWFZYNnZTWlo1R3BkcmlpS3A2MVJoclBvalZXTVJtb0hnTGxwdjZvTXpvUFVmRGktODJRRjBR",
+   "co": "Starlink",
+   "tier": "just",
+   "title": "Russia expands its answer to Elon Musk's Starlink with new satellite launch",
+   "ts": "2026-12-03T13:10:13+00:00",
    "ts_kind": "published",
-   "src": "Teslarati via Google News",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE43ZFpIZy16dnlBMDZNRGpkNmtKYnQzTXAtdUF2Vmo0X0pUZjFwMzVIVmxaeDZhbmE3S2lwc1pubGVVQUtxQnl4OGFaLVdkcmx6WE1CbkVJSmtZYTNXaEZ2eExQNE0wN0RwUkY0aHZSZW50UHFpZnlLelc2Yks?oc=5",
+   "src": "Reuters via Google News",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYUkyNXU2X3VyZlhGeGMwdVU5cUcxenRMMlZIcFRrcklxczJlZ1Q2MUpVSjVKSXlUdU55VUpWaVZ3NTl4cVdUMGVkcWlsWlBOQXV3dTZOczJOcWRHX3ZFU2pMVF9VU092NExueEF6MFRuVHplVzdVWWJHYUJLblJHUUZseXEybDM4MS1MRWpZQXBLSERSWFZYNnZTWlo1R3BkcmlpS3A2MVJoclBvalZXTVJtb0hnTGxwdjZvTXpvUFVmRGktODJRRjBR?oc=5",
    "video": null,
-   "expires": "2026-12-03T17:40:13.806748+00:00"
+   "expires": "2026-12-03T17:45:47.292461+00:00"
   }
  ],
  "sources": {
@@ -36,13 +36,13 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "ok",
+  "gnews:Tesla": "fail",
   "gnews:SpaceX": "ok",
-  "gnews:Starlink": "fail",
+  "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
-  "gnews:X": "fail",
+  "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "ok",
+  "gnews:Boring Co": "fail",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
