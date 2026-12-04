@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T19:09:58.054866+00:00",
+ "updated": "2026-12-04T19:20:04.323184+00:00",
  "day_ct": "2026-12-04",
  "items": [
   {
    "id": "ll2:8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
    "co": "SpaceX",
    "tier": "today",
-   "label": null,
+   "label": "SUCCESS",
    "title": "Falcon 9 Block 5 | CHORUS",
    "ts": "2026-12-04T12:55:00+00:00",
    "ts_kind": "net",
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "jH1r8hpNY78"
    },
-   "expires": "2026-12-04T22:09:58.054866+00:00"
+   "expires": "2026-12-04T22:20:04.323184+00:00"
   }
  ],
  "sources": {
@@ -26,7 +26,7 @@
   "yt_live:Tesla": "ok",
   "yt_rss:Neuralink": "ok",
   "yt_live:Neuralink": "ok",
-  "ll2": "stale",
+  "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
