@@ -1,38 +1,50 @@
 {
- "updated": "2026-12-04T12:33:44.043729+00:00",
+ "updated": "2026-12-04T12:44:30.905292+00:00",
  "day_ct": "2026-12-04",
  "items": [
+  {
+   "id": "ll2:8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
+   "co": "SpaceX",
+   "tier": "live",
+   "label": null,
+   "title": "Falcon 9 Block 5 | CHORUS",
+   "ts": "2026-12-04T12:55:00+00:00",
+   "ts_kind": "net",
+   "src": "Launch Library 2",
+   "url": "https://www.youtube.com/watch?v=O6nvg7We-Kg",
+   "video": {
+    "kind": "youtube",
+    "id": "O6nvg7We-Kg"
+   },
+   "expires": "2026-12-04T13:14:30.905292+00:00"
+  },
+  {
+   "id": "gn:CBMioAFBVV95cUxOdWdFVEZtQ3psUVRxOGJNNlNWUXp3T2hYTm9Yc2VKVXh4cDVfc1p1eXlIVmtVbWQ1a2NGVjV6LUxoVnFmTW4xY3pjaGpVb2JsdXBfRUVkZF92bDRVUlUxdllzbnNKbjdYSTk0T3d1WHBobEM1OC1OMGxwN2NRcGlsdWdGYVpGTk52LXBpcnR2dWYzNjQtVVZkM3gtLXdqemxv",
+   "co": "Tesla",
+   "tier": "just",
+   "title": "Elon Musk says 'we\u2019ll see' about the Cybertruck\u2019s future as Tesla shareholders push to save it",
+   "ts": "2026-12-04T11:32:00+00:00",
+   "ts_kind": "published",
+   "src": "Business Insider via Google News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdWdFVEZtQ3psUVRxOGJNNlNWUXp3T2hYTm9Yc2VKVXh4cDVfc1p1eXlIVmtVbWQ1a2NGVjV6LUxoVnFmTW4xY3pjaGpVb2JsdXBfRUVkZF92bDRVUlUxdllzbnNKbjdYSTk0T3d1WHBobEM1OC1OMGxwN2NRcGlsdWdGYVpGTk52LXBpcnR2dWYzNjQtVVZkM3gtLXdqemxv?oc=5",
+   "video": null,
+   "expires": "2026-12-04T15:44:30.905292+00:00"
+  },
   {
    "id": "ll2:5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
    "co": "SpaceX",
    "tier": "today",
    "label": "UPCOMING TODAY",
    "title": "Falcon 9 Block 5 | NROL-132",
-   "ts": "2026-12-04T20:02:00+00:00",
+   "ts": "2026-12-04T20:17:56+00:00",
    "ts_kind": "net",
    "src": "Launch Library 2",
-   "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk",
+   "url": "https://www.youtube.com/watch?v=ojZZHkUU55g",
    "video": {
-    "kind": "x",
-    "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
+    "kind": "youtube",
+    "id": "ojZZHkUU55g"
    },
-   "expires": "2026-12-04T15:33:44.043729+00:00"
-  },
-  {
-   "id": "ll2:8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-   "co": "SpaceX",
-   "tier": "today",
-   "label": "UPCOMING TODAY",
-   "title": "Falcon 9 Block 5 | CHORUS",
-   "ts": "2026-12-04T12:55:00+00:00",
-   "ts_kind": "net",
-   "src": "Launch Library 2",
-   "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM",
-   "video": {
-    "kind": "x",
-    "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
-   },
-   "expires": "2026-12-04T15:33:44.043729+00:00"
+   "expires": "2026-12-04T15:44:30.905292+00:00"
   },
   {
    "id": "gn:CBMilAFBVV95cUxOR1RFTy1XVEpvWGd6NUU4OTkyd1pYaHBzNTNuTnZqcFZkT25XSkFLdGtoNlV6b1BpTDd1eVNXamE0VTFPZ3lBUXdHdWhjdmZadHAteFNCT0YzeUd0dW1ybVNhY2kxNG50N21NUDE2ZlQxUWFBTGVQXzFIbUtzeVlMWWt5UTJHS0UwV2VGV1pGTkh4TGpL",
@@ -44,7 +56,7 @@
    "src": "Teslarati via Google News",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1RFTy1XVEpvWGd6NUU4OTkyd1pYaHBzNTNuTnZqcFZkT25XSkFLdGtoNlV6b1BpTDd1eVNXamE0VTFPZ3lBUXdHdWhjdmZadHAteFNCT0YzeUd0dW1ybVNhY2kxNG50N21NUDE2ZlQxUWFBTGVQXzFIbUtzeVlMWWt5UTJHS0UwV2VGV1pGTkh4TGpL?oc=5",
    "video": null,
-   "expires": "2026-12-04T15:33:44.043729+00:00"
+   "expires": "2026-12-04T15:44:30.905292+00:00"
   }
  ],
  "sources": {
@@ -56,7 +68,7 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
+  "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
