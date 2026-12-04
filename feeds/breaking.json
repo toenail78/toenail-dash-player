@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-04T12:01:59.855647+00:00",
+ "updated": "2026-12-04T12:07:40.268211+00:00",
  "day_ct": "2026-12-04",
  "items": [
+  {
+   "id": "gn:CBMioAFBVV95cUxOdWdFVEZtQ3psUVRxOGJNNlNWUXp3T2hYTm9Yc2VKVXh4cDVfc1p1eXlIVmtVbWQ1a2NGVjV6LUxoVnFmTW4xY3pjaGpVb2JsdXBfRUVkZF92bDRVUlUxdllzbnNKbjdYSTk0T3d1WHBobEM1OC1OMGxwN2NRcGlsdWdGYVpGTk52LXBpcnR2dWYzNjQtVVZkM3gtLXdqemxv",
+   "co": "Tesla",
+   "tier": "just",
+   "title": "Elon Musk says 'we\u2019ll see' about the Cybertruck\u2019s future as Tesla shareholders push to save it",
+   "ts": "2026-12-04T11:32:00+00:00",
+   "ts_kind": "published",
+   "src": "Business Insider via Google News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdWdFVEZtQ3psUVRxOGJNNlNWUXp3T2hYTm9Yc2VKVXh4cDVfc1p1eXlIVmtVbWQ1a2NGVjV6LUxoVnFmTW4xY3pjaGpVb2JsdXBfRUVkZF92bDRVUlUxdllzbnNKbjdYSTk0T3d1WHBobEM1OC1OMGxwN2NRcGlsdWdGYVpGTk52LXBpcnR2dWYzNjQtVVZkM3gtLXdqemxv?oc=5",
+   "video": null,
+   "expires": "2026-12-04T15:07:40.268211+00:00"
+  },
   {
    "id": "ll2:5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
    "co": "SpaceX",
@@ -16,7 +28,7 @@
     "kind": "x",
     "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
    },
-   "expires": "2026-12-04T15:01:59.855647+00:00"
+   "expires": "2026-12-04T15:07:40.268211+00:00"
   },
   {
    "id": "ll2:8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -32,7 +44,7 @@
     "kind": "x",
     "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
    },
-   "expires": "2026-12-04T15:01:59.855647+00:00"
+   "expires": "2026-12-04T15:07:40.268211+00:00"
   },
   {
    "id": "gn:CBMilAFBVV95cUxOR1RFTy1XVEpvWGd6NUU4OTkyd1pYaHBzNTNuTnZqcFZkT25XSkFLdGtoNlV6b1BpTDd1eVNXamE0VTFPZ3lBUXdHdWhjdmZadHAteFNCT0YzeUd0dW1ybVNhY2kxNG50N21NUDE2ZlQxUWFBTGVQXzFIbUtzeVlMWWt5UTJHS0UwV2VGV1pGTkh4TGpL",
@@ -44,22 +56,22 @@
    "src": "Teslarati via Google News",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1RFTy1XVEpvWGd6NUU4OTkyd1pYaHBzNTNuTnZqcFZkT25XSkFLdGtoNlV6b1BpTDd1eVNXamE0VTFPZ3lBUXdHdWhjdmZadHAteFNCT0YzeUd0dW1ybVNhY2kxNG50N21NUDE2ZlQxUWFBTGVQXzFIbUtzeVlMWWt5UTJHS0UwV2VGV1pGTkh4TGpL?oc=5",
    "video": null,
-   "expires": "2026-12-04T15:01:59.855647+00:00"
+   "expires": "2026-12-04T15:07:40.268211+00:00"
   }
  ],
  "sources": {
   "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
   "yt_rss:Tesla": "ok",
-  "yt_live:Tesla": "fail",
+  "yt_live:Tesla": "ok",
   "yt_rss:Neuralink": "ok",
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
+  "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
-  "gnews:Starlink": "fail",
-  "gnews:xAI": "fail",
+  "gnews:Starlink": "ok",
+  "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "fail",
   "gnews:Boring Co": "ok",
