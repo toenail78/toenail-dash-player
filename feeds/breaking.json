@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:05:09.863117+00:00",
+ "updated": "2026-12-04T17:10:13.386151+00:00",
  "day_ct": "2026-12-04",
  "items": [
   {
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "ojZZHkUU55g"
    },
-   "expires": "2026-12-04T20:05:09.863117+00:00"
+   "expires": "2026-12-04T20:10:13.386151+00:00"
   },
   {
    "id": "ll2:8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -32,20 +32,20 @@
     "kind": "youtube",
     "id": "jH1r8hpNY78"
    },
-   "expires": "2026-12-04T20:05:09.863117+00:00"
+   "expires": "2026-12-04T20:10:13.386151+00:00"
   }
  ],
  "sources": {
-  "yt_rss:SpaceX": "fail",
+  "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
   "yt_rss:Tesla": "ok",
   "yt_live:Tesla": "ok",
   "yt_rss:Neuralink": "ok",
   "yt_live:Neuralink": "ok",
-  "ll2": "ok",
+  "ll2": "stale",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
-  "gnews:SpaceX": "fail",
+  "gnews:Tesla": "ok",
+  "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
