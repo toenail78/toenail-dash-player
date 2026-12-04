@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-04T11:09:36.201883+00:00",
+ "updated": "2026-12-04T11:14:39.022170+00:00",
  "day_ct": "2026-12-04",
  "items": [
+  {
+   "id": "gn:CBMipAFBVV95cUxQX3BaRnRmUmRLSDRmUUhuR1dfWFQ3WnpVRWZKcmxBTE1hRlp1eDlUVTdRd1MzeFhQOF9OVGJPODhuQldKSDVDUGMyNWRuM0N6MjJBYXRKYjBFQWVFWlpFQ0tkTWxlMzJsZ2VEdUcyY2tfOWZoLVlVS0I0SERNT1RSZjBYajBVSVIzclcteW1WVzlia2J4ZlpyZm1hdUhQQjNocWV5eQ",
+   "co": "Tesla",
+   "tier": "just",
+   "title": "Elon Musk says MKBHD should save his head as Tesla prepares to sell a 'few' Cybercabs",
+   "ts": "2026-12-04T10:11:00+00:00",
+   "ts_kind": "published",
+   "src": "Business Insider via Google News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3BaRnRmUmRLSDRmUUhuR1dfWFQ3WnpVRWZKcmxBTE1hRlp1eDlUVTdRd1MzeFhQOF9OVGJPODhuQldKSDVDUGMyNWRuM0N6MjJBYXRKYjBFQWVFWlpFQ0tkTWxlMzJsZ2VEdUcyY2tfOWZoLVlVS0I0SERNT1RSZjBYajBVSVIzclcteW1WVzlia2J4ZlpyZm1hdUhQQjNocWV5eQ?oc=5",
+   "video": null,
+   "expires": "2026-12-04T14:14:39.022170+00:00"
+  },
   {
    "id": "ll2:5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
    "co": "SpaceX",
@@ -16,7 +28,7 @@
     "kind": "x",
     "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
    },
-   "expires": "2026-12-04T14:09:36.201883+00:00"
+   "expires": "2026-12-04T14:14:39.022170+00:00"
   },
   {
    "id": "ll2:8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -32,7 +44,19 @@
     "kind": "x",
     "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
    },
-   "expires": "2026-12-04T14:09:36.201883+00:00"
+   "expires": "2026-12-04T14:14:39.022170+00:00"
+  },
+  {
+   "id": "gn:CBMilAFBVV95cUxOR1RFTy1XVEpvWGd6NUU4OTkyd1pYaHBzNTNuTnZqcFZkT25XSkFLdGtoNlV6b1BpTDd1eVNXamE0VTFPZ3lBUXdHdWhjdmZadHAteFNCT0YzeUd0dW1ybVNhY2kxNG50N21NUDE2ZlQxUWFBTGVQXzFIbUtzeVlMWWt5UTJHS0UwV2VGV1pGTkh4TGpL",
+   "co": "SpaceX",
+   "tier": "today",
+   "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
+   "ts": "2026-12-04T06:27:09+00:00",
+   "ts_kind": "published",
+   "src": "Teslarati via Google News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1RFTy1XVEpvWGd6NUU4OTkyd1pYaHBzNTNuTnZqcFZkT25XSkFLdGtoNlV6b1BpTDd1eVNXamE0VTFPZ3lBUXdHdWhjdmZadHAteFNCT0YzeUd0dW1ybVNhY2kxNG50N21NUDE2ZlQxUWFBTGVQXzFIbUtzeVlMWWt5UTJHS0UwV2VGV1pGTkh4TGpL?oc=5",
+   "video": null,
+   "expires": "2026-12-04T14:14:39.022170+00:00"
   }
  ],
  "sources": {
@@ -44,12 +68,12 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
-  "gnews:SpaceX": "fail",
-  "gnews:Starlink": "fail",
-  "gnews:xAI": "ok",
-  "gnews:X": "ok",
-  "gnews:Neuralink": "ok",
+  "gnews:Tesla": "ok",
+  "gnews:SpaceX": "ok",
+  "gnews:Starlink": "ok",
+  "gnews:xAI": "fail",
+  "gnews:X": "fail",
+  "gnews:Neuralink": "fail",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
