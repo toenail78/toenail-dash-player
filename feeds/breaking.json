@@ -1,23 +1,7 @@
 {
- "updated": "2026-12-04T14:57:02.514099+00:00",
+ "updated": "2026-12-04T15:19:07.716041+00:00",
  "day_ct": "2026-12-04",
  "items": [
-  {
-   "id": "ll2:8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
-   "co": "SpaceX",
-   "tier": "live",
-   "label": null,
-   "title": "Falcon 9 Block 5 | CHORUS",
-   "ts": "2026-12-04T12:55:00+00:00",
-   "ts_kind": "net",
-   "src": "Launch Library 2",
-   "url": "https://www.youtube.com/watch?v=O6nvg7We-Kg",
-   "video": {
-    "kind": "youtube",
-    "id": "O6nvg7We-Kg"
-   },
-   "expires": "2026-12-04T15:27:02.514099+00:00"
-  },
   {
    "id": "ll2:5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
    "co": "SpaceX",
@@ -32,7 +16,35 @@
     "kind": "youtube",
     "id": "ojZZHkUU55g"
    },
-   "expires": "2026-12-04T17:57:02.514099+00:00"
+   "expires": "2026-12-04T18:19:07.716041+00:00"
+  },
+  {
+   "id": "ll2:8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
+   "co": "SpaceX",
+   "tier": "today",
+   "label": null,
+   "title": "Falcon 9 Block 5 | CHORUS",
+   "ts": "2026-12-04T12:55:00+00:00",
+   "ts_kind": "net",
+   "src": "Launch Library 2",
+   "url": "https://www.youtube.com/watch?v=O6nvg7We-Kg",
+   "video": {
+    "kind": "youtube",
+    "id": "O6nvg7We-Kg"
+   },
+   "expires": "2026-12-04T18:19:07.716041+00:00"
+  },
+  {
+   "id": "gn:CBMilAFBVV95cUxOR1RFTy1XVEpvWGd6NUU4OTkyd1pYaHBzNTNuTnZqcFZkT25XSkFLdGtoNlV6b1BpTDd1eVNXamE0VTFPZ3lBUXdHdWhjdmZadHAteFNCT0YzeUd0dW1ybVNhY2kxNG50N21NUDE2ZlQxUWFBTGVQXzFIbUtzeVlMWWt5UTJHS0UwV2VGV1pGTkh4TGpL",
+   "co": "SpaceX",
+   "tier": "today",
+   "title": "SpaceX breaks its silence as Texas revives Boca Chica park sale",
+   "ts": "2026-12-04T06:27:52+00:00",
+   "ts_kind": "published",
+   "src": "Teslarati via Google News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1RFTy1XVEpvWGd6NUU4OTkyd1pYaHBzNTNuTnZqcFZkT25XSkFLdGtoNlV6b1BpTDd1eVNXamE0VTFPZ3lBUXdHdWhjdmZadHAteFNCT0YzeUd0dW1ybVNhY2kxNG50N21NUDE2ZlQxUWFBTGVQXzFIbUtzeVlMWWt5UTJHS0UwV2VGV1pGTkh4TGpL?oc=5",
+   "video": null,
+   "expires": "2026-12-04T18:19:07.716041+00:00"
   }
  ],
  "sources": {
@@ -46,7 +58,7 @@
   "xai_news": "ok",
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
-  "gnews:Starlink": "fail",
+  "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
