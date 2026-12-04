@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:41:05.811006+00:00",
+ "updated": "2026-12-04T11:46:08.270577+00:00",
  "day_ct": "2026-12-04",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Business Insider via Google News",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdWdFVEZtQ3psUVRxOGJNNlNWUXp3T2hYTm9Yc2VKVXh4cDVfc1p1eXlIVmtVbWQ1a2NGVjV6LUxoVnFmTW4xY3pjaGpVb2JsdXBfRUVkZF92bDRVUlUxdllzbnNKbjdYSTk0T3d1WHBobEM1OC1OMGxwN2NRcGlsdWdGYVpGTk52LXBpcnR2dWYzNjQtVVZkM3gtLXdqemxv?oc=5",
    "video": null,
-   "expires": "2026-12-04T14:41:05.811006+00:00"
+   "expires": "2026-12-04T14:46:08.270577+00:00"
   },
   {
    "id": "ll2:5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -28,7 +28,7 @@
     "kind": "x",
     "url": "https://x.com/i/broadcasts/2kEmZgyAnXEyJk"
    },
-   "expires": "2026-12-04T14:41:05.811006+00:00"
+   "expires": "2026-12-04T14:46:08.270577+00:00"
   },
   {
    "id": "ll2:8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
@@ -44,7 +44,7 @@
     "kind": "x",
     "url": "https://x.com/i/broadcasts/2VNlrbYvYNmMgM"
    },
-   "expires": "2026-12-04T14:41:05.811006+00:00"
+   "expires": "2026-12-04T14:46:08.270577+00:00"
   },
   {
    "id": "gn:CBMilAFBVV95cUxOR1RFTy1XVEpvWGd6NUU4OTkyd1pYaHBzNTNuTnZqcFZkT25XSkFLdGtoNlV6b1BpTDd1eVNXamE0VTFPZ3lBUXdHdWhjdmZadHAteFNCT0YzeUd0dW1ybVNhY2kxNG50N21NUDE2ZlQxUWFBTGVQXzFIbUtzeVlMWWt5UTJHS0UwV2VGV1pGTkh4TGpL",
@@ -56,7 +56,7 @@
    "src": "Teslarati via Google News",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR1RFTy1XVEpvWGd6NUU4OTkyd1pYaHBzNTNuTnZqcFZkT25XSkFLdGtoNlV6b1BpTDd1eVNXamE0VTFPZ3lBUXdHdWhjdmZadHAteFNCT0YzeUd0dW1ybVNhY2kxNG50N21NUDE2ZlQxUWFBTGVQXzFIbUtzeVlMWWt5UTJHS0UwV2VGV1pGTkh4TGpL?oc=5",
    "video": null,
-   "expires": "2026-12-04T14:41:05.811006+00:00"
+   "expires": "2026-12-04T14:46:08.270577+00:00"
   }
  ],
  "sources": {
@@ -71,9 +71,9 @@
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
-  "gnews:xAI": "ok",
+  "gnews:xAI": "fail",
   "gnews:X": "ok",
-  "gnews:Neuralink": "ok",
+  "gnews:Neuralink": "fail",
   "gnews:Boring Co": "fail",
   "x_api": "unavailable:",
   "pinned": "ok"
