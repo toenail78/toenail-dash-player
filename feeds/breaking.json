@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-05T20:40:42.025173+00:00",
+ "updated": "2026-12-05T20:45:44.984751+00:00",
  "day_ct": "2026-12-05",
  "items": [
   {
    "id": "ll2:5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
    "co": "SpaceX",
-   "tier": "today",
-   "label": "UPCOMING TODAY",
+   "tier": "live",
+   "label": null,
    "title": "Falcon 9 Block 5 | NROL-132",
    "ts": "2026-12-05T21:00:00+00:00",
    "ts_kind": "net",
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "ojZZHkUU55g"
    },
-   "expires": "2026-12-05T23:40:42.025173+00:00"
+   "expires": "2026-12-05T21:15:44.984751+00:00"
   }
  ],
  "sources": {
@@ -28,13 +28,13 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "ok",
+  "gnews:Tesla": "fail",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
-  "gnews:X": "fail",
-  "gnews:Neuralink": "fail",
-  "gnews:Boring Co": "ok",
+  "gnews:X": "ok",
+  "gnews:Neuralink": "ok",
+  "gnews:Boring Co": "fail",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
