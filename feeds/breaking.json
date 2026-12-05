@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:34:49.890932+00:00",
+ "updated": "2026-12-05T22:45:46.121334+00:00",
  "day_ct": "2026-12-05",
  "items": [
   {
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "z-838WHey7A"
    },
-   "expires": "2026-12-05T23:04:49.890932+00:00"
+   "expires": "2026-12-05T23:15:46.121334+00:00"
   }
  ],
  "sources": {
@@ -28,11 +28,11 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
-  "gnews:SpaceX": "fail",
+  "gnews:Tesla": "ok",
+  "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
-  "gnews:xAI": "fail",
-  "gnews:X": "fail",
+  "gnews:xAI": "ok",
+  "gnews:X": "ok",
   "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
