@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:49:45.053246+00:00",
+ "updated": "2026-12-05T19:00:18.614812+00:00",
  "day_ct": "2026-12-05",
  "items": [
   {
@@ -8,7 +8,7 @@
    "tier": "today",
    "label": "UPCOMING TODAY",
    "title": "Falcon 9 Block 5 | NROL-132",
-   "ts": "2026-12-05T21:01:00+00:00",
+   "ts": "2026-12-05T21:00:00+00:00",
    "ts_kind": "net",
    "src": "Launch Library 2",
    "url": "https://www.youtube.com/watch?v=ojZZHkUU55g",
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "ojZZHkUU55g"
    },
-   "expires": "2026-12-05T21:49:45.053246+00:00"
+   "expires": "2026-12-05T22:00:18.614812+00:00"
   }
  ],
  "sources": {
