@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:01:32.879648+00:00",
+ "updated": "2026-12-05T17:11:58.706860+00:00",
  "day_ct": "2026-12-05",
  "items": [
   {
@@ -16,7 +16,19 @@
     "kind": "youtube",
     "id": "ojZZHkUU55g"
    },
-   "expires": "2026-12-05T20:01:32.879648+00:00"
+   "expires": "2026-12-05T20:11:58.706860+00:00"
+  },
+  {
+   "id": "gn:CBMimwFBVV95cUxPa1Fha3QzckpJNTBUcVBpSE1QY1VxWGd4dFZ5SWNCQ2JFSzA1TUJJYUtTOG5jb0FZbTRPLTJIdVdFQU92RzF3YUZRZ2pwRVRxOWJ0VDNtWV9ublV5MWhfQi1kMVNnTkxIZFljMV9OLWg5c3FlZlJZOHhhZ3lHa0h0RkplR29LNG1LVTQ0Q3FiVjZpSG1jb0lLRUdsRQ",
+   "co": "SpaceX",
+   "tier": "today",
+   "title": "Only SpaceX Has Permission to Launch 1 Million Satellites -- and Only SpaceX Can",
+   "ts": "2026-12-05T12:27:02+00:00",
+   "ts_kind": "published",
+   "src": "Yahoo Finance via Google News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1Fha3QzckpJNTBUcVBpSE1QY1VxWGd4dFZ5SWNCQ2JFSzA1TUJJYUtTOG5jb0FZbTRPLTJIdVdFQU92RzF3YUZRZ2pwRVRxOWJ0VDNtWV9ublV5MWhfQi1kMVNnTkxIZFljMV9OLWg5c3FlZlJZOHhhZ3lHa0h0RkplR29LNG1LVTQ0Q3FiVjZpSG1jb0lLRUdsRQ?oc=5",
+   "video": null,
+   "expires": "2026-12-05T20:11:58.706860+00:00"
   }
  ],
  "sources": {
@@ -28,8 +40,8 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
-  "gnews:SpaceX": "fail",
+  "gnews:Tesla": "ok",
+  "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
