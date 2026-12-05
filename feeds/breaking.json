@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:45:21.565720+00:00",
+ "updated": "2026-12-05T13:50:49.839828+00:00",
  "day_ct": "2026-12-05",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUklQekJGeS1ZN1N5aENNODNVNl9QczRGelY1OXZVQi14UXkyckZ1M3hSd3BOb1ZKNUVQaVJobFNnUm8tMUlscWIwTzNLM0p2akhxS2xNbURKcHNRcVlBM1Q0QVo1bVNHQ0JFa1UzMVk3dEFLU05RcmMtQlpQUFpGeTA4aWpXNUtDNXNoTk9ndm9KbFdVWC1Z?oc=5",
    "video": null,
-   "expires": "2026-12-05T16:45:21.565720+00:00"
+   "expires": "2026-12-05T16:50:49.839828+00:00"
   },
   {
    "id": "ll2:5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -28,7 +28,7 @@
     "kind": "youtube",
     "id": "ojZZHkUU55g"
    },
-   "expires": "2026-12-05T16:45:21.565720+00:00"
+   "expires": "2026-12-05T16:50:49.839828+00:00"
   }
  ],
  "sources": {
@@ -44,7 +44,7 @@
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
-  "gnews:X": "ok",
+  "gnews:X": "fail",
   "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
