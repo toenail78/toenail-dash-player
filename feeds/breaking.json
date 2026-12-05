@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:23:43.845766+00:00",
+ "updated": "2026-12-05T15:33:52.067035+00:00",
  "day_ct": "2026-12-05",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbG9FOURzMWh5Tlo3LXNBLW01TmFHMllvNkxYN19RZ1d1bXZyeUk3X0JoRHcxSndOWkkzSzNFbEFobHNKdDFyZm1OUjc5WkRrS0RpeW5xT3k2d2ZtMnJ3WEppbmRuM2Zqb2Q3eWtmSS1CSUtJc295UGlOUW42RXRpMkNDdU1MYk1DNXhaZTAwX0hMdzNCdmhoOTdyTQ?oc=5",
    "video": null,
-   "expires": "2026-12-05T18:23:43.845766+00:00"
+   "expires": "2026-12-05T18:33:52.067035+00:00"
   },
   {
    "id": "ll2:5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -28,7 +28,7 @@
     "kind": "youtube",
     "id": "ojZZHkUU55g"
    },
-   "expires": "2026-12-05T18:23:43.845766+00:00"
+   "expires": "2026-12-05T18:33:52.067035+00:00"
   }
  ],
  "sources": {
