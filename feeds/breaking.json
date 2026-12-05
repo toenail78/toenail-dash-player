@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:03:34.134425+00:00",
+ "updated": "2026-12-05T22:14:03.361773+00:00",
  "day_ct": "2026-12-05",
  "items": [
   {
@@ -11,12 +11,12 @@
    "ts": "2026-12-05T21:00:00+00:00",
    "ts_kind": "net",
    "src": "Launch Library 2",
-   "url": "https://www.youtube.com/watch?v=ojZZHkUU55g",
+   "url": "https://www.youtube.com/watch?v=z-838WHey7A",
    "video": {
     "kind": "youtube",
-    "id": "ojZZHkUU55g"
+    "id": "z-838WHey7A"
    },
-   "expires": "2026-12-05T22:33:34.134425+00:00"
+   "expires": "2026-12-05T22:44:03.361773+00:00"
   }
  ],
  "sources": {
