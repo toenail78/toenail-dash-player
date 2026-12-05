@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:07:06.476887+00:00",
+ "updated": "2026-12-05T21:17:12.569385+00:00",
  "day_ct": "2026-12-05",
  "items": [
   {
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "ojZZHkUU55g"
    },
-   "expires": "2026-12-05T21:37:06.476887+00:00"
+   "expires": "2026-12-05T21:47:12.569385+00:00"
   }
  ],
  "sources": {
@@ -33,8 +33,8 @@
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
-  "gnews:Neuralink": "fail",
-  "gnews:Boring Co": "fail",
+  "gnews:Neuralink": "ok",
+  "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
