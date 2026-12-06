@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:22:46.038819+00:00",
+ "updated": "2026-12-06T08:28:19.419381+00:00",
  "day_ct": "2026-12-06",
  "items": [],
  "sources": {
@@ -11,13 +11,13 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
-  "gnews:SpaceX": "fail",
-  "gnews:Starlink": "ok",
-  "gnews:xAI": "fail",
+  "gnews:Tesla": "ok",
+  "gnews:SpaceX": "ok",
+  "gnews:Starlink": "fail",
+  "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "ok",
+  "gnews:Boring Co": "fail",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
