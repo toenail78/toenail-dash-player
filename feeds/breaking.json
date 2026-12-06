@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:21:17.414305+00:00",
+ "updated": "2026-12-06T02:31:23.369681+00:00",
  "day_ct": "2026-12-05",
  "items": [
   {
@@ -16,19 +16,7 @@
     "kind": "youtube",
     "id": "z-838WHey7A"
    },
-   "expires": "2026-12-06T05:21:17.414305+00:00"
-  },
-  {
-   "id": "gn:CBMimwFBVV95cUxPbG9FOURzMWh5Tlo3LXNBLW01TmFHMllvNkxYN19RZ1d1bXZyeUk3X0JoRHcxSndOWkkzSzNFbEFobHNKdDFyZm1OUjc5WkRrS0RpeW5xT3k2d2ZtMnJ3WEppbmRuM2Zqb2Q3eWtmSS1CSUtJc295UGlOUW42RXRpMkNDdU1MYk1DNXhaZTAwX0hMdzNCdmhoOTdyTQ",
-   "co": "Tesla",
-   "tier": "today",
-   "title": "Tesla\u2019s Robotaxi Is \u201cComing Next\u201d to Las Vegas, Where Uber Already Runs Driverless Rivals",
-   "ts": "2026-12-05T13:36:14+00:00",
-   "ts_kind": "published",
-   "src": "Yahoo Finance via Google News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbG9FOURzMWh5Tlo3LXNBLW01TmFHMllvNkxYN19RZ1d1bXZyeUk3X0JoRHcxSndOWkkzSzNFbEFobHNKdDFyZm1OUjc5WkRrS0RpeW5xT3k2d2ZtMnJ3WEppbmRuM2Zqb2Q3eWtmSS1CSUtJc295UGlOUW42RXRpMkNDdU1MYk1DNXhaZTAwX0hMdzNCdmhoOTdyTQ?oc=5",
-   "video": null,
-   "expires": "2026-12-06T05:21:17.414305+00:00"
+   "expires": "2026-12-06T05:31:23.369681+00:00"
   }
  ],
  "sources": {
