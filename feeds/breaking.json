@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:51:50.101216+00:00",
+ "updated": "2026-12-06T07:56:52.691526+00:00",
  "day_ct": "2026-12-06",
  "items": [],
  "sources": {
@@ -12,9 +12,9 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
-  "gnews:SpaceX": "ok",
+  "gnews:SpaceX": "fail",
   "gnews:Starlink": "ok",
-  "gnews:xAI": "ok",
+  "gnews:xAI": "fail",
   "gnews:X": "ok",
   "gnews:Neuralink": "fail",
   "gnews:Boring Co": "ok",
