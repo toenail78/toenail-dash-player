@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:33:21.845746+00:00",
+ "updated": "2026-12-06T08:38:48.406273+00:00",
  "day_ct": "2026-12-06",
  "items": [],
  "sources": {
@@ -11,9 +11,9 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "ok",
-  "gnews:SpaceX": "fail",
-  "gnews:Starlink": "ok",
+  "gnews:Tesla": "fail",
+  "gnews:SpaceX": "ok",
+  "gnews:Starlink": "fail",
   "gnews:xAI": "fail",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
