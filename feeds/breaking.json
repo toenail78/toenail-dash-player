@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T17:48:57.590208+00:00",
+ "updated": "2026-12-07T17:54:22.204923+00:00",
  "day_ct": "2026-12-07",
  "items": [
   {
    "id": "ll2:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "co": "SpaceX",
-   "tier": "just",
+   "tier": "today",
    "label": null,
    "title": "Falcon 9 Block 5 | OneWeb 21",
    "ts": "2026-12-07T15:50:00+00:00",
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "oREOOdFlpJ8"
    },
-   "expires": "2026-12-07T20:48:57.590208+00:00"
+   "expires": "2026-12-07T20:54:22.204923+00:00"
   }
  ],
  "sources": {
