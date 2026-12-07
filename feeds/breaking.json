@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:36:25.795891+00:00",
+ "updated": "2026-12-07T14:57:43.215374+00:00",
  "day_ct": "2026-12-07",
  "items": [
   {
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "oREOOdFlpJ8"
    },
-   "expires": "2026-12-07T17:36:25.795891+00:00"
+   "expires": "2026-12-07T17:57:43.215374+00:00"
   },
   {
    "id": "gn:CBMioAFBVV95cUxPb2NPNTAzOVMwTnZkU3QxYjRROTZ4eGhZZldpcXJJN2RVbFBveDN1SHljeXFYUWFvUjIyRmdhNEk2Z1ozcldrTGtXSnVtWGtLU1dzaFB5YmltWkpOTTdtNVh5V0RSVkhvajFSeU1zdkl6a3BBUE5WNHQ4bXNRTXZzT0IyeC1yak1hbzJkSHVOOHphOTFsc2JoQjhVVGhIem5V",
@@ -28,19 +28,7 @@
    "src": "Business Insider via Google News",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2NPNTAzOVMwTnZkU3QxYjRROTZ4eGhZZldpcXJJN2RVbFBveDN1SHljeXFYUWFvUjIyRmdhNEk2Z1ozcldrTGtXSnVtWGtLU1dzaFB5YmltWkpOTTdtNVh5V0RSVkhvajFSeU1zdkl6a3BBUE5WNHQ4bXNRTXZzT0IyeC1yak1hbzJkSHVOOHphOTFsc2JoQjhVVGhIem5V?oc=5",
    "video": null,
-   "expires": "2026-12-07T17:36:25.795891+00:00"
-  },
-  {
-   "id": "gn:CBMihAFBVV95cUxQY0paSVNoOG12dHVYWXlPbERKNFNXT2xoUFhpdTBHMTMwbzRfZjBTVVJndFVFQ0Vtd04tR3dzSGZPYk5zbkJwT0k5Wk14b1BBSUg1TEVwb0htUklaS0dMU2xxLWs5QUJnU0xZMmY4VUtzalFodk1XYlBqUUR2dTVMU1BvVE4",
-   "co": "Tesla",
-   "tier": "today",
-   "title": "Tesla Is Killing The Cybertruck To Make Room For More Robotaxis",
-   "ts": "2026-12-07T06:40:44+00:00",
-   "ts_kind": "published",
-   "src": "InsideEVs via Google News",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0paSVNoOG12dHVYWXlPbERKNFNXT2xoUFhpdTBHMTMwbzRfZjBTVVJndFVFQ0Vtd04tR3dzSGZPYk5zbkJwT0k5Wk14b1BBSUg1TEVwb0htUklaS0dMU2xxLWs5QUJnU0xZMmY4VUtzalFodk1XYlBqUUR2dTVMU1BvVE4?oc=5",
-   "video": null,
-   "expires": "2026-12-07T17:36:25.795891+00:00"
+   "expires": "2026-12-07T17:57:43.215374+00:00"
   }
  ],
  "sources": {
