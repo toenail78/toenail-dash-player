@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T13:50:59.369950+00:00",
+ "updated": "2026-12-07T14:12:06.814393+00:00",
  "day_ct": "2026-12-07",
  "items": [
   {
    "id": "gn:CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ",
-   "co": "Tesla",
+   "co": "SpaceX",
    "tier": "just",
    "title": "Tesla, SpaceX end merger talks over valuation deadlock",
    "ts": "2026-12-07T13:12:33+00:00",
@@ -12,7 +12,7 @@
    "src": "Reuters via Google News",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
    "video": null,
-   "expires": "2026-12-07T16:50:59.369950+00:00"
+   "expires": "2026-12-07T17:12:06.814393+00:00"
   },
   {
    "id": "ll2:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -28,7 +28,19 @@
     "kind": "youtube",
     "id": "oREOOdFlpJ8"
    },
-   "expires": "2026-12-07T16:50:59.369950+00:00"
+   "expires": "2026-12-07T17:12:06.814393+00:00"
+  },
+  {
+   "id": "gn:CBMihAFBVV95cUxQY0paSVNoOG12dHVYWXlPbERKNFNXT2xoUFhpdTBHMTMwbzRfZjBTVVJndFVFQ0Vtd04tR3dzSGZPYk5zbkJwT0k5Wk14b1BBSUg1TEVwb0htUklaS0dMU2xxLWs5QUJnU0xZMmY4VUtzalFodk1XYlBqUUR2dTVMU1BvVE4",
+   "co": "Tesla",
+   "tier": "today",
+   "title": "Tesla Is Killing The Cybertruck To Make Room For More Robotaxis",
+   "ts": "2026-12-07T06:40:44+00:00",
+   "ts_kind": "published",
+   "src": "InsideEVs via Google News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0paSVNoOG12dHVYWXlPbERKNFNXT2xoUFhpdTBHMTMwbzRfZjBTVVJndFVFQ0Vtd04tR3dzSGZPYk5zbkJwT0k5Wk14b1BBSUg1TEVwb0htUklaS0dMU2xxLWs5QUJnU0xZMmY4VUtzalFodk1XYlBqUUR2dTVMU1BvVE4?oc=5",
+   "video": null,
+   "expires": "2026-12-07T17:12:06.814393+00:00"
   }
  ],
  "sources": {
@@ -41,7 +53,7 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
-  "gnews:SpaceX": "fail",
+  "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "fail",
