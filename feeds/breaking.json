@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:13:02.734990+00:00",
+ "updated": "2026-12-07T12:18:21.931424+00:00",
  "day_ct": "2026-12-07",
  "items": [
   {
@@ -12,7 +12,19 @@
    "src": "Business Insider via Google News",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2NPNTAzOVMwTnZkU3QxYjRROTZ4eGhZZldpcXJJN2RVbFBveDN1SHljeXFYUWFvUjIyRmdhNEk2Z1ozcldrTGtXSnVtWGtLU1dzaFB5YmltWkpOTTdtNVh5V0RSVkhvajFSeU1zdkl6a3BBUE5WNHQ4bXNRTXZzT0IyeC1yak1hbzJkSHVOOHphOTFsc2JoQjhVVGhIem5V?oc=5",
    "video": null,
-   "expires": "2026-12-07T15:13:02.734990+00:00"
+   "expires": "2026-12-07T15:18:21.931424+00:00"
+  },
+  {
+   "id": "gn:CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ",
+   "co": "Tesla",
+   "tier": "just",
+   "title": "Tesla, SpaceX call off merger talks after valuation deadlock",
+   "ts": "2026-12-07T12:00:53+00:00",
+   "ts_kind": "published",
+   "src": "Reuters via Google News",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
+   "video": null,
+   "expires": "2026-12-07T15:18:21.931424+00:00"
   },
   {
    "id": "ll2:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -28,7 +40,7 @@
     "kind": "youtube",
     "id": "oREOOdFlpJ8"
    },
-   "expires": "2026-12-07T15:13:02.734990+00:00"
+   "expires": "2026-12-07T15:18:21.931424+00:00"
   }
  ],
  "sources": {
