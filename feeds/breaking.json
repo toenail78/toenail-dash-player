@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-07T14:12:06.814393+00:00",
+ "updated": "2026-12-07T14:36:25.795891+00:00",
  "day_ct": "2026-12-07",
  "items": [
-  {
-   "id": "gn:CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ",
-   "co": "SpaceX",
-   "tier": "just",
-   "title": "Tesla, SpaceX end merger talks over valuation deadlock",
-   "ts": "2026-12-07T13:12:33+00:00",
-   "ts_kind": "published",
-   "src": "Reuters via Google News",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-   "video": null,
-   "expires": "2026-12-07T17:12:06.814393+00:00"
-  },
   {
    "id": "ll2:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "co": "SpaceX",
@@ -28,7 +16,19 @@
     "kind": "youtube",
     "id": "oREOOdFlpJ8"
    },
-   "expires": "2026-12-07T17:12:06.814393+00:00"
+   "expires": "2026-12-07T17:36:25.795891+00:00"
+  },
+  {
+   "id": "gn:CBMioAFBVV95cUxPb2NPNTAzOVMwTnZkU3QxYjRROTZ4eGhZZldpcXJJN2RVbFBveDN1SHljeXFYUWFvUjIyRmdhNEk2Z1ozcldrTGtXSnVtWGtLU1dzaFB5YmltWkpOTTdtNVh5V0RSVkhvajFSeU1zdkl6a3BBUE5WNHQ4bXNRTXZzT0IyeC1yak1hbzJkSHVOOHphOTFsc2JoQjhVVGhIem5V",
+   "co": "SpaceX",
+   "tier": "today",
+   "title": "Tesla and SpaceX's blockbuster merger is off",
+   "ts": "2026-12-07T12:07:00+00:00",
+   "ts_kind": "published",
+   "src": "Business Insider via Google News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2NPNTAzOVMwTnZkU3QxYjRROTZ4eGhZZldpcXJJN2RVbFBveDN1SHljeXFYUWFvUjIyRmdhNEk2Z1ozcldrTGtXSnVtWGtLU1dzaFB5YmltWkpOTTdtNVh5V0RSVkhvajFSeU1zdkl6a3BBUE5WNHQ4bXNRTXZzT0IyeC1yak1hbzJkSHVOOHphOTFsc2JoQjhVVGhIem5V?oc=5",
+   "video": null,
+   "expires": "2026-12-07T17:36:25.795891+00:00"
   },
   {
    "id": "gn:CBMihAFBVV95cUxQY0paSVNoOG12dHVYWXlPbERKNFNXT2xoUFhpdTBHMTMwbzRfZjBTVVJndFVFQ0Vtd04tR3dzSGZPYk5zbkJwT0k5Wk14b1BBSUg1TEVwb0htUklaS0dMU2xxLWs5QUJnU0xZMmY4VUtzalFodk1XYlBqUUR2dTVMU1BvVE4",
@@ -40,7 +40,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0paSVNoOG12dHVYWXlPbERKNFNXT2xoUFhpdTBHMTMwbzRfZjBTVVJndFVFQ0Vtd04tR3dzSGZPYk5zbkJwT0k5Wk14b1BBSUg1TEVwb0htUklaS0dMU2xxLWs5QUJnU0xZMmY4VUtzalFodk1XYlBqUUR2dTVMU1BvVE4?oc=5",
    "video": null,
-   "expires": "2026-12-07T17:12:06.814393+00:00"
+   "expires": "2026-12-07T17:36:25.795891+00:00"
   }
  ],
  "sources": {
@@ -56,7 +56,7 @@
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
-  "gnews:X": "fail",
+  "gnews:X": "ok",
   "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
