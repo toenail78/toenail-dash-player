@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:00:10.058751+00:00",
+ "updated": "2026-12-07T06:10:31.412398+00:00",
  "day_ct": "2026-12-07",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbW4zZ0lJYVRMZVo1cGROcnk0S0M3NnRVNjJJOTdaNzFBazA0OURTQ2kxdE9FZ04wcS1sRzhnaXdwbHhKbUJkZzhhaE1Lci1kS0NKNWl4eVZ2Y19oQmRTMmV1UUpCRERCVXZVblRqcV95TEQyYy1ZTEpLWGczR3NydmtvZU0ya0o2ejh1dlJzbndOanJkOVNr?oc=5",
    "video": null,
-   "expires": "2026-12-07T09:00:10.058751+00:00"
+   "expires": "2026-12-07T09:10:31.412398+00:00"
   },
   {
    "id": "ll2:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -28,7 +28,7 @@
     "kind": "x",
     "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
    },
-   "expires": "2026-12-07T09:00:10.058751+00:00"
+   "expires": "2026-12-07T09:10:31.412398+00:00"
   }
  ],
  "sources": {
@@ -38,12 +38,12 @@
   "yt_live:Tesla": "ok",
   "yt_rss:Neuralink": "ok",
   "yt_live:Neuralink": "ok",
-  "ll2": "stale",
+  "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
-  "gnews:xAI": "fail",
+  "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
