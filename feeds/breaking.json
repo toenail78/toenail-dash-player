@@ -1,18 +1,34 @@
 {
- "updated": "2026-12-07T05:55:07.222652+00:00",
- "day_ct": "2026-12-06",
+ "updated": "2026-12-07T06:00:10.058751+00:00",
+ "day_ct": "2026-12-07",
  "items": [
   {
-   "id": "gn:CBMieEFVX3lxTE1qTXdRanUyb3pvRGRhd0NCalRYMXZqZ0xKRkdBd0Y5ZnVtTnJ2cFFtRzlqSjd0c1Y4dmRpS2xveXZpc0F3czJyOEw3UEVLSF9VZjR5OFJmTVVjUDNPYkxERUdmd05SLUVQS2tvR01MenRNLWJPXzl3bw",
+   "id": "gn:CBMilwFBVV95cUxQbW4zZ0lJYVRMZVo1cGROcnk0S0M3NnRVNjJJOTdaNzFBazA0OURTQ2kxdE9FZ04wcS1sRzhnaXdwbHhKbUJkZzhhaE1Lci1kS0NKNWl4eVZ2Y19oQmRTMmV1UUpCRERCVXZVblRqcV95TEQyYy1ZTEpLWGczR3NydmtvZU0ya0o2ejh1dlJzbndOanJkOVNr",
    "co": "Tesla",
-   "tier": "today",
-   "title": "Here Are All Of The Crazy Tricks The Tesla Roadster Just Did",
-   "ts": "2026-12-06T19:40:40+00:00",
+   "tier": "just",
+   "title": "Elon Musk Says Robots and Robotaxis Could Be 95% of Tesla's Revenue as the Cybertruck Winds Down",
+   "ts": "2026-12-07T04:30:00+00:00",
    "ts_kind": "published",
-   "src": "InsideEVs via Google News",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qTXdRanUyb3pvRGRhd0NCalRYMXZqZ0xKRkdBd0Y5ZnVtTnJ2cFFtRzlqSjd0c1Y4dmRpS2xveXZpc0F3czJyOEw3UEVLSF9VZjR5OFJmTVVjUDNPYkxERUdmd05SLUVQS2tvR01MenRNLWJPXzl3bw?oc=5",
+   "src": "Yahoo Finance via Google News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbW4zZ0lJYVRMZVo1cGROcnk0S0M3NnRVNjJJOTdaNzFBazA0OURTQ2kxdE9FZ04wcS1sRzhnaXdwbHhKbUJkZzhhaE1Lci1kS0NKNWl4eVZ2Y19oQmRTMmV1UUpCRERCVXZVblRqcV95TEQyYy1ZTEpLWGczR3NydmtvZU0ya0o2ejh1dlJzbndOanJkOVNr?oc=5",
    "video": null,
-   "expires": "2026-12-07T08:55:07.222652+00:00"
+   "expires": "2026-12-07T09:00:10.058751+00:00"
+  },
+  {
+   "id": "ll2:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
+   "co": "SpaceX",
+   "tier": "today",
+   "label": "UPCOMING TODAY",
+   "title": "Falcon 9 Block 5 | OneWeb 21",
+   "ts": "2026-12-07T15:50:00+00:00",
+   "ts_kind": "net",
+   "src": "Launch Library 2",
+   "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy",
+   "video": {
+    "kind": "x",
+    "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
+   },
+   "expires": "2026-12-07T09:00:10.058751+00:00"
   }
  ],
  "sources": {
@@ -22,12 +38,12 @@
   "yt_live:Tesla": "ok",
   "yt_rss:Neuralink": "ok",
   "yt_live:Neuralink": "ok",
-  "ll2": "ok",
+  "ll2": "stale",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
-  "gnews:xAI": "ok",
+  "gnews:xAI": "fail",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
