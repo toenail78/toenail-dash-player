@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:52:07.511940+00:00",
+ "updated": "2026-12-07T17:02:12.775238+00:00",
  "day_ct": "2026-12-07",
  "items": [
   {
@@ -16,19 +16,7 @@
     "kind": "youtube",
     "id": "oREOOdFlpJ8"
    },
-   "expires": "2026-12-07T17:22:07.511940+00:00"
-  },
-  {
-   "id": "gn:CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ",
-   "co": "Tesla",
-   "tier": "just",
-   "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-   "ts": "2026-12-07T16:03:51+00:00",
-   "ts_kind": "published",
-   "src": "Reuters via Google News",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-   "video": null,
-   "expires": "2026-12-07T19:52:07.511940+00:00"
+   "expires": "2026-12-07T17:32:12.775238+00:00"
   }
  ],
  "sources": {
@@ -41,8 +29,8 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
-  "gnews:SpaceX": "ok",
-  "gnews:Starlink": "ok",
+  "gnews:SpaceX": "fail",
+  "gnews:Starlink": "fail",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
