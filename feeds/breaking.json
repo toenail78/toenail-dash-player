@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-06T23:58:30.467213+00:00",
+ "updated": "2026-12-07T00:03:33.794325+00:00",
  "day_ct": "2026-12-06",
  "items": [
-  {
-   "id": "gn:CBMiqAFBVV95cUxQLW9LVngzMWZ5OTd1cEs2RmhGVXBXMDUtakpOUl9IazVQUk5USkhabktLYnFSSGdTTnJUWHdvcVk3YXo2V1BWeVlQU1RRZHFFV1IzRmxHRzlEVzhfSjJ5eHk4MVI3TkQycmRRemI0eFpzd3dqSFVnX18zdmlncGlrX2VnT0tIdFM1cGJXM19XRmI4NWt0bkRBM3kydi1fVHViMGhQUk5aTFE",
-   "co": "Tesla",
-   "tier": "today",
-   "title": "Could Tesla\u2019s robotaxis become a multibillion-dollar cash machine?",
-   "ts": "2026-12-06T20:36:38+00:00",
-   "ts_kind": "published",
-   "src": "Yahoo Finance via Google News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLW9LVngzMWZ5OTd1cEs2RmhGVXBXMDUtakpOUl9IazVQUk5USkhabktLYnFSSGdTTnJUWHdvcVk3YXo2V1BWeVlQU1RRZHFFV1IzRmxHRzlEVzhfSjJ5eHk4MVI3TkQycmRRemI0eFpzd3dqSFVnX18zdmlncGlrX2VnT0tIdFM1cGJXM19XRmI4NWt0bkRBM3kydi1fVHViMGhQUk5aTFE?oc=5",
-   "video": null,
-   "expires": "2026-12-07T02:58:30.467213+00:00"
-  },
   {
    "id": "gn:CBMikwFBVV95cUxOWlNMN0ZyYTNEUl9SUWNEVzdyVXgydTlVSTViN0xqcnFPdV9lQzhfY2lZdjlpVXhialU0V3BCYVZuRDVGLUFZd0ZUOFpwaUNtQ2ZmYjQ3bHNjd0hTdjBudDZPQk1uSmthQXhaQTE0Ujd0eG52bEx5VEcxMEp3ZGNpYjZuSGZQOWFmSXhENUh1TENaaDg",
    "co": "SpaceX",
@@ -24,11 +12,11 @@
    "src": "Investor's Business Daily via Google News",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWlNMN0ZyYTNEUl9SUWNEVzdyVXgydTlVSTViN0xqcnFPdV9lQzhfY2lZdjlpVXhialU0V3BCYVZuRDVGLUFZd0ZUOFpwaUNtQ2ZmYjQ3bHNjd0hTdjBudDZPQk1uSmthQXhaQTE0Ujd0eG52bEx5VEcxMEp3ZGNpYjZuSGZQOWFmSXhENUh1TENaaDg?oc=5",
    "video": null,
-   "expires": "2026-12-07T02:58:30.467213+00:00"
+   "expires": "2026-12-07T03:03:33.794325+00:00"
   }
  ],
  "sources": {
-  "yt_rss:SpaceX": "fail",
+  "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
   "yt_rss:Tesla": "ok",
   "yt_live:Tesla": "ok",
@@ -36,13 +24,13 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "ok",
+  "gnews:Tesla": "fail",
   "gnews:SpaceX": "ok",
-  "gnews:Starlink": "fail",
+  "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
-  "gnews:X": "fail",
+  "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "ok",
+  "gnews:Boring Co": "fail",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
