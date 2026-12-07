@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-07T06:41:19.961689+00:00",
+ "updated": "2026-12-07T12:13:02.734990+00:00",
  "day_ct": "2026-12-07",
  "items": [
+  {
+   "id": "gn:CBMioAFBVV95cUxPb2NPNTAzOVMwTnZkU3QxYjRROTZ4eGhZZldpcXJJN2RVbFBveDN1SHljeXFYUWFvUjIyRmdhNEk2Z1ozcldrTGtXSnVtWGtLU1dzaFB5YmltWkpOTTdtNVh5V0RSVkhvajFSeU1zdkl6a3BBUE5WNHQ4bXNRTXZzT0IyeC1yak1hbzJkSHVOOHphOTFsc2JoQjhVVGhIem5V",
+   "co": "SpaceX",
+   "tier": "just",
+   "title": "Tesla and SpaceX's blockbuster merger is off",
+   "ts": "2026-12-07T12:07:00+00:00",
+   "ts_kind": "published",
+   "src": "Business Insider via Google News",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2NPNTAzOVMwTnZkU3QxYjRROTZ4eGhZZldpcXJJN2RVbFBveDN1SHljeXFYUWFvUjIyRmdhNEk2Z1ozcldrTGtXSnVtWGtLU1dzaFB5YmltWkpOTTdtNVh5V0RSVkhvajFSeU1zdkl6a3BBUE5WNHQ4bXNRTXZzT0IyeC1yak1hbzJkSHVOOHphOTFsc2JoQjhVVGhIem5V?oc=5",
+   "video": null,
+   "expires": "2026-12-07T15:13:02.734990+00:00"
+  },
   {
    "id": "ll2:b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
    "co": "SpaceX",
@@ -11,12 +23,12 @@
    "ts": "2026-12-07T15:50:00+00:00",
    "ts_kind": "net",
    "src": "Launch Library 2",
-   "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy",
+   "url": "https://www.youtube.com/watch?v=oREOOdFlpJ8",
    "video": {
-    "kind": "x",
-    "url": "https://x.com/i/broadcasts/2OdEavMdqmBpqy"
+    "kind": "youtube",
+    "id": "oREOOdFlpJ8"
    },
-   "expires": "2026-12-07T09:41:19.961689+00:00"
+   "expires": "2026-12-07T15:13:02.734990+00:00"
   }
  ],
  "sources": {
