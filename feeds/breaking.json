@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-08T20:22:04.626871+00:00",
+ "updated": "2026-12-08T20:32:27.605062+00:00",
  "day_ct": "2026-12-08",
  "items": [
+  {
+   "id": "gn:CBMimwFBVV95cUxNNjBYV1UzNGI5VG1HUkh1NmExR0dWTmVIMk51RkdpbUtObmg1N1JsQnpNcFlWbkdUYXNFakh2dk0zZzFGQ290OW1QZm1lSWtGUVM4d0h0cDZBQ0x4OFlhT21ER2dENlhERFI0OGdmb1pmUURpSjc0U3R6a1FRR25ZTktsY3IwNmpUU2hTVkxBWGR5UzhETTdfVDNPMA",
+   "co": "SpaceX",
+   "tier": "just",
+   "title": "Elon Musk\u2019s SpaceX Will Launch Rocket Lab\u2019s Satellites for the Space Force. Rocket Lab Just Rose 4%. Here\u2019s What It Means for a 65-Year-Old With $100,000 in Rocket Lab",
+   "ts": "2026-12-08T20:08:44+00:00",
+   "ts_kind": "published",
+   "src": "Yahoo Finance via Google News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjBYV1UzNGI5VG1HUkh1NmExR0dWTmVIMk51RkdpbUtObmg1N1JsQnpNcFlWbkdUYXNFakh2dk0zZzFGQ290OW1QZm1lSWtGUVM4d0h0cDZBQ0x4OFlhT21ER2dENlhERFI0OGdmb1pmUURpSjc0U3R6a1FRR25ZTktsY3IwNmpUU2hTVkxBWGR5UzhETTdfVDNPMA?oc=5",
+   "video": null,
+   "expires": "2026-12-08T23:32:27.605062+00:00"
+  },
   {
    "id": "gn:CBMid0FVX3lxTE5zRVUtNndlbWl0bW9SQkdqQmdsb292LUZJaDAweXFpUUVPZTN5cUhNelJoZUpUZ3dxTUV4T1RHVk4xdEg2amNoY3JMRFRWYXR2WEFBaVRsOVI4eXEyZllLY29zS2ZSTFExR3ltel9RdDBNWEY2U1RN",
    "co": "Tesla",
@@ -12,7 +24,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zRVUtNndlbWl0bW9SQkdqQmdsb292LUZJaDAweXFpUUVPZTN5cUhNelJoZUpUZ3dxTUV4T1RHVk4xdEg2amNoY3JMRFRWYXR2WEFBaVRsOVI4eXEyZllLY29zS2ZSTFExR3ltel9RdDBNWEY2U1RN?oc=5",
    "video": null,
-   "expires": "2026-12-08T23:22:04.626871+00:00"
+   "expires": "2026-12-08T23:32:27.605062+00:00"
   },
   {
    "id": "gn:CBMie0FVX3lxTE5UWWI3ZW9nOWFmVHNiYlZsQldLT2JXLW56d3pwa1Y2WkZqYWJfdmhaQXJTRFI3UHpmeGNTdzRvZDJ6V0h4UjQ3M0JxdllqcWVidlE2VUJmZkp3MWJubENSS2ZQb1RrOEZSU0RXSVlxSWhIQTlzNldxclVxRQ",
@@ -24,19 +36,7 @@
    "src": "CNN via Google News",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UWWI3ZW9nOWFmVHNiYlZsQldLT2JXLW56d3pwa1Y2WkZqYWJfdmhaQXJTRFI3UHpmeGNTdzRvZDJ6V0h4UjQ3M0JxdllqcWVidlE2VUJmZkp3MWJubENSS2ZQb1RrOEZSU0RXSVlxSWhIQTlzNldxclVxRQ?oc=5",
    "video": null,
-   "expires": "2026-12-08T23:22:04.626871+00:00"
-  },
-  {
-   "id": "gn:CBMiigFBVV95cUxQZnpPaWtsRWxKbzJVM2l6RDhEd2RPX3VNaEplRVVWcnhkVVZSRU1xM3M3dmZQZWlTVmRoMEVZbmRvVXZzUE1OQk56R3BkQXZacFhia1g5QlFGN2JBa3JoQXp4T0oya0NtRnd5X19lakRjOGxLNDBfSVRDTWNIUm5MZEp1RDhpdzFpQnc",
-   "co": "SpaceX",
-   "tier": "today",
-   "title": "Elon\u2019s mission to merge SpaceX and Tesla fizzles on the launch pad",
-   "ts": "2026-12-08T09:54:00+00:00",
-   "ts_kind": "published",
-   "src": "Fortune via Google News",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnpPaWtsRWxKbzJVM2l6RDhEd2RPX3VNaEplRVVWcnhkVVZSRU1xM3M3dmZQZWlTVmRoMEVZbmRvVXZzUE1OQk56R3BkQXZacFhia1g5QlFGN2JBa3JoQXp4T0oya0NtRnd5X19lakRjOGxLNDBfSVRDTWNIUm5MZEp1RDhpdzFpQnc?oc=5",
-   "video": null,
-   "expires": "2026-12-08T23:22:04.626871+00:00"
+   "expires": "2026-12-08T23:32:27.605062+00:00"
   }
  ],
  "sources": {
