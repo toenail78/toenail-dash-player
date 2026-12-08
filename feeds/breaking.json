@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-08T13:15:54.475878+00:00",
+ "updated": "2026-12-08T13:26:19.718636+00:00",
  "day_ct": "2026-12-08",
  "items": [
+  {
+   "id": "gn:CBMifEFVX3lxTE9Ba1QzTnh2U2pKcU1GNWtsaC1adjFodkVXRjd4V1M2eFN0UHl1ZldNQVZZNEN0U2dyU2QyajRLM1VINFBGRklLNWZnQV80aGh3N1VnTzZrNHJSUFlCRzZieHR0WWxOZUVVMUpUamlmb0lLaEpKOVlrRU5Xbl8",
+   "co": "xAI",
+   "tier": "today",
+   "title": "\u2018It\u2019s like a hellscape\u2019: Residents sue xAI over data center",
+   "ts": "2026-12-08T11:00:00+00:00",
+   "ts_kind": "published",
+   "src": "CNN via Google News",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ba1QzTnh2U2pKcU1GNWtsaC1adjFodkVXRjd4V1M2eFN0UHl1ZldNQVZZNEN0U2dyU2QyajRLM1VINFBGRklLNWZnQV80aGh3N1VnTzZrNHJSUFlCRzZieHR0WWxOZUVVMUpUamlmb0lLaEpKOVlrRU5Xbl8?oc=5",
+   "video": null,
+   "expires": "2026-12-08T16:26:19.718636+00:00"
+  },
   {
    "id": "gn:CBMiigFBVV95cUxQZnpPaWtsRWxKbzJVM2l6RDhEd2RPX3VNaEplRVVWcnhkVVZSRU1xM3M3dmZQZWlTVmRoMEVZbmRvVXZzUE1OQk56R3BkQXZacFhia1g5QlFGN2JBa3JoQXp4T0oya0NtRnd5X19lakRjOGxLNDBfSVRDTWNIUm5MZEp1RDhpdzFpQnc",
    "co": "Tesla",
@@ -12,7 +24,7 @@
    "src": "Fortune via Google News",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnpPaWtsRWxKbzJVM2l6RDhEd2RPX3VNaEplRVVWcnhkVVZSRU1xM3M3dmZQZWlTVmRoMEVZbmRvVXZzUE1OQk56R3BkQXZacFhia1g5QlFGN2JBa3JoQXp4T0oya0NtRnd5X19lakRjOGxLNDBfSVRDTWNIUm5MZEp1RDhpdzFpQnc?oc=5",
    "video": null,
-   "expires": "2026-12-08T16:15:54.475878+00:00"
+   "expires": "2026-12-08T16:26:19.718636+00:00"
   }
  ],
  "sources": {
@@ -27,7 +39,7 @@
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
-  "gnews:xAI": "fail",
+  "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
