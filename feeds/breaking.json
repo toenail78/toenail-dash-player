@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-08T22:46:32.147737+00:00",
+ "updated": "2026-12-08T22:51:34.890204+00:00",
  "day_ct": "2026-12-08",
- "items": [],
+ "items": [
+  {
+   "id": "gn:CBMimwFBVV95cUxNNjBYV1UzNGI5VG1HUkh1NmExR0dWTmVIMk51RkdpbUtObmg1N1JsQnpNcFlWbkdUYXNFakh2dk0zZzFGQ290OW1QZm1lSWtGUVM4d0h0cDZBQ0x4OFlhT21ER2dENlhERFI0OGdmb1pmUURpSjc0U3R6a1FRR25ZTktsY3IwNmpUU2hTVkxBWGR5UzhETTdfVDNPMA",
+   "co": "SpaceX",
+   "tier": "today",
+   "title": "Elon Musk\u2019s SpaceX Will Launch Rocket Lab\u2019s Satellites for the Space Force. Rocket Lab Just Rose 4%. Here\u2019s What It Means for a 65-Year-Old With $100,000 in Rocket Lab",
+   "ts": "2026-12-08T20:08:44+00:00",
+   "ts_kind": "published",
+   "src": "Yahoo Finance via Google News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjBYV1UzNGI5VG1HUkh1NmExR0dWTmVIMk51RkdpbUtObmg1N1JsQnpNcFlWbkdUYXNFakh2dk0zZzFGQ290OW1QZm1lSWtGUVM4d0h0cDZBQ0x4OFlhT21ER2dENlhERFI0OGdmb1pmUURpSjc0U3R6a1FRR25ZTktsY3IwNmpUU2hTVkxBWGR5UzhETTdfVDNPMA?oc=5",
+   "video": null,
+   "expires": "2026-12-09T01:51:34.890204+00:00"
+  }
+ ],
  "sources": {
   "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
@@ -12,8 +25,8 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
-  "gnews:SpaceX": "fail",
-  "gnews:Starlink": "fail",
+  "gnews:SpaceX": "ok",
+  "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
