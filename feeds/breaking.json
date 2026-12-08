@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:00:28.326923+00:00",
+ "updated": "2026-12-08T13:10:51.641634+00:00",
  "day_ct": "2026-12-08",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "CNN via Google News",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ba1QzTnh2U2pKcU1GNWtsaC1adjFodkVXRjd4V1M2eFN0UHl1ZldNQVZZNEN0U2dyU2QyajRLM1VINFBGRklLNWZnQV80aGh3N1VnTzZrNHJSUFlCRzZieHR0WWxOZUVVMUpUamlmb0lLaEpKOVlrRU5Xbl8?oc=5",
    "video": null,
-   "expires": "2026-12-08T16:00:28.326923+00:00"
+   "expires": "2026-12-08T16:10:51.641634+00:00"
   },
   {
    "id": "gn:CBMiigFBVV95cUxQZnpPaWtsRWxKbzJVM2l6RDhEd2RPX3VNaEplRVVWcnhkVVZSRU1xM3M3dmZQZWlTVmRoMEVZbmRvVXZzUE1OQk56R3BkQXZacFhia1g5QlFGN2JBa3JoQXp4T0oya0NtRnd5X19lakRjOGxLNDBfSVRDTWNIUm5MZEp1RDhpdzFpQnc",
@@ -24,7 +24,7 @@
    "src": "Fortune via Google News",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZnpPaWtsRWxKbzJVM2l6RDhEd2RPX3VNaEplRVVWcnhkVVZSRU1xM3M3dmZQZWlTVmRoMEVZbmRvVXZzUE1OQk56R3BkQXZacFhia1g5QlFGN2JBa3JoQXp4T0oya0NtRnd5X19lakRjOGxLNDBfSVRDTWNIUm5MZEp1RDhpdzFpQnc?oc=5",
    "video": null,
-   "expires": "2026-12-08T16:00:28.326923+00:00"
+   "expires": "2026-12-08T16:10:51.641634+00:00"
   }
  ],
  "sources": {
@@ -37,7 +37,7 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
-  "gnews:SpaceX": "fail",
+  "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
