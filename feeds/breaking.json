@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:51:20.790311+00:00",
+ "updated": "2026-12-08T04:01:27.329209+00:00",
  "day_ct": "2026-12-07",
  "items": [
   {
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "-vXedsRcBMI"
    },
-   "expires": "2026-12-08T06:51:20.790311+00:00"
+   "expires": "2026-12-08T07:01:27.329209+00:00"
   }
  ],
  "sources": {
@@ -34,7 +34,7 @@
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "ok",
+  "gnews:Boring Co": "fail",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
