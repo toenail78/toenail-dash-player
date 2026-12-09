@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:31:43.904606+00:00",
+ "updated": "2026-12-09T16:43:32.215402+00:00",
  "day_ct": "2026-12-09",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0FLWG0wX2RUeG9udUxiVHFzYjJZQ3dHTDNnSlJDREV6MHQ5ZUx1UFQ0SWQ1bmpfeHhfSEZpQU9tMHpsTzRYYnZlMUhQMjA4OGlTRFhCNVFtcGt0YUFkZGEtX29FeU5sMmJXTU5lTDV1TWxHUEFzUFdSSXVfaVVfQ2taY3F3dVl2YWh5dGdSWHZfOTN0cXk5U0RCZw?oc=5",
    "video": null,
-   "expires": "2026-12-09T19:31:43.904606+00:00"
+   "expires": "2026-12-09T19:43:32.215402+00:00"
   },
   {
    "id": "gn:CBMimAFBVV95cUxQUm9yb01JdzhtMTRIQV82Rm1aQ3RlU3hwSWc4X3pXTTBLX1h2NlF1VmVtQkRLcUo2Mm8td3F0TnpBN3R1cWhEUUNsWDBHakFld1lUNjZoa3duZ1VFampDQWZfTlpRMTA3RWJmSlNWdEJWUlJPNmt4ekdxTHB5RHFKZ2VITVpUczdEMHV5dmlMZTZzbGdYQnkxOA",
@@ -24,7 +24,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUm9yb01JdzhtMTRIQV82Rm1aQ3RlU3hwSWc4X3pXTTBLX1h2NlF1VmVtQkRLcUo2Mm8td3F0TnpBN3R1cWhEUUNsWDBHakFld1lUNjZoa3duZ1VFampDQWZfTlpRMTA3RWJmSlNWdEJWUlJPNmt4ekdxTHB5RHFKZ2VITVpUczdEMHV5dmlMZTZzbGdYQnkxOA?oc=5",
    "video": null,
-   "expires": "2026-12-09T19:31:43.904606+00:00"
+   "expires": "2026-12-09T19:43:32.215402+00:00"
   }
  ],
  "sources": {
@@ -38,11 +38,11 @@
   "xai_news": "ok",
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
-  "gnews:Starlink": "fail",
+  "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "fail",
+  "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
