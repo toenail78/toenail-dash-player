@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:01:24.074702+00:00",
+ "updated": "2026-12-09T19:11:51.555056+00:00",
  "day_ct": "2026-12-09",
  "items": [
   {
@@ -12,7 +12,19 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0FLWG0wX2RUeG9udUxiVHFzYjJZQ3dHTDNnSlJDREV6MHQ5ZUx1UFQ0SWQ1bmpfeHhfSEZpQU9tMHpsTzRYYnZlMUhQMjA4OGlTRFhCNVFtcGt0YUFkZGEtX29FeU5sMmJXTU5lTDV1TWxHUEFzUFdSSXVfaVVfQ2taY3F3dVl2YWh5dGdSWHZfOTN0cXk5U0RCZw?oc=5",
    "video": null,
-   "expires": "2026-12-09T22:01:24.074702+00:00"
+   "expires": "2026-12-09T22:11:51.555056+00:00"
+  },
+  {
+   "id": "gn:CBMimAFBVV95cUxQUm9yb01JdzhtMTRIQV82Rm1aQ3RlU3hwSWc4X3pXTTBLX1h2NlF1VmVtQkRLcUo2Mm8td3F0TnpBN3R1cWhEUUNsWDBHakFld1lUNjZoa3duZ1VFampDQWZfTlpRMTA3RWJmSlNWdEJWUlJPNmt4ekdxTHB5RHFKZ2VITVpUczdEMHV5dmlMZTZzbGdYQnkxOA",
+   "co": "SpaceX",
+   "tier": "today",
+   "title": "SpaceX Targets 10-Gigawatt AI Expansion, Cites Valuation Gap in Dropped Tesla Deal",
+   "ts": "2026-12-09T07:12:00+00:00",
+   "ts_kind": "published",
+   "src": "Yahoo Finance via Google News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUm9yb01JdzhtMTRIQV82Rm1aQ3RlU3hwSWc4X3pXTTBLX1h2NlF1VmVtQkRLcUo2Mm8td3F0TnpBN3R1cWhEUUNsWDBHakFld1lUNjZoa3duZ1VFampDQWZfTlpRMTA3RWJmSlNWdEJWUlJPNmt4ekdxTHB5RHFKZ2VITVpUczdEMHV5dmlMZTZzbGdYQnkxOA?oc=5",
+   "video": null,
+   "expires": "2026-12-09T22:11:51.555056+00:00"
   }
  ],
  "sources": {
@@ -25,8 +37,8 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
-  "gnews:SpaceX": "fail",
-  "gnews:Starlink": "fail",
+  "gnews:SpaceX": "ok",
+  "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
