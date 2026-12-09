@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-09T06:19:57.657457+00:00",
+ "updated": "2026-12-09T06:25:21.065151+00:00",
  "day_ct": "2026-12-09",
  "items": [],
  "sources": {
   "yt_rss:SpaceX": "fail",
   "yt_live:SpaceX": "ok",
-  "yt_rss:Tesla": "ok",
+  "yt_rss:Tesla": "fail",
   "yt_live:Tesla": "ok",
   "yt_rss:Neuralink": "ok",
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "ok",
+  "gnews:Tesla": "fail",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
-  "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "fail",
+  "gnews:Neuralink": "fail",
+  "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
