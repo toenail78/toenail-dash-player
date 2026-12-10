@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-10T15:06:45.832500+00:00",
+ "updated": "2026-12-10T15:16:52.230742+00:00",
  "day_ct": "2026-12-10",
  "items": [
   {
    "id": "gn:CBMif0FVX3lxTE9IWVRIX2NaSEZ3N0FWWkpUN2xxX2pzVHZBVXJaTHRVN1p0d19lcjZ5VEVvYU93dWZoZHFOblZLVTVDZW0tcWl1ZXpXa0ZpSUMtRmlqTlhWcmI4S3dUWVVmUHBqYWVLRzZzSUtlNmk2dGRVVDlKZThtZ2hTWmtIMWs",
    "co": "SpaceX",
-   "tier": "just",
+   "tier": "today",
    "title": "SpaceX predicts rapid increase in Starship launches",
    "ts": "2026-12-10T13:12:50+00:00",
    "ts_kind": "published",
    "src": "SpaceNews via Google News",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IWVRIX2NaSEZ3N0FWWkpUN2xxX2pzVHZBVXJaTHRVN1p0d19lcjZ5VEVvYU93dWZoZHFOblZLVTVDZW0tcWl1ZXpXa0ZpSUMtRmlqTlhWcmI4S3dUWVVmUHBqYWVLRzZzSUtlNmk2dGRVVDlKZThtZ2hTWmtIMWs?oc=5",
    "video": null,
-   "expires": "2026-12-10T18:06:45.832500+00:00"
+   "expires": "2026-12-10T18:16:52.230742+00:00"
   },
   {
    "id": "gn:CBMingFBVV95cUxOcWFac3JkYmtlLVRIZGNndFFpOXY2UDgyRTZpVk5jeGJHR2pkY2pBNkkyZk9yb1daV0c3Uk9TSGkxZ2tqVEpUNTdIU3VrM0k1VlM2emZjSTVYeUZJUHd5bGZtb2twVTVEbHFyN2cyb2tVNWRCZGZuNUwtWkNkdVZTdnFSVEFiQ0xTWjZSYUJiTUhtclZMSUE2emdXXzB3Zw",
@@ -24,7 +24,7 @@
    "src": "Business Insider via Google News",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcWFac3JkYmtlLVRIZGNndFFpOXY2UDgyRTZpVk5jeGJHR2pkY2pBNkkyZk9yb1daV0c3Uk9TSGkxZ2tqVEpUNTdIU3VrM0k1VlM2emZjSTVYeUZJUHd5bGZtb2twVTVEbHFyN2cyb2tVNWRCZGZuNUwtWkNkdVZTdnFSVEFiQ0xTWjZSYUJiTUhtclZMSUE2emdXXzB3Zw?oc=5",
    "video": null,
-   "expires": "2026-12-10T18:06:45.832500+00:00"
+   "expires": "2026-12-10T18:16:52.230742+00:00"
   },
   {
    "id": "gn:CBMieEFVX3lxTE1qTXdRanUyb3pvRGRhd0NCalRYMXZqZ0xKRkdBd0Y5ZnVtTnJ2cFFtRzlqSjd0c1Y4dmRpS2xveXZpc0F3czJyOEw3UEVLSF9VZjR5OFJmTVVjUDNPYkxERUdmd05SLUVQS2tvR01MenRNLWJPXzl3bw",
@@ -36,7 +36,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qTXdRanUyb3pvRGRhd0NCalRYMXZqZ0xKRkdBd0Y5ZnVtTnJ2cFFtRzlqSjd0c1Y4dmRpS2xveXZpc0F3czJyOEw3UEVLSF9VZjR5OFJmTVVjUDNPYkxERUdmd05SLUVQS2tvR01MenRNLWJPXzl3bw?oc=5",
    "video": null,
-   "expires": "2026-12-10T18:06:45.832500+00:00"
+   "expires": "2026-12-10T18:16:52.230742+00:00"
   }
  ],
  "sources": {
