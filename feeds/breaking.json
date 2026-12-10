@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:16:29.083617+00:00",
+ "updated": "2026-12-10T13:26:34.099146+00:00",
  "day_ct": "2026-12-10",
  "items": [
   {
@@ -12,19 +12,7 @@
    "src": "SpaceNews via Google News",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IWVRIX2NaSEZ3N0FWWkpUN2xxX2pzVHZBVXJaTHRVN1p0d19lcjZ5VEVvYU93dWZoZHFOblZLVTVDZW0tcWl1ZXpXa0ZpSUMtRmlqTlhWcmI4S3dUWVVmUHBqYWVLRzZzSUtlNmk2dGRVVDlKZThtZ2hTWmtIMWs?oc=5",
    "video": null,
-   "expires": "2026-12-10T16:16:29.083617+00:00"
-  },
-  {
-   "id": "gn:CBMingFBVV95cUxOcWFac3JkYmtlLVRIZGNndFFpOXY2UDgyRTZpVk5jeGJHR2pkY2pBNkkyZk9yb1daV0c3Uk9TSGkxZ2tqVEpUNTdIU3VrM0k1VlM2emZjSTVYeUZJUHd5bGZtb2twVTVEbHFyN2cyb2tVNWRCZGZuNUwtWkNkdVZTdnFSVEFiQ0xTWjZSYUJiTUhtclZMSUE2emdXXzB3Zw",
-   "co": "Starlink",
-   "tier": "just",
-   "title": "I flew Iberia's Airbus A321XLR narrowbody across the Atlantic. I loved the Starlink WiFi but wouldn't fly the jet again.",
-   "ts": "2026-12-10T11:22:00+00:00",
-   "ts_kind": "published",
-   "src": "Business Insider via Google News",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcWFac3JkYmtlLVRIZGNndFFpOXY2UDgyRTZpVk5jeGJHR2pkY2pBNkkyZk9yb1daV0c3Uk9TSGkxZ2tqVEpUNTdIU3VrM0k1VlM2emZjSTVYeUZJUHd5bGZtb2twVTVEbHFyN2cyb2tVNWRCZGZuNUwtWkNkdVZTdnFSVEFiQ0xTWjZSYUJiTUhtclZMSUE2emdXXzB3Zw?oc=5",
-   "video": null,
-   "expires": "2026-12-10T16:16:29.083617+00:00"
+   "expires": "2026-12-10T16:26:34.099146+00:00"
   },
   {
    "id": "ll2:8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -40,7 +28,19 @@
     "kind": "youtube",
     "id": "M0POdCgWevQ"
    },
-   "expires": "2026-12-10T16:16:29.083617+00:00"
+   "expires": "2026-12-10T16:26:34.099146+00:00"
+  },
+  {
+   "id": "gn:CBMingFBVV95cUxOcWFac3JkYmtlLVRIZGNndFFpOXY2UDgyRTZpVk5jeGJHR2pkY2pBNkkyZk9yb1daV0c3Uk9TSGkxZ2tqVEpUNTdIU3VrM0k1VlM2emZjSTVYeUZJUHd5bGZtb2twVTVEbHFyN2cyb2tVNWRCZGZuNUwtWkNkdVZTdnFSVEFiQ0xTWjZSYUJiTUhtclZMSUE2emdXXzB3Zw",
+   "co": "Starlink",
+   "tier": "today",
+   "title": "I flew Iberia's Airbus A321XLR narrowbody across the Atlantic. I loved the Starlink WiFi but wouldn't fly the jet again.",
+   "ts": "2026-12-10T11:22:00+00:00",
+   "ts_kind": "published",
+   "src": "Business Insider via Google News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcWFac3JkYmtlLVRIZGNndFFpOXY2UDgyRTZpVk5jeGJHR2pkY2pBNkkyZk9yb1daV0c3Uk9TSGkxZ2tqVEpUNTdIU3VrM0k1VlM2emZjSTVYeUZJUHd5bGZtb2twVTVEbHFyN2cyb2tVNWRCZGZuNUwtWkNkdVZTdnFSVEFiQ0xTWjZSYUJiTUhtclZMSUE2emdXXzB3Zw?oc=5",
+   "video": null,
+   "expires": "2026-12-10T16:26:34.099146+00:00"
   },
   {
    "id": "gn:CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c",
@@ -52,7 +52,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
    "video": null,
-   "expires": "2026-12-10T16:16:29.083617+00:00"
+   "expires": "2026-12-10T16:26:34.099146+00:00"
   }
  ],
  "sources": {
