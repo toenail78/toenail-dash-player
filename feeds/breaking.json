@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:26:53.726904+00:00",
+ "updated": "2026-12-10T01:31:57.014202+00:00",
  "day_ct": "2026-12-09",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Teslarati via Google News",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzB3TGRBOU1yU2Y4QkJzY1dIMTVCWE91TkJFT1E2cmJydExaUVYzYWlnUDVjR0h6czRDR0dQcEc5VW1maFIwaThCTk1BZGhVNmRiMVl4c3ZDdjVQbG1NRHBaREIzYXdHc0xJdFVUZl9MU3Y0UkZSeW5xNDVnZjAtMTR2SWlkcHNuNDFGQmtxZEE5RmllN1E?oc=5",
    "video": null,
-   "expires": "2026-12-10T04:26:53.726904+00:00"
+   "expires": "2026-12-10T04:31:57.014202+00:00"
   },
   {
    "id": "gn:CBMipAFBVV95cUxNOWt1eHRieUJiWXY1cnVYaEV3TWN4ZWJMR0JGM0NVUHhXSlpncGNUV0lZRklZYnFkNzVNdldrWjlKVzhVcXIwVWl5OGpKWkRHeGxlLXVfYW50ZThZUF92b05RbWdoTm1LSjEzTFFVWWJTRUdoSldnT3FQSnFDM2Z3bHNERE5MMzAtaHZKbmRDSFdYaVVFT1hJZlpZWnJUUEJ0d0lqSw",
@@ -24,7 +24,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOWt1eHRieUJiWXY1cnVYaEV3TWN4ZWJMR0JGM0NVUHhXSlpncGNUV0lZRklZYnFkNzVNdldrWjlKVzhVcXIwVWl5OGpKWkRHeGxlLXVfYW50ZThZUF92b05RbWdoTm1LSjEzTFFVWWJTRUdoSldnT3FQSnFDM2Z3bHNERE5MMzAtaHZKbmRDSFdYaVVFT1hJZlpZWnJUUEJ0d0lqSw?oc=5",
    "video": null,
-   "expires": "2026-12-10T04:26:53.726904+00:00"
+   "expires": "2026-12-10T04:31:57.014202+00:00"
   }
  ],
  "sources": {
@@ -38,7 +38,7 @@
   "xai_news": "ok",
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
-  "gnews:Starlink": "fail",
+  "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
