@@ -1,20 +1,7 @@
 {
- "updated": "2026-12-10T23:24:42.066275+00:00",
+ "updated": "2026-12-10T23:30:01.779555+00:00",
  "day_ct": "2026-12-10",
- "items": [
-  {
-   "id": "gn:CBMieEFVX3lxTE1qTXdRanUyb3pvRGRhd0NCalRYMXZqZ0xKRkdBd0Y5ZnVtTnJ2cFFtRzlqSjd0c1Y4dmRpS2xveXZpc0F3czJyOEw3UEVLSF9VZjR5OFJmTVVjUDNPYkxERUdmd05SLUVQS2tvR01MenRNLWJPXzl3bw",
-   "co": "Tesla",
-   "tier": "today",
-   "title": "Here Are All Of The Crazy Tricks The Tesla Roadster Just Did",
-   "ts": "2026-12-10T16:26:29+00:00",
-   "ts_kind": "published",
-   "src": "InsideEVs via Google News",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qTXdRanUyb3pvRGRhd0NCalRYMXZqZ0xKRkdBd0Y5ZnVtTnJ2cFFtRzlqSjd0c1Y4dmRpS2xveXZpc0F3czJyOEw3UEVLSF9VZjR5OFJmTVVjUDNPYkxERUdmd05SLUVQS2tvR01MenRNLWJPXzl3bw?oc=5",
-   "video": null,
-   "expires": "2026-12-11T02:24:42.066275+00:00"
-  }
- ],
+ "items": [],
  "sources": {
   "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
