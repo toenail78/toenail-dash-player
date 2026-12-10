@@ -1,23 +1,7 @@
 {
- "updated": "2026-12-10T14:06:05.449638+00:00",
+ "updated": "2026-12-10T14:16:37.878887+00:00",
  "day_ct": "2026-12-10",
  "items": [
-  {
-   "id": "ll2:8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-   "co": "SpaceX",
-   "tier": "live",
-   "label": null,
-   "title": "Falcon 9 Block 5 | NROL-53",
-   "ts": "2026-12-10T14:00:00+00:00",
-   "ts_kind": "net",
-   "src": "Launch Library 2",
-   "url": "https://www.youtube.com/watch?v=M0POdCgWevQ",
-   "video": {
-    "kind": "youtube",
-    "id": "M0POdCgWevQ"
-   },
-   "expires": "2026-12-10T14:36:05.449638+00:00"
-  },
   {
    "id": "gn:CBMif0FVX3lxTE9IWVRIX2NaSEZ3N0FWWkpUN2xxX2pzVHZBVXJaTHRVN1p0d19lcjZ5VEVvYU93dWZoZHFOblZLVTVDZW0tcWl1ZXpXa0ZpSUMtRmlqTlhWcmI4S3dUWVVmUHBqYWVLRzZzSUtlNmk2dGRVVDlKZThtZ2hTWmtIMWs",
    "co": "SpaceX",
@@ -28,7 +12,7 @@
    "src": "SpaceNews via Google News",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IWVRIX2NaSEZ3N0FWWkpUN2xxX2pzVHZBVXJaTHRVN1p0d19lcjZ5VEVvYU93dWZoZHFOblZLVTVDZW0tcWl1ZXpXa0ZpSUMtRmlqTlhWcmI4S3dUWVVmUHBqYWVLRzZzSUtlNmk2dGRVVDlKZThtZ2hTWmtIMWs?oc=5",
    "video": null,
-   "expires": "2026-12-10T17:06:05.449638+00:00"
+   "expires": "2026-12-10T17:16:37.878887+00:00"
   },
   {
    "id": "gn:CBMingFBVV95cUxOcWFac3JkYmtlLVRIZGNndFFpOXY2UDgyRTZpVk5jeGJHR2pkY2pBNkkyZk9yb1daV0c3Uk9TSGkxZ2tqVEpUNTdIU3VrM0k1VlM2emZjSTVYeUZJUHd5bGZtb2twVTVEbHFyN2cyb2tVNWRCZGZuNUwtWkNkdVZTdnFSVEFiQ0xTWjZSYUJiTUhtclZMSUE2emdXXzB3Zw",
@@ -40,7 +24,7 @@
    "src": "Business Insider via Google News",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcWFac3JkYmtlLVRIZGNndFFpOXY2UDgyRTZpVk5jeGJHR2pkY2pBNkkyZk9yb1daV0c3Uk9TSGkxZ2tqVEpUNTdIU3VrM0k1VlM2emZjSTVYeUZJUHd5bGZtb2twVTVEbHFyN2cyb2tVNWRCZGZuNUwtWkNkdVZTdnFSVEFiQ0xTWjZSYUJiTUhtclZMSUE2emdXXzB3Zw?oc=5",
    "video": null,
-   "expires": "2026-12-10T17:06:05.449638+00:00"
+   "expires": "2026-12-10T17:16:37.878887+00:00"
   },
   {
    "id": "gn:CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c",
@@ -52,7 +36,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
    "video": null,
-   "expires": "2026-12-10T17:06:05.449638+00:00"
+   "expires": "2026-12-10T17:16:37.878887+00:00"
   }
  ],
  "sources": {
@@ -62,7 +46,7 @@
   "yt_live:Tesla": "ok",
   "yt_rss:Neuralink": "ok",
   "yt_live:Neuralink": "ok",
-  "ll2": "stale",
+  "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
