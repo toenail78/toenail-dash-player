@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-10T13:01:03.337669+00:00",
+ "updated": "2026-12-10T13:11:08.876321+00:00",
  "day_ct": "2026-12-10",
  "items": [
+  {
+   "id": "gn:CBMingFBVV95cUxOcWFac3JkYmtlLVRIZGNndFFpOXY2UDgyRTZpVk5jeGJHR2pkY2pBNkkyZk9yb1daV0c3Uk9TSGkxZ2tqVEpUNTdIU3VrM0k1VlM2emZjSTVYeUZJUHd5bGZtb2twVTVEbHFyN2cyb2tVNWRCZGZuNUwtWkNkdVZTdnFSVEFiQ0xTWjZSYUJiTUhtclZMSUE2emdXXzB3Zw",
+   "co": "Starlink",
+   "tier": "just",
+   "title": "I flew Iberia's Airbus A321XLR narrowbody across the Atlantic. I loved the Starlink WiFi but wouldn't fly the jet again.",
+   "ts": "2026-12-10T11:22:00+00:00",
+   "ts_kind": "published",
+   "src": "Business Insider via Google News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcWFac3JkYmtlLVRIZGNndFFpOXY2UDgyRTZpVk5jeGJHR2pkY2pBNkkyZk9yb1daV0c3Uk9TSGkxZ2tqVEpUNTdIU3VrM0k1VlM2emZjSTVYeUZJUHd5bGZtb2twVTVEbHFyN2cyb2tVNWRCZGZuNUwtWkNkdVZTdnFSVEFiQ0xTWjZSYUJiTUhtclZMSUE2emdXXzB3Zw?oc=5",
+   "video": null,
+   "expires": "2026-12-10T16:11:08.876321+00:00"
+  },
   {
    "id": "ll2:8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
    "co": "SpaceX",
@@ -11,12 +23,12 @@
    "ts": "2026-12-10T14:00:00+00:00",
    "ts_kind": "net",
    "src": "Launch Library 2",
-   "url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq",
+   "url": "https://www.youtube.com/watch?v=M0POdCgWevQ",
    "video": {
-    "kind": "x",
-    "url": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq"
+    "kind": "youtube",
+    "id": "M0POdCgWevQ"
    },
-   "expires": "2026-12-10T16:01:03.337669+00:00"
+   "expires": "2026-12-10T16:11:08.876321+00:00"
   },
   {
    "id": "gn:CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c",
@@ -28,7 +40,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
    "video": null,
-   "expires": "2026-12-10T16:01:03.337669+00:00"
+   "expires": "2026-12-10T16:11:08.876321+00:00"
   }
  ],
  "sources": {
@@ -42,7 +54,7 @@
   "xai_news": "ok",
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
-  "gnews:Starlink": "fail",
+  "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
