@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:11:56.537303+00:00",
+ "updated": "2026-12-11T22:17:18.090304+00:00",
  "day_ct": "2026-12-11",
  "items": [
   {
@@ -16,11 +16,11 @@
     "kind": "youtube",
     "id": "wTJnX7n0Vss"
    },
-   "expires": "2026-12-12T01:11:56.537303+00:00"
+   "expires": "2026-12-12T01:17:18.090304+00:00"
   },
   {
    "id": "gn:CBMitwFBVV95cUxQelRuLS1RdGluZ0l5QWRyTE9kcHJHd0E0MF80X3BMdlpBMU9wZWNkbWZDMkJzdlFydVY1MnJtT3hza3E0X2JkMVlsUVZIekp4bGJvcmtHSENpcVdZUTZWY3ZsaERNSG9TQ1pEWlk1NzlReVBRcTM1X2tKSThVWG40bVpQMTc2VTZDYV9xZUIyY1MxQ1MwZXJnaWd3cDZwU3c2bXlKN1Jpa0dIUFpjQ2gtM2kzSTBjUjA",
-   "co": "Starlink",
+   "co": "SpaceX",
    "tier": "today",
    "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
    "ts": "2026-12-11T13:34:23+00:00",
@@ -28,7 +28,19 @@
    "src": "Ars Technica via Google News",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQelRuLS1RdGluZ0l5QWRyTE9kcHJHd0E0MF80X3BMdlpBMU9wZWNkbWZDMkJzdlFydVY1MnJtT3hza3E0X2JkMVlsUVZIekp4bGJvcmtHSENpcVdZUTZWY3ZsaERNSG9TQ1pEWlk1NzlReVBRcTM1X2tKSThVWG40bVpQMTc2VTZDYV9xZUIyY1MxQ1MwZXJnaWd3cDZwU3c2bXlKN1Jpa0dIUFpjQ2gtM2kzSTBjUjA?oc=5",
    "video": null,
-   "expires": "2026-12-12T01:11:56.537303+00:00"
+   "expires": "2026-12-12T01:17:18.090304+00:00"
+  },
+  {
+   "id": "gn:CBMid0FVX3lxTE5zRVUtNndlbWl0bW9SQkdqQmdsb292LUZJaDAweXFpUUVPZTN5cUhNelJoZUpUZ3dxTUV4T1RHVk4xdEg2amNoY3JMRFRWYXR2WEFBaVRsOVI4eXEyZllLY29zS2ZSTFExR3ltel9RdDBNWEY2U1RN",
+   "co": "Tesla",
+   "tier": "today",
+   "title": "Tesla's Megawatt Chargers Are Coming Soon. Here's Where The First Ones Will Go",
+   "ts": "2026-12-11T13:16:24+00:00",
+   "ts_kind": "published",
+   "src": "InsideEVs via Google News",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zRVUtNndlbWl0bW9SQkdqQmdsb292LUZJaDAweXFpUUVPZTN5cUhNelJoZUpUZ3dxTUV4T1RHVk4xdEg2amNoY3JMRFRWYXR2WEFBaVRsOVI4eXEyZllLY29zS2ZSTFExR3ltel9RdDBNWEY2U1RN?oc=5",
+   "video": null,
+   "expires": "2026-12-12T01:17:18.090304+00:00"
   }
  ],
  "sources": {
@@ -41,7 +53,7 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
-  "gnews:SpaceX": "fail",
+  "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
