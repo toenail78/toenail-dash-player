@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:50:44.015334+00:00",
+ "updated": "2026-12-11T03:01:26.225451+00:00",
  "day_ct": "2026-12-10",
  "items": [],
  "sources": {
@@ -17,7 +17,7 @@
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "ok",
+  "gnews:Boring Co": "fail",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
