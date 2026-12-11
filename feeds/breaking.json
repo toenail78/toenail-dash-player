@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:35:41.773452+00:00",
+ "updated": "2026-12-11T23:41:29.602546+00:00",
  "day_ct": "2026-12-11",
  "items": [
   {
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "wTJnX7n0Vss"
    },
-   "expires": "2026-12-12T02:35:41.773452+00:00"
+   "expires": "2026-12-12T02:41:29.602546+00:00"
   },
   {
    "id": "gn:CBMitwFBVV95cUxQelRuLS1RdGluZ0l5QWRyTE9kcHJHd0E0MF80X3BMdlpBMU9wZWNkbWZDMkJzdlFydVY1MnJtT3hza3E0X2JkMVlsUVZIekp4bGJvcmtHSENpcVdZUTZWY3ZsaERNSG9TQ1pEWlk1NzlReVBRcTM1X2tKSThVWG40bVpQMTc2VTZDYV9xZUIyY1MxQ1MwZXJnaWd3cDZwU3c2bXlKN1Jpa0dIUFpjQ2gtM2kzSTBjUjA",
@@ -28,7 +28,7 @@
    "src": "Ars Technica via Google News",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQelRuLS1RdGluZ0l5QWRyTE9kcHJHd0E0MF80X3BMdlpBMU9wZWNkbWZDMkJzdlFydVY1MnJtT3hza3E0X2JkMVlsUVZIekp4bGJvcmtHSENpcVdZUTZWY3ZsaERNSG9TQ1pEWlk1NzlReVBRcTM1X2tKSThVWG40bVpQMTc2VTZDYV9xZUIyY1MxQ1MwZXJnaWd3cDZwU3c2bXlKN1Jpa0dIUFpjQ2gtM2kzSTBjUjA?oc=5",
    "video": null,
-   "expires": "2026-12-12T02:35:41.773452+00:00"
+   "expires": "2026-12-12T02:41:29.602546+00:00"
   }
  ],
  "sources": {
@@ -43,10 +43,10 @@
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "fail",
   "gnews:Starlink": "ok",
-  "gnews:xAI": "ok",
-  "gnews:X": "fail",
+  "gnews:xAI": "fail",
+  "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "fail",
+  "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
