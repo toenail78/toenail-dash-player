@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T13:33:49.624969+00:00",
+ "updated": "2026-12-11T13:44:22.979826+00:00",
  "day_ct": "2026-12-11",
  "items": [
   {
    "id": "ll2:8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
    "co": "SpaceX",
-   "tier": "today",
-   "label": "UPCOMING TODAY",
+   "tier": "live",
+   "label": null,
    "title": "Falcon 9 Block 5 | NROL-53",
    "ts": "2026-12-11T14:00:00+00:00",
    "ts_kind": "net",
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "DJYyO35gLOk"
    },
-   "expires": "2026-12-11T16:33:49.624969+00:00"
+   "expires": "2026-12-11T14:14:22.979826+00:00"
   },
   {
    "id": "gn:CBMie0FVX3lxTE5WT1ZRWkNJN2xuTFBmVXNOcXBOUFJOZktPbkNKa1hkR3pvVl84OUhYWkNPMzFzbHhsakZ1eWFMaHlrVWJ3c1RrMXpVNE5NS051VnFOUjMyVjBQQTBLTkdiQVZoeXUyc0llRVpMTUYxc1p1UEdfYTFsbE9GOA",
@@ -28,7 +28,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WT1ZRWkNJN2xuTFBmVXNOcXBOUFJOZktPbkNKa1hkR3pvVl84OUhYWkNPMzFzbHhsakZ1eWFMaHlrVWJ3c1RrMXpVNE5NS051VnFOUjMyVjBQQTBLTkdiQVZoeXUyc0llRVpMTUYxc1p1UEdfYTFsbE9GOA?oc=5",
    "video": null,
-   "expires": "2026-12-11T16:33:49.624969+00:00"
+   "expires": "2026-12-11T16:44:22.979826+00:00"
   }
  ],
  "sources": {
