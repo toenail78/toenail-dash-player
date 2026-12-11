@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:06:55.724796+00:00",
+ "updated": "2026-12-11T15:11:58.379931+00:00",
  "day_ct": "2026-12-11",
  "items": [
   {
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "wTJnX7n0Vss"
    },
-   "expires": "2026-12-11T15:36:55.724796+00:00"
+   "expires": "2026-12-11T15:41:58.379931+00:00"
   },
   {
    "id": "gn:CBMie0FVX3lxTE5WT1ZRWkNJN2xuTFBmVXNOcXBOUFJOZktPbkNKa1hkR3pvVl84OUhYWkNPMzFzbHhsakZ1eWFMaHlrVWJ3c1RrMXpVNE5NS051VnFOUjMyVjBQQTBLTkdiQVZoeXUyc0llRVpMTUYxc1p1UEdfYTFsbE9GOA",
@@ -28,7 +28,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WT1ZRWkNJN2xuTFBmVXNOcXBOUFJOZktPbkNKa1hkR3pvVl84OUhYWkNPMzFzbHhsakZ1eWFMaHlrVWJ3c1RrMXpVNE5NS051VnFOUjMyVjBQQTBLTkdiQVZoeXUyc0llRVpMTUYxc1p1UEdfYTFsbE9GOA?oc=5",
    "video": null,
-   "expires": "2026-12-11T18:06:55.724796+00:00"
+   "expires": "2026-12-11T18:11:58.379931+00:00"
   }
  ],
  "sources": {
@@ -46,7 +46,7 @@
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "fail",
+  "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
