@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:46:12.376705+00:00",
+ "updated": "2026-12-11T14:51:30.561609+00:00",
  "day_ct": "2026-12-11",
  "items": [
   {
@@ -16,7 +16,19 @@
     "kind": "youtube",
     "id": "wTJnX7n0Vss"
    },
-   "expires": "2026-12-11T15:16:12.376705+00:00"
+   "expires": "2026-12-11T15:21:30.561609+00:00"
+  },
+  {
+   "id": "gn:CBMie0FVX3lxTE5WT1ZRWkNJN2xuTFBmVXNOcXBOUFJOZktPbkNKa1hkR3pvVl84OUhYWkNPMzFzbHhsakZ1eWFMaHlrVWJ3c1RrMXpVNE5NS051VnFOUjMyVjBQQTBLTkdiQVZoeXUyc0llRVpMTUYxc1p1UEdfYTFsbE9GOA",
+   "co": "Tesla",
+   "tier": "today",
+   "title": "Tesla Launches Driverless Cybercab Rides In Miami",
+   "ts": "2026-12-11T10:25:00+00:00",
+   "ts_kind": "published",
+   "src": "InsideEVs via Google News",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WT1ZRWkNJN2xuTFBmVXNOcXBOUFJOZktPbkNKa1hkR3pvVl84OUhYWkNPMzFzbHhsakZ1eWFMaHlrVWJ3c1RrMXpVNE5NS051VnFOUjMyVjBQQTBLTkdiQVZoeXUyc0llRVpMTUYxc1p1UEdfYTFsbE9GOA?oc=5",
+   "video": null,
+   "expires": "2026-12-11T17:51:30.561609+00:00"
   }
  ],
  "sources": {
@@ -28,9 +40,9 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
+  "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
-  "gnews:Starlink": "fail",
+  "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
