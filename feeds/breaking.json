@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:25:36.864633+00:00",
+ "updated": "2026-12-12T19:30:57.334346+00:00",
  "day_ct": "2026-12-12",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Teslarati via Google News",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1ROVDdkcW5EY3hQdFgxN2M1RVBrUlBZNjRCaWhXekloaTRDeEw5MFJicmp4blIzbnZXcTQ0MnJmbFpPLWt1dUhEWW9DaGZNV1Zwc3RSVHdnNjY4a3Q1R1Btb0xHTTlLaWVSaUhaZVNCbXp4bExlY0s5ZnREU2RIUFNvc0NYOXRjaVg3ZFJYMA?oc=5",
    "video": null,
-   "expires": "2026-12-12T22:25:36.864633+00:00"
+   "expires": "2026-12-12T22:30:57.334346+00:00"
   },
   {
    "id": "gn:CBMicEFVX3lxTE1ZNEQ2SWluaFdTX0txcmhhcXZkdFFONnY0WGFtMjFUOFhpTnBGd1JMNXNFQzl5Y1VmRUtUelRjUVZrYU9uMHU0VTh2Yl9FUlBOXzZtZ3k0YXk3N0xVMEk0aFVLbnk2cjJBLVZ0dm1DZkg",
@@ -24,7 +24,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZNEQ2SWluaFdTX0txcmhhcXZkdFFONnY0WGFtMjFUOFhpTnBGd1JMNXNFQzl5Y1VmRUtUelRjUVZrYU9uMHU0VTh2Yl9FUlBOXzZtZ3k0YXk3N0xVMEk0aFVLbnk2cjJBLVZ0dm1DZkg?oc=5",
    "video": null,
-   "expires": "2026-12-12T22:25:36.864633+00:00"
+   "expires": "2026-12-12T22:30:57.334346+00:00"
   }
  ],
  "sources": {
@@ -34,7 +34,7 @@
   "yt_live:Tesla": "ok",
   "yt_rss:Neuralink": "ok",
   "yt_live:Neuralink": "ok",
-  "ll2": "ok",
+  "ll2": "stale",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
