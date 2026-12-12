@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:51:37.433143+00:00",
+ "updated": "2026-12-12T00:02:02.974473+00:00",
  "day_ct": "2026-12-11",
  "items": [
   {
@@ -16,19 +16,7 @@
     "kind": "youtube",
     "id": "wTJnX7n0Vss"
    },
-   "expires": "2026-12-12T02:51:37.433143+00:00"
-  },
-  {
-   "id": "gn:CBMitwFBVV95cUxQelRuLS1RdGluZ0l5QWRyTE9kcHJHd0E0MF80X3BMdlpBMU9wZWNkbWZDMkJzdlFydVY1MnJtT3hza3E0X2JkMVlsUVZIekp4bGJvcmtHSENpcVdZUTZWY3ZsaERNSG9TQ1pEWlk1NzlReVBRcTM1X2tKSThVWG40bVpQMTc2VTZDYV9xZUIyY1MxQ1MwZXJnaWd3cDZwU3c2bXlKN1Jpa0dIUFpjQ2gtM2kzSTBjUjA",
-   "co": "Starlink",
-   "tier": "today",
-   "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
-   "ts": "2026-12-11T13:34:23+00:00",
-   "ts_kind": "published",
-   "src": "Ars Technica via Google News",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQelRuLS1RdGluZ0l5QWRyTE9kcHJHd0E0MF80X3BMdlpBMU9wZWNkbWZDMkJzdlFydVY1MnJtT3hza3E0X2JkMVlsUVZIekp4bGJvcmtHSENpcVdZUTZWY3ZsaERNSG9TQ1pEWlk1NzlReVBRcTM1X2tKSThVWG40bVpQMTc2VTZDYV9xZUIyY1MxQ1MwZXJnaWd3cDZwU3c2bXlKN1Jpa0dIUFpjQ2gtM2kzSTBjUjA?oc=5",
-   "video": null,
-   "expires": "2026-12-12T02:51:37.433143+00:00"
+   "expires": "2026-12-12T03:02:02.974473+00:00"
   }
  ],
  "sources": {
@@ -40,10 +28,10 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
+  "gnews:Tesla": "ok",
   "gnews:SpaceX": "fail",
-  "gnews:Starlink": "ok",
-  "gnews:xAI": "fail",
+  "gnews:Starlink": "fail",
+  "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
   "gnews:Boring Co": "fail",
