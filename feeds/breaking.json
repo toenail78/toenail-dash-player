@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-12T19:09:56.090833+00:00",
+ "updated": "2026-12-12T19:20:32.441413+00:00",
  "day_ct": "2026-12-12",
  "items": [
   {
    "id": "gn:CBMijwFBVV95cUxQZ1ROVDdkcW5EY3hQdFgxN2M1RVBrUlBZNjRCaWhXekloaTRDeEw5MFJicmp4blIzbnZXcTQ0MnJmbFpPLWt1dUhEWW9DaGZNV1Zwc3RSVHdnNjY4a3Q1R1Btb0xHTTlLaWVSaUhaZVNCbXp4bExlY0s5ZnREU2RIUFNvc0NYOXRjaVg3ZFJYMA",
    "co": "Boring Co",
-   "tier": "today",
+   "tier": "just",
    "title": "The Boring Company finishes the tunnel UNLV once said no to",
-   "ts": "2026-12-12T14:50:39+00:00",
+   "ts": "2026-12-12T19:07:30+00:00",
    "ts_kind": "published",
    "src": "Teslarati via Google News",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1ROVDdkcW5EY3hQdFgxN2M1RVBrUlBZNjRCaWhXekloaTRDeEw5MFJicmp4blIzbnZXcTQ0MnJmbFpPLWt1dUhEWW9DaGZNV1Zwc3RSVHdnNjY4a3Q1R1Btb0xHTTlLaWVSaUhaZVNCbXp4bExlY0s5ZnREU2RIUFNvc0NYOXRjaVg3ZFJYMA?oc=5",
    "video": null,
-   "expires": "2026-12-12T22:09:56.090833+00:00"
+   "expires": "2026-12-12T22:20:32.441413+00:00"
   },
   {
    "id": "gn:CBMicEFVX3lxTE1ZNEQ2SWluaFdTX0txcmhhcXZkdFFONnY0WGFtMjFUOFhpTnBGd1JMNXNFQzl5Y1VmRUtUelRjUVZrYU9uMHU0VTh2Yl9FUlBOXzZtZ3k0YXk3N0xVMEk0aFVLbnk2cjJBLVZ0dm1DZkg",
@@ -24,7 +24,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZNEQ2SWluaFdTX0txcmhhcXZkdFFONnY0WGFtMjFUOFhpTnBGd1JMNXNFQzl5Y1VmRUtUelRjUVZrYU9uMHU0VTh2Yl9FUlBOXzZtZ3k0YXk3N0xVMEk0aFVLbnk2cjJBLVZ0dm1DZkg?oc=5",
    "video": null,
-   "expires": "2026-12-12T22:09:56.090833+00:00"
+   "expires": "2026-12-12T22:20:32.441413+00:00"
   }
  ],
  "sources": {
