@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:52:28.538705+00:00",
+ "updated": "2026-12-12T21:57:31.202851+00:00",
  "day_ct": "2026-12-12",
  "items": [
   {
@@ -12,7 +12,19 @@
    "src": "Teslarati via Google News",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1ROVDdkcW5EY3hQdFgxN2M1RVBrUlBZNjRCaWhXekloaTRDeEw5MFJicmp4blIzbnZXcTQ0MnJmbFpPLWt1dUhEWW9DaGZNV1Zwc3RSVHdnNjY4a3Q1R1Btb0xHTTlLaWVSaUhaZVNCbXp4bExlY0s5ZnREU2RIUFNvc0NYOXRjaVg3ZFJYMA?oc=5",
    "video": null,
-   "expires": "2026-12-13T00:52:28.538705+00:00"
+   "expires": "2026-12-13T00:57:31.202851+00:00"
+  },
+  {
+   "id": "gn:CBMihAFBVV95cUxQY0paSVNoOG12dHVYWXlPbERKNFNXT2xoUFhpdTBHMTMwbzRfZjBTVVJndFVFQ0Vtd04tR3dzSGZPYk5zbkJwT0k5Wk14b1BBSUg1TEVwb0htUklaS0dMU2xxLWs5QUJnU0xZMmY4VUtzalFodk1XYlBqUUR2dTVMU1BvVE4",
+   "co": "Tesla",
+   "tier": "today",
+   "title": "Tesla Is Killing The Cybertruck To Make Room For More Robotaxis",
+   "ts": "2026-12-12T12:57:31+00:00",
+   "ts_kind": "published",
+   "src": "InsideEVs via Google News",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0paSVNoOG12dHVYWXlPbERKNFNXT2xoUFhpdTBHMTMwbzRfZjBTVVJndFVFQ0Vtd04tR3dzSGZPYk5zbkJwT0k5Wk14b1BBSUg1TEVwb0htUklaS0dMU2xxLWs5QUJnU0xZMmY4VUtzalFodk1XYlBqUUR2dTVMU1BvVE4?oc=5",
+   "video": null,
+   "expires": "2026-12-13T00:57:31.202851+00:00"
   }
  ],
  "sources": {
