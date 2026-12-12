@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:46:29.461533+00:00",
+ "updated": "2026-12-12T15:56:57.614799+00:00",
  "day_ct": "2026-12-12",
  "items": [
   {
@@ -7,12 +7,12 @@
    "co": "Boring Co",
    "tier": "just",
    "title": "The Boring Company finishes the tunnel UNLV once said no to",
-   "ts": "2026-12-12T14:48:47+00:00",
+   "ts": "2026-12-12T14:50:39+00:00",
    "ts_kind": "published",
    "src": "Teslarati via Google News",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1ROVDdkcW5EY3hQdFgxN2M1RVBrUlBZNjRCaWhXekloaTRDeEw5MFJicmp4blIzbnZXcTQ0MnJmbFpPLWt1dUhEWW9DaGZNV1Zwc3RSVHdnNjY4a3Q1R1Btb0xHTTlLaWVSaUhaZVNCbXp4bExlY0s5ZnREU2RIUFNvc0NYOXRjaVg3ZFJYMA?oc=5",
    "video": null,
-   "expires": "2026-12-12T18:46:29.461533+00:00"
+   "expires": "2026-12-12T18:56:57.614799+00:00"
   }
  ],
  "sources": {
@@ -24,7 +24,7 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
+  "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
