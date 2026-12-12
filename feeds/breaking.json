@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:46:30.141651+00:00",
+ "updated": "2026-12-12T00:56:36.364614+00:00",
  "day_ct": "2026-12-11",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQWlDWDBibFFscWpma0pzenBsTlJlQno4THJCN00zcnZZQTgxYjl6b2lVTEY4UGlwNnlHSng1M0Jpek0tbHJyNVc0eUg2SjQ4Yk5kaVM1SENBOTh3X1lGSTREUUNaMHRpOHNKc3lZdlF5d1lzNXFkX1V0ZDZFZzRFZUF2d2hYSEh2c0wtVUVYSHRmcUxmQWlrOV9B?oc=5",
    "video": null,
-   "expires": "2026-12-12T03:46:30.141651+00:00"
+   "expires": "2026-12-12T03:56:36.364614+00:00"
   },
   {
    "id": "ll2:8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
@@ -28,7 +28,7 @@
     "kind": "youtube",
     "id": "wTJnX7n0Vss"
    },
-   "expires": "2026-12-12T03:46:30.141651+00:00"
+   "expires": "2026-12-12T03:56:36.364614+00:00"
   },
   {
    "id": "gn:CBMitwFBVV95cUxQelRuLS1RdGluZ0l5QWRyTE9kcHJHd0E0MF80X3BMdlpBMU9wZWNkbWZDMkJzdlFydVY1MnJtT3hza3E0X2JkMVlsUVZIekp4bGJvcmtHSENpcVdZUTZWY3ZsaERNSG9TQ1pEWlk1NzlReVBRcTM1X2tKSThVWG40bVpQMTc2VTZDYV9xZUIyY1MxQ1MwZXJnaWd3cDZwU3c2bXlKN1Jpa0dIUFpjQ2gtM2kzSTBjUjA",
@@ -40,7 +40,7 @@
    "src": "Ars Technica via Google News",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQelRuLS1RdGluZ0l5QWRyTE9kcHJHd0E0MF80X3BMdlpBMU9wZWNkbWZDMkJzdlFydVY1MnJtT3hza3E0X2JkMVlsUVZIekp4bGJvcmtHSENpcVdZUTZWY3ZsaERNSG9TQ1pEWlk1NzlReVBRcTM1X2tKSThVWG40bVpQMTc2VTZDYV9xZUIyY1MxQ1MwZXJnaWd3cDZwU3c2bXlKN1Jpa0dIUFpjQ2gtM2kzSTBjUjA?oc=5",
    "video": null,
-   "expires": "2026-12-12T03:46:30.141651+00:00"
+   "expires": "2026-12-12T03:56:36.364614+00:00"
   }
  ],
  "sources": {
@@ -50,15 +50,15 @@
   "yt_live:Tesla": "ok",
   "yt_rss:Neuralink": "ok",
   "yt_live:Neuralink": "ok",
-  "ll2": "stale",
+  "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
-  "gnews:Neuralink": "fail",
-  "gnews:Boring Co": "fail",
+  "gnews:Neuralink": "ok",
+  "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
