@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:06:13.079596+00:00",
+ "updated": "2026-12-13T02:16:36.299119+00:00",
  "day_ct": "2026-12-12",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Teslarati via Google News",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ1ROVDdkcW5EY3hQdFgxN2M1RVBrUlBZNjRCaWhXekloaTRDeEw5MFJicmp4blIzbnZXcTQ0MnJmbFpPLWt1dUhEWW9DaGZNV1Zwc3RSVHdnNjY4a3Q1R1Btb0xHTTlLaWVSaUhaZVNCbXp4bExlY0s5ZnREU2RIUFNvc0NYOXRjaVg3ZFJYMA?oc=5",
    "video": null,
-   "expires": "2026-12-13T05:06:13.079596+00:00"
+   "expires": "2026-12-13T05:16:36.299119+00:00"
   }
  ],
  "sources": {
@@ -26,7 +26,7 @@
   "xai_news": "ok",
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
-  "gnews:Starlink": "fail",
+  "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
