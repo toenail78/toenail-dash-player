@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:32:24.180410+00:00",
+ "updated": "2026-12-16T04:37:49.258796+00:00",
  "day_ct": "2026-12-15",
  "items": [
   {
@@ -12,21 +12,7 @@
    "src": "Spaceflight Now via Google News",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNclpOd0tPSkpQWTczei1JRDMtVlctS0FLUVl0enNmOXVDZU05QnFHdkNVOUlTY3J3bV8ybS1nNzZ6dzdkRW9VcUMzQjFzYjl4UVpUVUVDRTFsWk1fR3Nmdk9nNnlIQjZMeVBmZl9EMGp0dURyN0hFdUtiZWRySExMRGdNV1RZMzlRazQ3anQta2NrazRNbUFRQ01zYi1HNm5kWXdwODcwWGRTMTJSeHlFeUxWREhuU2M?oc=5",
    "video": null,
-   "expires": "2026-12-16T07:32:24.180410+00:00"
-  },
-  {
-   "id": "yt:sEOliTf6Xg8",
-   "co": "Neuralink",
-   "tier": "today",
-   "title": "Neuralnauts | Alex",
-   "ts": "2026-12-15T19:26:31+00:00",
-   "src": "YouTube @Neuralink",
-   "url": "https://www.youtube.com/watch?v=sEOliTf6Xg8",
-   "video": {
-    "kind": "youtube",
-    "id": "sEOliTf6Xg8"
-   },
-   "expires": "2026-12-16T07:32:24.180410+00:00"
+   "expires": "2026-12-16T07:37:49.258796+00:00"
   },
   {
    "id": "gn:CBMimgFBVV95cUxOQ2NWcHlYcUJJcnBBOU91aUJQSG9EOHpKZzJKbE1uLUJpVGRhWDlDNWZRUWFPNU1saXhnRk1GUVdrZGRfZ1BScktqSUNLVHdyRVR5TEdqa3VrN3NBVzB3aHd4S2FrWmRwNGJnM09KcXI1VlR6UWxVZFhUZlFJcjVaVnNmQ1dXWVJrV1UtanVtaWluMkduM2tSU3N3",
@@ -38,15 +24,15 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ2NWcHlYcUJJcnBBOU91aUJQSG9EOHpKZzJKbE1uLUJpVGRhWDlDNWZRUWFPNU1saXhnRk1GUVdrZGRfZ1BScktqSUNLVHdyRVR5TEdqa3VrN3NBVzB3aHd4S2FrWmRwNGJnM09KcXI1VlR6UWxVZFhUZlFJcjVaVnNmQ1dXWVJrV1UtanVtaWluMkduM2tSU3N3?oc=5",
    "video": null,
-   "expires": "2026-12-16T07:32:24.180410+00:00"
+   "expires": "2026-12-16T07:37:49.258796+00:00"
   }
  ],
  "sources": {
-  "yt_rss:SpaceX": "ok",
+  "yt_rss:SpaceX": "fail",
   "yt_live:SpaceX": "ok",
-  "yt_rss:Tesla": "fail",
+  "yt_rss:Tesla": "ok",
   "yt_live:Tesla": "ok",
-  "yt_rss:Neuralink": "ok",
+  "yt_rss:Neuralink": "fail",
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
