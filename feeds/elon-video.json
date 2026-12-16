@@ -1,12 +1,34 @@
 {
- "updated": 1797456105991,
+ "updated": 1797457379634,
  "items": [
+  {
+   "id": "yt-NTvOfC_RYKg",
+   "title": "Elon Musk: You Have NO Idea What's Coming In 2027",
+   "kind": "youtube",
+   "by": "Market Nutshell and 3 more",
+   "t": 1797284579634,
+   "dur": 0,
+   "thumb": "https://i.ytimg.com/vi/NTvOfC_RYKg/hqdefault.jpg",
+   "mp4": null,
+   "url": "https://www.youtube.com/watch?v=NTvOfC_RYKg"
+  },
+  {
+   "id": "yt-4bjpNytN6Tc",
+   "title": "Elon Musk: You Have NO Idea What's Coming In The Next 10 Years",
+   "kind": "youtube",
+   "by": "Market Nutshell and 3 more",
+   "t": 1796852579634,
+   "dur": 0,
+   "thumb": "https://i.ytimg.com/vi/4bjpNytN6Tc/hqdefault.jpg",
+   "mp4": null,
+   "url": "https://www.youtube.com/watch?v=4bjpNytN6Tc"
+  },
   {
    "id": "yt-JtqP8AufO64",
    "title": "The Singularity is Here with Elon Musk",
    "kind": "youtube",
    "by": "Tim Pool Show and 3 more",
-   "t": 1796678505991,
+   "t": 1796679779634,
    "dur": 0,
    "thumb": "https://i.ytimg.com/vi/JtqP8AufO64/hqdefault.jpg",
    "mp4": null,
@@ -17,33 +39,11 @@
    "title": "Elon Musk on God, AI Worship, Optimus and Aliens In New Interview (Explained)",
    "kind": "youtube",
    "by": "Missing Dot",
-   "t": 1796505705991,
+   "t": 1796506979634,
    "dur": 0,
    "thumb": "https://i.ytimg.com/vi/8_8agwfQXas/hqdefault.jpg",
    "mp4": null,
    "url": "https://www.youtube.com/watch?v=8_8agwfQXas"
-  },
-  {
-   "id": "yt--c2zvob2TN0",
-   "title": "Elon Musk on God, AI and the Future of Humanity",
-   "kind": "youtube",
-   "by": "Tablet Magazine",
-   "t": 1796246505991,
-   "dur": 0,
-   "thumb": "https://i.ytimg.com/vi/-c2zvob2TN0/hqdefault.jpg",
-   "mp4": null,
-   "url": "https://www.youtube.com/watch?v=-c2zvob2TN0"
-  },
-  {
-   "id": "yt-C4xAHTz0o5I",
-   "title": "Elon Musk Answers Questions about God, Consciousness, AI, and Humanity",
-   "kind": "youtube",
-   "by": "Brendan Ecker",
-   "t": 1796246505991,
-   "dur": 0,
-   "thumb": "https://i.ytimg.com/vi/C4xAHTz0o5I/hqdefault.jpg",
-   "mp4": null,
-   "url": "https://www.youtube.com/watch?v=C4xAHTz0o5I"
   }
  ]
 }
