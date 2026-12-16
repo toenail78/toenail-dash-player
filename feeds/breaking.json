@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:20:53.540010+00:00",
+ "updated": "2026-12-16T13:25:58.201583+00:00",
  "day_ct": "2026-12-16",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "CNBC via Google News",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOclJKaUdBWGNHWWxmSG5fcmZMaWxKZ3pfczNDVW1HQW9teGtjWGd3VHZzUU9yRDNwaDFya1dPMXByUmF2X1BBWU82eC1XM2p1cjdSVGgwNkIwdGZZcmMzRTBTQnBMbHV6SXFENmUzUmNSajJhLXhnRVFoVEIzLUlYbUJwU01Ea1JYUzhzMDJsMElKVm1WbnkzWVJyXzdiZ0dUYjFNRF9yanJWQdIBrwFBVV95cUxQbWUxQTcxb0xqanExcURFUkhqNWExOEh3NnEzODNlUnRfMl95SFlIMDB3dEtSdEhZUGZ6UkVCVnBfbTItUmlvbU0ya0NIRHpkZzRLS3JaSWZqSHR4d1Qtd3MtYmJvUmJyNG5uOTNrRFRoMndVOXlHY0dvNTN6cjdWY2tVek94b3J4MXdYaTZxdnY2NW95ZTlmMTdsRjdOdmoyTGhlSGF6SWwtR3VLX1N3?oc=5",
    "video": null,
-   "expires": "2026-12-16T16:20:53.540010+00:00"
+   "expires": "2026-12-16T16:25:58.201583+00:00"
   },
   {
    "id": "ll2:05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -28,7 +28,19 @@
     "kind": "youtube",
     "id": "-ViTRYm3coQ"
    },
-   "expires": "2026-12-16T16:20:53.540010+00:00"
+   "expires": "2026-12-16T16:25:58.201583+00:00"
+  },
+  {
+   "id": "gn:CBMikwFBVV95cUxOOUFMUGQwZmdHT0lzTG9ZZkgzWDAyMVhubHFnZ1Y0Y0hOXzd2WHlFZWZEX3RsSmxiWE5PSGQtSHc2MVM5UjlWRklpTHpSdnBjZ2ZvMkxfVTQ0T1JKYTFfdS1GY1dORE0yNExNTkE5Nk10Q3phdUwyUHNXMTdkUVFYSG5YUHJTNm9yMWQxTng0ZzhtRkE",
+   "co": "Tesla",
+   "tier": "today",
+   "title": "\u2018More Fake News\u2019: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn",
+   "ts": "2026-12-16T11:17:56+00:00",
+   "ts_kind": "published",
+   "src": "Yahoo Finance via Google News",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOUFMUGQwZmdHT0lzTG9ZZkgzWDAyMVhubHFnZ1Y0Y0hOXzd2WHlFZWZEX3RsSmxiWE5PSGQtSHc2MVM5UjlWRklpTHpSdnBjZ2ZvMkxfVTQ0T1JKYTFfdS1GY1dORE0yNExNTkE5Nk10Q3phdUwyUHNXMTdkUVFYSG5YUHJTNm9yMWQxTng0ZzhtRkE?oc=5",
+   "video": null,
+   "expires": "2026-12-16T16:25:58.201583+00:00"
   }
  ],
  "sources": {
@@ -40,13 +52,13 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
+  "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "ok",
+  "gnews:Boring Co": "fail",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
