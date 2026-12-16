@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-16T12:02:40.246173+00:00",
+ "updated": "2026-12-16T12:13:11.215146+00:00",
  "day_ct": "2026-12-16",
  "items": [
+  {
+   "id": "gn:CBMiqgFBVV95cUxOclJKaUdBWGNHWWxmSG5fcmZMaWxKZ3pfczNDVW1HQW9teGtjWGd3VHZzUU9yRDNwaDFya1dPMXByUmF2X1BBWU82eC1XM2p1cjdSVGgwNkIwdGZZcmMzRTBTQnBMbHV6SXFENmUzUmNSajJhLXhnRVFoVEIzLUlYbUJwU01Ea1JYUzhzMDJsMElKVm1WbnkzWVJyXzdiZ0dUYjFNRF9yanJWQdIBrwFBVV95cUxQbWUxQTcxb0xqanExcURFUkhqNWExOEh3NnEzODNlUnRfMl95SFlIMDB3dEtSdEhZUGZ6UkVCVnBfbTItUmlvbU0ya0NIRHpkZzRLS3JaSWZqSHR4d1Qtd3MtYmJvUmJyNG5uOTNrRFRoMndVOXlHY0dvNTN6cjdWY2tVek94b3J4MXdYaTZxdnY2NW95ZTlmMTdsRjdOdmoyTGhlSGF6SWwtR3VLX1N3",
+   "co": "SpaceX",
+   "tier": "just",
+   "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+   "ts": "2026-12-16T12:00:01+00:00",
+   "ts_kind": "published",
+   "src": "CNBC via Google News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOclJKaUdBWGNHWWxmSG5fcmZMaWxKZ3pfczNDVW1HQW9teGtjWGd3VHZzUU9yRDNwaDFya1dPMXByUmF2X1BBWU82eC1XM2p1cjdSVGgwNkIwdGZZcmMzRTBTQnBMbHV6SXFENmUzUmNSajJhLXhnRVFoVEIzLUlYbUJwU01Ea1JYUzhzMDJsMElKVm1WbnkzWVJyXzdiZ0dUYjFNRF9yanJWQdIBrwFBVV95cUxQbWUxQTcxb0xqanExcURFUkhqNWExOEh3NnEzODNlUnRfMl95SFlIMDB3dEtSdEhZUGZ6UkVCVnBfbTItUmlvbU0ya0NIRHpkZzRLS3JaSWZqSHR4d1Qtd3MtYmJvUmJyNG5uOTNrRFRoMndVOXlHY0dvNTN6cjdWY2tVek94b3J4MXdYaTZxdnY2NW95ZTlmMTdsRjdOdmoyTGhlSGF6SWwtR3VLX1N3?oc=5",
+   "video": null,
+   "expires": "2026-12-16T15:13:11.215146+00:00"
+  },
   {
    "id": "gn:CBMimgFBVV95cUxQMVRWUnBpaTFPOU50SXhaMjBtX21qNW1fUzNsZFdtTlZSNFlCS2ZNdEtjMlB4NWVIVlJoc2FYTlpaUWxHa0MyNGtaYXFYZWttV1NjS1luTk84dEJLaWt2MG4yaS1xU3pRMFR1ckUzUHBrVFNVeVU3OTd4ckxDUzIyT0xqeGU5MF90c1FSU1BZd1EzV3F2WjE1WTVB",
    "co": "Tesla",
@@ -12,7 +24,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMVRWUnBpaTFPOU50SXhaMjBtX21qNW1fUzNsZFdtTlZSNFlCS2ZNdEtjMlB4NWVIVlJoc2FYTlpaUWxHa0MyNGtaYXFYZWttV1NjS1luTk84dEJLaWt2MG4yaS1xU3pRMFR1ckUzUHBrVFNVeVU3OTd4ckxDUzIyT0xqeGU5MF90c1FSU1BZd1EzV3F2WjE1WTVB?oc=5",
    "video": null,
-   "expires": "2026-12-16T15:02:40.246173+00:00"
+   "expires": "2026-12-16T15:13:11.215146+00:00"
   },
   {
    "id": "ll2:05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -28,7 +40,7 @@
     "kind": "youtube",
     "id": "-ViTRYm3coQ"
    },
-   "expires": "2026-12-16T15:02:40.246173+00:00"
+   "expires": "2026-12-16T15:13:11.215146+00:00"
   }
  ],
  "sources": {
