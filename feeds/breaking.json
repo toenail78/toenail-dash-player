@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-16T13:57:23.680246+00:00",
+ "updated": "2026-12-16T14:02:27.423311+00:00",
  "day_ct": "2026-12-16",
  "items": [
-  {
-   "id": "gn:CBMiqgFBVV95cUxOclJKaUdBWGNHWWxmSG5fcmZMaWxKZ3pfczNDVW1HQW9teGtjWGd3VHZzUU9yRDNwaDFya1dPMXByUmF2X1BBWU82eC1XM2p1cjdSVGgwNkIwdGZZcmMzRTBTQnBMbHV6SXFENmUzUmNSajJhLXhnRVFoVEIzLUlYbUJwU01Ea1JYUzhzMDJsMElKVm1WbnkzWVJyXzdiZ0dUYjFNRF9yanJWQdIBrwFBVV95cUxQbWUxQTcxb0xqanExcURFUkhqNWExOEh3NnEzODNlUnRfMl95SFlIMDB3dEtSdEhZUGZ6UkVCVnBfbTItUmlvbU0ya0NIRHpkZzRLS3JaSWZqSHR4d1Qtd3MtYmJvUmJyNG5uOTNrRFRoMndVOXlHY0dvNTN6cjdWY2tVek94b3J4MXdYaTZxdnY2NW95ZTlmMTdsRjdOdmoyTGhlSGF6SWwtR3VLX1N3",
-   "co": "SpaceX",
-   "tier": "just",
-   "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-   "ts": "2026-12-16T12:00:01+00:00",
-   "ts_kind": "published",
-   "src": "CNBC via Google News",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOclJKaUdBWGNHWWxmSG5fcmZMaWxKZ3pfczNDVW1HQW9teGtjWGd3VHZzUU9yRDNwaDFya1dPMXByUmF2X1BBWU82eC1XM2p1cjdSVGgwNkIwdGZZcmMzRTBTQnBMbHV6SXFENmUzUmNSajJhLXhnRVFoVEIzLUlYbUJwU01Ea1JYUzhzMDJsMElKVm1WbnkzWVJyXzdiZ0dUYjFNRF9yanJWQdIBrwFBVV95cUxQbWUxQTcxb0xqanExcURFUkhqNWExOEh3NnEzODNlUnRfMl95SFlIMDB3dEtSdEhZUGZ6UkVCVnBfbTItUmlvbU0ya0NIRHpkZzRLS3JaSWZqSHR4d1Qtd3MtYmJvUmJyNG5uOTNrRFRoMndVOXlHY0dvNTN6cjdWY2tVek94b3J4MXdYaTZxdnY2NW95ZTlmMTdsRjdOdmoyTGhlSGF6SWwtR3VLX1N3?oc=5",
-   "video": null,
-   "expires": "2026-12-16T16:57:23.680246+00:00"
-  },
   {
    "id": "ll2:05ffd064-8ad7-417e-a36c-905f046c602f",
    "co": "SpaceX",
@@ -28,7 +16,19 @@
     "kind": "youtube",
     "id": "-ViTRYm3coQ"
    },
-   "expires": "2026-12-16T16:57:23.680246+00:00"
+   "expires": "2026-12-16T17:02:27.423311+00:00"
+  },
+  {
+   "id": "gn:CBMiqgFBVV95cUxOclJKaUdBWGNHWWxmSG5fcmZMaWxKZ3pfczNDVW1HQW9teGtjWGd3VHZzUU9yRDNwaDFya1dPMXByUmF2X1BBWU82eC1XM2p1cjdSVGgwNkIwdGZZcmMzRTBTQnBMbHV6SXFENmUzUmNSajJhLXhnRVFoVEIzLUlYbUJwU01Ea1JYUzhzMDJsMElKVm1WbnkzWVJyXzdiZ0dUYjFNRF9yanJWQdIBrwFBVV95cUxQbWUxQTcxb0xqanExcURFUkhqNWExOEh3NnEzODNlUnRfMl95SFlIMDB3dEtSdEhZUGZ6UkVCVnBfbTItUmlvbU0ya0NIRHpkZzRLS3JaSWZqSHR4d1Qtd3MtYmJvUmJyNG5uOTNrRFRoMndVOXlHY0dvNTN6cjdWY2tVek94b3J4MXdYaTZxdnY2NW95ZTlmMTdsRjdOdmoyTGhlSGF6SWwtR3VLX1N3",
+   "co": "Starlink",
+   "tier": "today",
+   "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+   "ts": "2026-12-16T12:00:01+00:00",
+   "ts_kind": "published",
+   "src": "CNBC via Google News",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOclJKaUdBWGNHWWxmSG5fcmZMaWxKZ3pfczNDVW1HQW9teGtjWGd3VHZzUU9yRDNwaDFya1dPMXByUmF2X1BBWU82eC1XM2p1cjdSVGgwNkIwdGZZcmMzRTBTQnBMbHV6SXFENmUzUmNSajJhLXhnRVFoVEIzLUlYbUJwU01Ea1JYUzhzMDJsMElKVm1WbnkzWVJyXzdiZ0dUYjFNRF9yanJWQdIBrwFBVV95cUxQbWUxQTcxb0xqanExcURFUkhqNWExOEh3NnEzODNlUnRfMl95SFlIMDB3dEtSdEhZUGZ6UkVCVnBfbTItUmlvbU0ya0NIRHpkZzRLS3JaSWZqSHR4d1Qtd3MtYmJvUmJyNG5uOTNrRFRoMndVOXlHY0dvNTN6cjdWY2tVek94b3J4MXdYaTZxdnY2NW95ZTlmMTdsRjdOdmoyTGhlSGF6SWwtR3VLX1N3?oc=5",
+   "video": null,
+   "expires": "2026-12-16T17:02:27.423311+00:00"
   },
   {
    "id": "gn:CBMikwFBVV95cUxOOUFMUGQwZmdHT0lzTG9ZZkgzWDAyMVhubHFnZ1Y0Y0hOXzd2WHlFZWZEX3RsSmxiWE5PSGQtSHc2MVM5UjlWRklpTHpSdnBjZ2ZvMkxfVTQ0T1JKYTFfdS1GY1dORE0yNExNTkE5Nk10Q3phdUwyUHNXMTdkUVFYSG5YUHJTNm9yMWQxTng0ZzhtRkE",
@@ -40,7 +40,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOUFMUGQwZmdHT0lzTG9ZZkgzWDAyMVhubHFnZ1Y0Y0hOXzd2WHlFZWZEX3RsSmxiWE5PSGQtSHc2MVM5UjlWRklpTHpSdnBjZ2ZvMkxfVTQ0T1JKYTFfdS1GY1dORE0yNExNTkE5Nk10Q3phdUwyUHNXMTdkUVFYSG5YUHJTNm9yMWQxTng0ZzhtRkE?oc=5",
    "video": null,
-   "expires": "2026-12-16T16:57:23.680246+00:00"
+   "expires": "2026-12-16T17:02:27.423311+00:00"
   }
  ],
  "sources": {
@@ -53,8 +53,8 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
-  "gnews:SpaceX": "ok",
-  "gnews:Starlink": "fail",
+  "gnews:SpaceX": "fail",
+  "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
