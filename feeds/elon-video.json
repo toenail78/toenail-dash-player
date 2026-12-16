@@ -1,23 +1,12 @@
 {
- "updated": 1797108248020,
+ "updated": 1797454264955,
  "items": [
-  {
-   "id": "yt-2JLUd6GUXyc",
-   "title": "Mayor Mamdani Calls Out Elon Musk and Jeff Bezos in His Plan to Tax the Rich",
-   "kind": "youtube",
-   "by": "Pivot with Kara Swisher and Scott Galloway",
-   "t": 1797021848020,
-   "dur": 0,
-   "thumb": "https://i.ytimg.com/vi/2JLUd6GUXyc/hqdefault.jpg",
-   "mp4": null,
-   "url": "https://www.youtube.com/watch?v=2JLUd6GUXyc"
-  },
   {
    "id": "yt-JtqP8AufO64",
    "title": "The Singularity is Here with Elon Musk",
    "kind": "youtube",
    "by": "Tim Pool Show and 3 more",
-   "t": 1796676248020,
+   "t": 1796676664955,
    "dur": 0,
    "thumb": "https://i.ytimg.com/vi/JtqP8AufO64/hqdefault.jpg",
    "mp4": null,
@@ -28,7 +17,7 @@
    "title": "Elon Musk on God, AI Worship, Optimus and Aliens In New Interview (Explained)",
    "kind": "youtube",
    "by": "Missing Dot",
-   "t": 1796503448020,
+   "t": 1796503864955,
    "dur": 0,
    "thumb": "https://i.ytimg.com/vi/8_8agwfQXas/hqdefault.jpg",
    "mp4": null,
@@ -39,11 +28,22 @@
    "title": "Elon Musk on God, AI and the Future of Humanity",
    "kind": "youtube",
    "by": "Tablet Magazine",
-   "t": 1796157848020,
+   "t": 1796244664955,
    "dur": 0,
    "thumb": "https://i.ytimg.com/vi/-c2zvob2TN0/hqdefault.jpg",
    "mp4": null,
    "url": "https://www.youtube.com/watch?v=-c2zvob2TN0"
+  },
+  {
+   "id": "yt-C4xAHTz0o5I",
+   "title": "Elon Musk Answers Questions about God, Consciousness, AI, and Humanity",
+   "kind": "youtube",
+   "by": "Brendan Ecker",
+   "t": 1796244664955,
+   "dur": 0,
+   "thumb": "https://i.ytimg.com/vi/C4xAHTz0o5I/hqdefault.jpg",
+   "mp4": null,
+   "url": "https://www.youtube.com/watch?v=C4xAHTz0o5I"
   }
  ]
 }
