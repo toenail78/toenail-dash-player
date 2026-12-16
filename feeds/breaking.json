@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-16T00:20:21.593817+00:00",
+ "updated": "2026-12-16T00:25:47.636931+00:00",
  "day_ct": "2026-12-15",
  "items": [
-  {
-   "id": "gn:CBMiqAFBVV95cUxNTHZPXy1VX2VDZzdJZGJFSFlDcFRpbkxjZENtMXlqdjBja0JTUWtwd3JZOUdPdGlzVnhHajFSQkZEc09MRnB5VlZrMnJOVHFaV2RQd3pxalZYcm9HdHpXZU5IVmh1cWY3QWRqSG1ydklUN1Y5UEZXelQwODRKRFBPUVdZYXNvNnRmanRJR21MU2pGZmN5UWZNamVBSW1NalVzekkyOVpUV3E",
-   "co": "SpaceX",
-   "tier": "today",
-   "title": "SpaceX, Musk Plan Double-Tower Catch For Starship Flight 16 Mission This Weekend",
-   "ts": "2026-12-15T22:00:00+00:00",
-   "ts_kind": "published",
-   "src": "Investor's Business Daily via Google News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHZPXy1VX2VDZzdJZGJFSFlDcFRpbkxjZENtMXlqdjBja0JTUWtwd3JZOUdPdGlzVnhHajFSQkZEc09MRnB5VlZrMnJOVHFaV2RQd3pxalZYcm9HdHpXZU5IVmh1cWY3QWRqSG1ydklUN1Y5UEZXelQwODRKRFBPUVdZYXNvNnRmanRJR21MU2pGZmN5UWZNamVBSW1NalVzekkyOVpUV3E?oc=5",
-   "video": null,
-   "expires": "2026-12-16T03:20:21.593817+00:00"
-  },
   {
    "id": "yt:sEOliTf6Xg8",
    "co": "Neuralink",
@@ -26,7 +14,7 @@
     "kind": "youtube",
     "id": "sEOliTf6Xg8"
    },
-   "expires": "2026-12-16T03:20:21.593817+00:00"
+   "expires": "2026-12-16T03:25:47.636931+00:00"
   },
   {
    "id": "gn:CBMitAFBVV95cUxQQ3l5SlZqSWFWT0xHNmZBV1BTQ1BLc20xZ3ZkRlU2dXRVTjAwSEVxTFZCZkN4TldJc29vVGYyY21XOTdjV21NMVBuT05BWXhvaGZaaFZRcFRtSGJZcUx3Q0FITnFfNUJldG8yc3lyUXRCRV9NTDZGZnFaOW9FQXNCb0tOQzVJbUt1TElranFsYi1DaWtocm5MNFlETEdOcGJTaUhpWExKdzNhNy1DR0RTQmU2Sko",
@@ -38,7 +26,7 @@
    "src": "Bloomberg via Google News",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ3l5SlZqSWFWT0xHNmZBV1BTQ1BLc20xZ3ZkRlU2dXRVTjAwSEVxTFZCZkN4TldJc29vVGYyY21XOTdjV21NMVBuT05BWXhvaGZaaFZRcFRtSGJZcUx3Q0FITnFfNUJldG8yc3lyUXRCRV9NTDZGZnFaOW9FQXNCb0tOQzVJbUt1TElranFsYi1DaWtocm5MNFlETEdOcGJTaUhpWExKdzNhNy1DR0RTQmU2Sko?oc=5",
    "video": null,
-   "expires": "2026-12-16T03:20:21.593817+00:00"
+   "expires": "2026-12-16T03:25:47.636931+00:00"
   }
  ],
  "sources": {
@@ -51,7 +39,7 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
-  "gnews:SpaceX": "ok",
+  "gnews:SpaceX": "fail",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
