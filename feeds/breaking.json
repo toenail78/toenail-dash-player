@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-17T14:21:54.660876+00:00",
+ "updated": "2026-12-17T14:32:24.229139+00:00",
  "day_ct": "2026-12-17",
  "items": [
+  {
+   "id": "gn:CBMirAFBVV95cUxPeVljOUtqRFNTbXZ6ZzhEZGNKLUVqTTA3NmpFMUVOSDViNTFqZVFJYlBJWWZxVlkwMVdNYm8zZldBdGNtMS1ITFJ6UjNQU0dkbDlJaGVIaGoyYUZHcWVCN0drM0RPTmpNdHlERzZYd04zV0tsb1BaRlZlOTJVV2NSNW9EMWpwTXdDQkRySXRaXzJ1NjkxcGo2TGczc1BYdlRIRm9fZU1kamY1S05J",
+   "co": "Neuralink",
+   "tier": "today",
+   "title": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper",
+   "ts": "2026-12-17T09:43:56+00:00",
+   "ts_kind": "published",
+   "src": "Teslarati via Google News",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVljOUtqRFNTbXZ6ZzhEZGNKLUVqTTA3NmpFMUVOSDViNTFqZVFJYlBJWWZxVlkwMVdNYm8zZldBdGNtMS1ITFJ6UjNQU0dkbDlJaGVIaGoyYUZHcWVCN0drM0RPTmpNdHlERzZYd04zV0tsb1BaRlZlOTJVV2NSNW9EMWpwTXdDQkRySXRaXzJ1NjkxcGo2TGczc1BYdlRIRm9fZU1kamY1S05J?oc=5",
+   "video": null,
+   "expires": "2026-12-17T17:32:24.229139+00:00"
+  },
   {
    "id": "gn:CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c",
    "co": "Tesla",
@@ -12,7 +24,7 @@
    "src": "InsideEVs via Google News",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
    "video": null,
-   "expires": "2026-12-17T17:21:54.660876+00:00"
+   "expires": "2026-12-17T17:32:24.229139+00:00"
   },
   {
    "id": "ll2:05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -28,7 +40,7 @@
     "kind": "youtube",
     "id": "BGvEVoGb7Ck"
    },
-   "expires": "2026-12-17T17:21:54.660876+00:00"
+   "expires": "2026-12-17T17:32:24.229139+00:00"
   }
  ],
  "sources": {
@@ -45,7 +57,7 @@
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
-  "gnews:Neuralink": "fail",
+  "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
