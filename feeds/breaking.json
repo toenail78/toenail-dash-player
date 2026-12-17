@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:42:02.050422+00:00",
+ "updated": "2026-12-17T18:47:05.609717+00:00",
  "day_ct": "2026-12-17",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Teslarati via Google News",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVljOUtqRFNTbXZ6ZzhEZGNKLUVqTTA3NmpFMUVOSDViNTFqZVFJYlBJWWZxVlkwMVdNYm8zZldBdGNtMS1ITFJ6UjNQU0dkbDlJaGVIaGoyYUZHcWVCN0drM0RPTmpNdHlERzZYd04zV0tsb1BaRlZlOTJVV2NSNW9EMWpwTXdDQkRySXRaXzJ1NjkxcGo2TGczc1BYdlRIRm9fZU1kamY1S05J?oc=5",
    "video": null,
-   "expires": "2026-12-17T21:42:02.050422+00:00"
+   "expires": "2026-12-17T21:47:05.609717+00:00"
   },
   {
    "id": "ll2:05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -28,7 +28,7 @@
     "kind": "youtube",
     "id": "BGvEVoGb7Ck"
    },
-   "expires": "2026-12-17T21:42:02.050422+00:00"
+   "expires": "2026-12-17T21:47:05.609717+00:00"
   }
  ],
  "sources": {
@@ -44,7 +44,7 @@
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
-  "gnews:X": "ok",
+  "gnews:X": "fail",
   "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
