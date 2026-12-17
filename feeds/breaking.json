@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:53:28.171448+00:00",
+ "updated": "2026-12-17T06:58:31.579422+00:00",
  "day_ct": "2026-12-17",
  "items": [
   {
@@ -16,13 +16,13 @@
     "kind": "youtube",
     "id": "BGvEVoGb7Ck"
    },
-   "expires": "2026-12-17T07:23:28.171448+00:00"
+   "expires": "2026-12-17T07:28:31.579422+00:00"
   }
  ],
  "sources": {
   "yt_rss:SpaceX": "fail",
   "yt_live:SpaceX": "ok",
-  "yt_rss:Tesla": "ok",
+  "yt_rss:Tesla": "fail",
   "yt_live:Tesla": "ok",
   "yt_rss:Neuralink": "fail",
   "yt_live:Neuralink": "ok",
