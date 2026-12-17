@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-17T15:14:04.419321+00:00",
+ "updated": "2026-12-17T15:24:10.564326+00:00",
  "day_ct": "2026-12-17",
  "items": [
+  {
+   "id": "gn:CBMiwAFBVV95cUxQajZjbmFOSHh3RDFsNFlNbEpCZ2ozQ0tvMUtGMVVNNzVYa29ZRjgtSXFwOGU3aGw4N3d1MXRyUm5rN3UtbEk4eXc2NWZGd2tBMjZpQ2VZeDY3ZlBKa0ZqM09ydWtRNHgyUlZSdHBURmhUSkEwMWFBWmtqU29mMTFmTEhGZVV3YmpNVGNuMFNaZzNsVWFLdllxbVJXYjM0d3I1d2I0b1QtRGFuYy1VdnNTNlYtTHUtVkptblkxME5zOWo",
+   "co": "Tesla",
+   "tier": "just",
+   "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
+   "ts": "2026-12-17T15:14:19+00:00",
+   "ts_kind": "published",
+   "src": "Yahoo Finance via Google News",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQajZjbmFOSHh3RDFsNFlNbEpCZ2ozQ0tvMUtGMVVNNzVYa29ZRjgtSXFwOGU3aGw4N3d1MXRyUm5rN3UtbEk4eXc2NWZGd2tBMjZpQ2VZeDY3ZlBKa0ZqM09ydWtRNHgyUlZSdHBURmhUSkEwMWFBWmtqU29mMTFmTEhGZVV3YmpNVGNuMFNaZzNsVWFLdllxbVJXYjM0d3I1d2I0b1QtRGFuYy1VdnNTNlYtTHUtVkptblkxME5zOWo?oc=5",
+   "video": null,
+   "expires": "2026-12-17T18:24:10.564326+00:00"
+  },
   {
    "id": "gn:CBMirAFBVV95cUxPeVljOUtqRFNTbXZ6ZzhEZGNKLUVqTTA3NmpFMUVOSDViNTFqZVFJYlBJWWZxVlkwMVdNYm8zZldBdGNtMS1ITFJ6UjNQU0dkbDlJaGVIaGoyYUZHcWVCN0drM0RPTmpNdHlERzZYd04zV0tsb1BaRlZlOTJVV2NSNW9EMWpwTXdDQkRySXRaXzJ1NjkxcGo2TGczc1BYdlRIRm9fZU1kamY1S05J",
    "co": "Neuralink",
@@ -12,19 +24,7 @@
    "src": "Teslarati via Google News",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVljOUtqRFNTbXZ6ZzhEZGNKLUVqTTA3NmpFMUVOSDViNTFqZVFJYlBJWWZxVlkwMVdNYm8zZldBdGNtMS1ITFJ6UjNQU0dkbDlJaGVIaGoyYUZHcWVCN0drM0RPTmpNdHlERzZYd04zV0tsb1BaRlZlOTJVV2NSNW9EMWpwTXdDQkRySXRaXzJ1NjkxcGo2TGczc1BYdlRIRm9fZU1kamY1S05J?oc=5",
    "video": null,
-   "expires": "2026-12-17T18:14:04.419321+00:00"
-  },
-  {
-   "id": "gn:CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c",
-   "co": "Tesla",
-   "tier": "today",
-   "title": "Tesla Finally Breaks Its 13-Month Sales Losing Streak in Europe",
-   "ts": "2026-12-17T07:50:11+00:00",
-   "ts_kind": "published",
-   "src": "InsideEVs via Google News",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xWWljUFZ3UjRxTk9ZZFZIVTZMczdoUGpkd00tb2dwS0llVGhNaUlmWTlZVFpfaUg4SXFIS2J6a2t2Q2NPVF90aWx5NEptZ0E3VWRnNi1YTmlEbEJjN3cxcWN5bTZhZGZoeDE4RzZmRDY1YkdtZ2c?oc=5",
-   "video": null,
-   "expires": "2026-12-17T18:14:04.419321+00:00"
+   "expires": "2026-12-17T18:24:10.564326+00:00"
   },
   {
    "id": "ll2:05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -40,7 +40,7 @@
     "kind": "youtube",
     "id": "BGvEVoGb7Ck"
    },
-   "expires": "2026-12-17T18:14:04.419321+00:00"
+   "expires": "2026-12-17T18:24:10.564326+00:00"
   }
  ],
  "sources": {
