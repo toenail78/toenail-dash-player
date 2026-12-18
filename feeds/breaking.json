@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:32:28.499657+00:00",
+ "updated": "2026-12-18T13:37:31.517189+00:00",
  "day_ct": "2026-12-18",
  "items": [
   {
@@ -12,19 +12,19 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjdyTmdPbEdUU3Y4QkhyS0d5Ykoxd3dzeEhBUGNXLWNQcGhLRnNlOEs5eUlsZ18zM19GYkJfa2daRHM5dmtKNWItSUJ6Q3pPVzlWczdCTjdIZS1Hd241b0Fack9VT0VxeGh5ZERSMjFBS1FfN0ZmcElYVWZ6U2ZjMHVFU1NCYm15WENpX1gtNFQ1QXFyVHdHMg?oc=5",
    "video": null,
-   "expires": "2026-12-18T16:32:28.499657+00:00"
+   "expires": "2026-12-18T16:37:31.517189+00:00"
   },
   {
-   "id": "gn:CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn",
-   "co": "xAI",
+   "id": "gn:CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc",
+   "co": "Tesla",
    "tier": "today",
-   "title": "Lawsuit Accuses Grok Of Encouraging Gambling And Giving Suicide Instructions",
-   "ts": "2026-12-18T07:09:56+00:00",
+   "title": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
+   "ts": "2026-12-18T09:50:02+00:00",
    "ts_kind": "published",
-   "src": "Engadget via Google News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn?oc=5",
+   "src": "Yahoo Finance via Google News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc?oc=5",
    "video": null,
-   "expires": "2026-12-18T16:32:28.499657+00:00"
+   "expires": "2026-12-18T16:37:31.517189+00:00"
   }
  ],
  "sources": {
@@ -36,11 +36,11 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
+  "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
-  "gnews:xAI": "ok",
-  "gnews:X": "ok",
+  "gnews:xAI": "fail",
+  "gnews:X": "fail",
   "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
