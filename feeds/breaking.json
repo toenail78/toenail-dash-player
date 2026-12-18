@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:11:58.093969+00:00",
+ "updated": "2026-12-18T13:22:03.100247+00:00",
  "day_ct": "2026-12-18",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjdyTmdPbEdUU3Y4QkhyS0d5Ykoxd3dzeEhBUGNXLWNQcGhLRnNlOEs5eUlsZ18zM19GYkJfa2daRHM5dmtKNWItSUJ6Q3pPVzlWczdCTjdIZS1Hd241b0Fack9VT0VxeGh5ZERSMjFBS1FfN0ZmcElYVWZ6U2ZjMHVFU1NCYm15WENpX1gtNFQ1QXFyVHdHMg?oc=5",
    "video": null,
-   "expires": "2026-12-18T16:11:58.093969+00:00"
+   "expires": "2026-12-18T16:22:03.100247+00:00"
   },
   {
    "id": "gn:CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc",
@@ -24,19 +24,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc?oc=5",
    "video": null,
-   "expires": "2026-12-18T16:11:58.093969+00:00"
-  },
-  {
-   "id": "gn:CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn",
-   "co": "xAI",
-   "tier": "today",
-   "title": "Lawsuit Accuses Grok Of Encouraging Gambling And Giving Suicide Instructions",
-   "ts": "2026-12-18T07:09:56+00:00",
-   "ts_kind": "published",
-   "src": "Engadget via Google News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn?oc=5",
-   "video": null,
-   "expires": "2026-12-18T16:11:58.093969+00:00"
+   "expires": "2026-12-18T16:22:03.100247+00:00"
   }
  ],
  "sources": {
@@ -51,10 +39,10 @@
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
-  "gnews:xAI": "ok",
+  "gnews:xAI": "fail",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "fail",
+  "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
