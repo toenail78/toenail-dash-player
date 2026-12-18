@@ -1,34 +1,18 @@
 {
- "updated": "2026-12-18T05:02:07.073500+00:00",
- "day_ct": "2026-12-17",
+ "updated": "2026-12-18T07:23:41.517174+00:00",
+ "day_ct": "2026-12-18",
  "items": [
   {
-   "id": "gn:CBMirAFBVV95cUxPeVljOUtqRFNTbXZ6ZzhEZGNKLUVqTTA3NmpFMUVOSDViNTFqZVFJYlBJWWZxVlkwMVdNYm8zZldBdGNtMS1ITFJ6UjNQU0dkbDlJaGVIaGoyYUZHcWVCN0drM0RPTmpNdHlERzZYd04zV0tsb1BaRlZlOTJVV2NSNW9EMWpwTXdDQkRySXRaXzJ1NjkxcGo2TGczc1BYdlRIRm9fZU1kamY1S05J",
-   "co": "Neuralink",
-   "tier": "today",
-   "title": "This Neuralink patient moved his bed with his mind, thanks to an unexpected helper",
-   "ts": "2026-12-17T09:43:56+00:00",
+   "id": "gn:CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn",
+   "co": "xAI",
+   "tier": "just",
+   "title": "Lawsuit Accuses Grok Of Encouraging Gambling And Giving Suicide Instructions",
+   "ts": "2026-12-18T07:09:56+00:00",
    "ts_kind": "published",
-   "src": "Teslarati via Google News",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVljOUtqRFNTbXZ6ZzhEZGNKLUVqTTA3NmpFMUVOSDViNTFqZVFJYlBJWWZxVlkwMVdNYm8zZldBdGNtMS1ITFJ6UjNQU0dkbDlJaGVIaGoyYUZHcWVCN0drM0RPTmpNdHlERzZYd04zV0tsb1BaRlZlOTJVV2NSNW9EMWpwTXdDQkRySXRaXzJ1NjkxcGo2TGczc1BYdlRIRm9fZU1kamY1S05J?oc=5",
+   "src": "Engadget via Google News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn?oc=5",
    "video": null,
-   "expires": "2026-12-18T08:02:07.073500+00:00"
-  },
-  {
-   "id": "ll2:05ffd064-8ad7-417e-a36c-905f046c602f",
-   "co": "SpaceX",
-   "tier": "today",
-   "label": "SUCCESS",
-   "title": "Falcon 9 Block 5 | USSF-491",
-   "ts": "2026-12-17T06:19:16+00:00",
-   "ts_kind": "net",
-   "src": "Launch Library 2",
-   "url": "https://www.youtube.com/watch?v=BGvEVoGb7Ck",
-   "video": {
-    "kind": "youtube",
-    "id": "BGvEVoGb7Ck"
-   },
-   "expires": "2026-12-18T08:02:07.073500+00:00"
+   "expires": "2026-12-18T10:23:41.517174+00:00"
   }
  ],
  "sources": {
