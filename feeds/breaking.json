@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-18T10:39:35.655192+00:00",
+ "updated": "2026-12-18T10:44:38.402920+00:00",
  "day_ct": "2026-12-18",
- "items": [],
+ "items": [
+  {
+   "id": "gn:CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc",
+   "co": "Tesla",
+   "tier": "just",
+   "title": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
+   "ts": "2026-12-18T09:50:02+00:00",
+   "ts_kind": "published",
+   "src": "Yahoo Finance via Google News",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc?oc=5",
+   "video": null,
+   "expires": "2026-12-18T13:44:38.402920+00:00"
+  }
+ ],
  "sources": {
   "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
@@ -11,11 +24,11 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
+  "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "fail",
-  "gnews:X": "ok",
+  "gnews:X": "fail",
   "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
