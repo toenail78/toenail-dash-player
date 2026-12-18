@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T17:58:42.852943+00:00",
+ "updated": "2026-12-18T18:08:48.551542+00:00",
  "day_ct": "2026-12-18",
  "items": [
+  {
+   "id": "yt:9n2GZ1uDCSE",
+   "co": "Tesla",
+   "tier": "just",
+   "title": "Snow day errday",
+   "ts": "2026-12-18T17:51:02+00:00",
+   "src": "YouTube @Tesla",
+   "url": "https://www.youtube.com/watch?v=9n2GZ1uDCSE",
+   "video": {
+    "kind": "youtube",
+    "id": "9n2GZ1uDCSE"
+   },
+   "expires": "2026-12-18T21:08:48.551542+00:00"
+  },
   {
    "id": "gn:CBMimwFBVV95cUxQeGdaazJxb2poVFZnMy02WFItMGROaEtWcGJwcUZ6cHFIQ2ttTFdHVUN2a1M0NjhMRm9xZFpnMUc4RkNrcmR3UnFzLUstX0EzdG1IWnhhaGJxQlVRTXNlSTFVOXZ3MHFZVHhCb1pqMTMxZHY0al8wMHJuUmRLNkVUbm5WbnZtUVVBbUNZc05ueWNLZ3Ffdm90Mk0yNA",
    "co": "SpaceX",
@@ -12,7 +26,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeGdaazJxb2poVFZnMy02WFItMGROaEtWcGJwcUZ6cHFIQ2ttTFdHVUN2a1M0NjhMRm9xZFpnMUc4RkNrcmR3UnFzLUstX0EzdG1IWnhhaGJxQlVRTXNlSTFVOXZ3MHFZVHhCb1pqMTMxZHY0al8wMHJuUmRLNkVUbm5WbnZtUVVBbUNZc05ueWNLZ3Ffdm90Mk0yNA?oc=5",
    "video": null,
-   "expires": "2026-12-18T20:58:42.852943+00:00"
+   "expires": "2026-12-18T21:08:48.551542+00:00"
   },
   {
    "id": "gn:CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc",
@@ -24,7 +38,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc?oc=5",
    "video": null,
-   "expires": "2026-12-18T20:58:42.852943+00:00"
+   "expires": "2026-12-18T21:08:48.551542+00:00"
   },
   {
    "id": "gn:CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn",
@@ -36,7 +50,7 @@
    "src": "Engadget via Google News",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn?oc=5",
    "video": null,
-   "expires": "2026-12-18T20:58:42.852943+00:00"
+   "expires": "2026-12-18T21:08:48.551542+00:00"
   }
  ],
  "sources": {
