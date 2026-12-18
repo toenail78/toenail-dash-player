@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:43:13.416557+00:00",
+ "updated": "2026-12-18T17:53:18.781027+00:00",
  "day_ct": "2026-12-18",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeGdaazJxb2poVFZnMy02WFItMGROaEtWcGJwcUZ6cHFIQ2ttTFdHVUN2a1M0NjhMRm9xZFpnMUc4RkNrcmR3UnFzLUstX0EzdG1IWnhhaGJxQlVRTXNlSTFVOXZ3MHFZVHhCb1pqMTMxZHY0al8wMHJuUmRLNkVUbm5WbnZtUVVBbUNZc05ueWNLZ3Ffdm90Mk0yNA?oc=5",
    "video": null,
-   "expires": "2026-12-18T20:43:13.416557+00:00"
+   "expires": "2026-12-18T20:53:18.781027+00:00"
   },
   {
    "id": "gn:CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc",
@@ -24,7 +24,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc?oc=5",
    "video": null,
-   "expires": "2026-12-18T20:43:13.416557+00:00"
+   "expires": "2026-12-18T20:53:18.781027+00:00"
   },
   {
    "id": "gn:CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn",
@@ -36,7 +36,7 @@
    "src": "Engadget via Google News",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn?oc=5",
    "video": null,
-   "expires": "2026-12-18T20:43:13.416557+00:00"
+   "expires": "2026-12-18T20:53:18.781027+00:00"
   }
  ],
  "sources": {
@@ -53,7 +53,7 @@
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
-  "gnews:Neuralink": "fail",
+  "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
