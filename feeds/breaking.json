@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:51:25.409050+00:00",
+ "updated": "2026-12-18T17:01:44.771198+00:00",
  "day_ct": "2026-12-18",
  "items": [
   {
@@ -12,19 +12,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjdyTmdPbEdUU3Y4QkhyS0d5Ykoxd3dzeEhBUGNXLWNQcGhLRnNlOEs5eUlsZ18zM19GYkJfa2daRHM5dmtKNWItSUJ6Q3pPVzlWczdCTjdIZS1Hd241b0Fack9VT0VxeGh5ZERSMjFBS1FfN0ZmcElYVWZ6U2ZjMHVFU1NCYm15WENpX1gtNFQ1QXFyVHdHMg?oc=5",
    "video": null,
-   "expires": "2026-12-18T19:51:25.409050+00:00"
-  },
-  {
-   "id": "gn:CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc",
-   "co": "Tesla",
-   "tier": "today",
-   "title": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
-   "ts": "2026-12-18T09:50:02+00:00",
-   "ts_kind": "published",
-   "src": "Yahoo Finance via Google News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc?oc=5",
-   "video": null,
-   "expires": "2026-12-18T19:51:25.409050+00:00"
+   "expires": "2026-12-18T20:01:44.771198+00:00"
   },
   {
    "id": "gn:CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn",
@@ -36,7 +24,7 @@
    "src": "Engadget via Google News",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn?oc=5",
    "video": null,
-   "expires": "2026-12-18T19:51:25.409050+00:00"
+   "expires": "2026-12-18T20:01:44.771198+00:00"
   }
  ],
  "sources": {
@@ -48,7 +36,7 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "ok",
+  "gnews:Tesla": "fail",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
