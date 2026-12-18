@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:29:35.014675+00:00",
+ "updated": "2026-12-18T19:39:59.948077+00:00",
  "day_ct": "2026-12-18",
  "items": [
   {
@@ -14,19 +14,7 @@
     "kind": "youtube",
     "id": "9n2GZ1uDCSE"
    },
-   "expires": "2026-12-18T22:29:35.014675+00:00"
-  },
-  {
-   "id": "gn:CBMimwFBVV95cUxQeGdaazJxb2poVFZnMy02WFItMGROaEtWcGJwcUZ6cHFIQ2ttTFdHVUN2a1M0NjhMRm9xZFpnMUc4RkNrcmR3UnFzLUstX0EzdG1IWnhhaGJxQlVRTXNlSTFVOXZ3MHFZVHhCb1pqMTMxZHY0al8wMHJuUmRLNkVUbm5WbnZtUVVBbUNZc05ueWNLZ3Ffdm90Mk0yNA",
-   "co": "SpaceX",
-   "tier": "today",
-   "title": "Sidus Space's LizzieSat-4 Completes Testing, Joins LizzieSat-5 Awaiting Launch on SpaceX Bandwagon-6",
-   "ts": "2026-12-18T13:31:00+00:00",
-   "ts_kind": "published",
-   "src": "Yahoo Finance via Google News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeGdaazJxb2poVFZnMy02WFItMGROaEtWcGJwcUZ6cHFIQ2ttTFdHVUN2a1M0NjhMRm9xZFpnMUc4RkNrcmR3UnFzLUstX0EzdG1IWnhhaGJxQlVRTXNlSTFVOXZ3MHFZVHhCb1pqMTMxZHY0al8wMHJuUmRLNkVUbm5WbnZtUVVBbUNZc05ueWNLZ3Ffdm90Mk0yNA?oc=5",
-   "video": null,
-   "expires": "2026-12-18T22:29:35.014675+00:00"
+   "expires": "2026-12-18T22:39:59.948077+00:00"
   },
   {
    "id": "gn:CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc",
@@ -38,7 +26,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc?oc=5",
    "video": null,
-   "expires": "2026-12-18T22:29:35.014675+00:00"
+   "expires": "2026-12-18T22:39:59.948077+00:00"
   }
  ],
  "sources": {
@@ -53,7 +41,7 @@
   "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
-  "gnews:xAI": "ok",
+  "gnews:xAI": "fail",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
   "gnews:Boring Co": "ok",
