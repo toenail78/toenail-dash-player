@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:00:32.980022+00:00",
+ "updated": "2026-12-18T20:10:58.533963+00:00",
  "day_ct": "2026-12-18",
  "items": [
   {
@@ -14,19 +14,7 @@
     "kind": "youtube",
     "id": "9n2GZ1uDCSE"
    },
-   "expires": "2026-12-18T23:00:32.980022+00:00"
-  },
-  {
-   "id": "gn:CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc",
-   "co": "Tesla",
-   "tier": "today",
-   "title": "Tesla's Robotaxi Fleet Just Passed 1,500 Cars. Here's How Many It Needs to Justify the Stock Price.",
-   "ts": "2026-12-18T09:50:02+00:00",
-   "ts_kind": "published",
-   "src": "Yahoo Finance via Google News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYU5YRWpZZnJ2VHZ2VHRfODVGaFVESm1qaTZFZ2R6ZlJsSGJ5TlAxeTBWREM0bVg0NVJ4U0FieFRJQzYyV3hLdHlOOG5oSEl1R2YwTmFNb3lKWmJzUVpwVl9OSTRWeFdOOTJtRElvYUlqck10MnVreUhFX0FseU94dGVqdUJtdTYzUGFsU01WWFZMMEZudXp1WF9hdmRjRHc?oc=5",
-   "video": null,
-   "expires": "2026-12-18T23:00:32.980022+00:00"
+   "expires": "2026-12-18T23:10:58.533963+00:00"
   }
  ],
  "sources": {
@@ -44,7 +32,7 @@
   "gnews:xAI": "ok",
   "gnews:X": "ok",
   "gnews:Neuralink": "ok",
-  "gnews:Boring Co": "ok",
+  "gnews:Boring Co": "fail",
   "x_api": "unavailable:",
   "pinned": "ok"
  }
