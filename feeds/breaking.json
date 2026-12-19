@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:38:51.398775+00:00",
+ "updated": "2026-12-19T11:49:15.266274+00:00",
  "day_ct": "2026-12-19",
  "items": [
   {
@@ -11,12 +11,12 @@
    "ts": "2026-12-19T11:18:00+00:00",
    "ts_kind": "net",
    "src": "Launch Library 2",
-   "url": "https://www.youtube.com/watch?v=XjiPXy16CPo",
+   "url": "https://www.youtube.com/watch?v=8aPGY741lMg",
    "video": {
     "kind": "youtube",
-    "id": "XjiPXy16CPo"
+    "id": "8aPGY741lMg"
    },
-   "expires": "2026-12-19T12:08:51.398775+00:00"
+   "expires": "2026-12-19T12:19:15.266274+00:00"
   },
   {
    "id": "gn:CBMijAFBVV95cUxOOTBWdlRXdUtQTUgzc1NZbTVUcmVnMlpKckRkRUZSZFJTUkhmZ0NEdWdpSU92ZmdLbVRGZy11elhCZW1rNHF1cGQtSzYtUmdCT3Nqc2VVWEg5YkgtdzJubF83Mlo1OFZTY2VPNGtRcFRhSUFaenBaQ2c2VV8zajUzR0NHS2N5dFN3UW13Sg",
@@ -28,7 +28,7 @@
    "src": "Fortune via Google News",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOTBWdlRXdUtQTUgzc1NZbTVUcmVnMlpKckRkRUZSZFJTUkhmZ0NEdWdpSU92ZmdLbVRGZy11elhCZW1rNHF1cGQtSzYtUmdCT3Nqc2VVWEg5YkgtdzJubF83Mlo1OFZTY2VPNGtRcFRhSUFaenBaQ2c2VV8zajUzR0NHS2N5dFN3UW13Sg?oc=5",
    "video": null,
-   "expires": "2026-12-19T14:38:51.398775+00:00"
+   "expires": "2026-12-19T14:49:15.266274+00:00"
   }
  ],
  "sources": {
