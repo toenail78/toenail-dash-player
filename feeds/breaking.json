@@ -1,24 +1,26 @@
 {
- "updated": "2026-12-19T05:12:22.769053+00:00",
- "day_ct": "2026-12-18",
+ "updated": "2026-12-19T10:01:35.418884+00:00",
+ "day_ct": "2026-12-19",
  "items": [
   {
-   "id": "yt:9n2GZ1uDCSE",
-   "co": "Tesla",
-   "tier": "today",
-   "title": "Snow day errday",
-   "ts": "2026-12-18T17:51:02+00:00",
-   "src": "YouTube @Tesla",
-   "url": "https://www.youtube.com/watch?v=9n2GZ1uDCSE",
+   "id": "ll2:9b9db235-8ffb-4569-b09b-0e852ad231a0",
+   "co": "SpaceX",
+   "tier": "live",
+   "label": null,
+   "title": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+   "ts": "2026-12-19T10:52:00+00:00",
+   "ts_kind": "net",
+   "src": "Launch Library 2",
+   "url": "https://www.youtube.com/watch?v=XjiPXy16CPo",
    "video": {
     "kind": "youtube",
-    "id": "9n2GZ1uDCSE"
+    "id": "XjiPXy16CPo"
    },
-   "expires": "2026-12-19T08:12:22.769053+00:00"
+   "expires": "2026-12-19T10:31:35.418884+00:00"
   }
  ],
  "sources": {
-  "yt_rss:SpaceX": "fail",
+  "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
   "yt_rss:Tesla": "ok",
   "yt_live:Tesla": "ok",
@@ -26,12 +28,12 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "ok",
+  "gnews:Tesla": "fail",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
-  "gnews:Neuralink": "ok",
+  "gnews:Neuralink": "fail",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
