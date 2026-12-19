@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:59:37.707234+00:00",
+ "updated": "2026-12-19T05:12:22.769053+00:00",
  "day_ct": "2026-12-18",
  "items": [
   {
@@ -14,11 +14,11 @@
     "kind": "youtube",
     "id": "9n2GZ1uDCSE"
    },
-   "expires": "2026-12-19T07:59:37.707234+00:00"
+   "expires": "2026-12-19T08:12:22.769053+00:00"
   }
  ],
  "sources": {
-  "yt_rss:SpaceX": "ok",
+  "yt_rss:SpaceX": "fail",
   "yt_live:SpaceX": "ok",
   "yt_rss:Tesla": "ok",
   "yt_live:Tesla": "ok",
