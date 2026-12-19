@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:12:04.778384+00:00",
+ "updated": "2026-12-19T10:17:07.281434+00:00",
  "day_ct": "2026-12-19",
  "items": [
   {
@@ -16,7 +16,7 @@
     "kind": "youtube",
     "id": "XjiPXy16CPo"
    },
-   "expires": "2026-12-19T10:42:04.778384+00:00"
+   "expires": "2026-12-19T10:47:07.281434+00:00"
   }
  ],
  "sources": {
@@ -28,7 +28,7 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
+  "gnews:Tesla": "ok",
   "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
