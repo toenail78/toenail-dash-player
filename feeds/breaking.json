@@ -1,26 +1,34 @@
 {
- "updated": "2026-12-19T19:10:56.838173+00:00",
- "day_ct": "2026-12-19",
+ "updated": "2026-12-24T21:52:09.120237+00:00",
+ "day_ct": "2026-12-24",
  "items": [
   {
-   "id": "ll2:9b9db235-8ffb-4569-b09b-0e852ad231a0",
+   "id": "gn:CBMibkFVX3lxTE5uZkVydDJrVDZNbF9BRWVfV0NGalY3ZTAtZ3g5YjRsWlYxNXlkaTFlYzhIOVY3ZXN2bXdPSkh3Tl9hUVlfME9sTllKcEd0eVljZ0xlSzRpR0laQVNyY2MzRl8wRDhza3ZQR1FQU1B3",
+   "co": "Tesla",
+   "tier": "just",
+   "title": "4 New Tesla Models Making Their Debut In 2027",
+   "ts": "2026-12-24T21:00:00+00:00",
+   "ts_kind": "published",
+   "src": "Engadget via Google News",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZkVydDJrVDZNbF9BRWVfV0NGalY3ZTAtZ3g5YjRsWlYxNXlkaTFlYzhIOVY3ZXN2bXdPSkh3Tl9hUVlfME9sTllKcEd0eVljZ0xlSzRpR0laQVNyY2MzRl8wRDhza3ZQR1FQU1B3?oc=5",
+   "video": null,
+   "expires": "2026-12-25T00:52:09.120237+00:00"
+  },
+  {
+   "id": "gn:CBMingFBVV95cUxQV1JXUUUybUV0aTYzNE8zQjZYMERmZk1SWE9VRFIyWFNWeVFFQVBVSDlCWWl0NF84b3FWa3pBVjhzUnduckdXbXM0OVpKcExER0NUZTJKZ2RBX0haeE02a2VqNXFRbGwzak5vMklMOVFScUJfSWgydTlZSkhQOUU1cE5xdVlxTmhIRGdzZDZDQWpCOHkwQW1hWEIzT3JCQQ",
    "co": "SpaceX",
    "tier": "today",
-   "label": "SUCCESS",
-   "title": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
-   "ts": "2026-12-19T11:18:00+00:00",
-   "ts_kind": "net",
-   "src": "Launch Library 2",
-   "url": "https://www.youtube.com/watch?v=8aPGY741lMg",
-   "video": {
-    "kind": "youtube",
-    "id": "8aPGY741lMg"
-   },
-   "expires": "2026-12-19T22:10:56.838173+00:00"
+   "title": "William Blair Backs SpaceX Stock After First Full Starship Recovery",
+   "ts": "2026-12-24T19:17:38+00:00",
+   "ts_kind": "published",
+   "src": "Yahoo Finance via Google News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1JXUUUybUV0aTYzNE8zQjZYMERmZk1SWE9VRFIyWFNWeVFFQVBVSDlCWWl0NF84b3FWa3pBVjhzUnduckdXbXM0OVpKcExER0NUZTJKZ2RBX0haeE02a2VqNXFRbGwzak5vMklMOVFScUJfSWgydTlZSkhQOUU1cE5xdVlxTmhIRGdzZDZDQWpCOHkwQW1hWEIzT3JCQQ?oc=5",
+   "video": null,
+   "expires": "2026-12-25T00:52:09.120237+00:00"
   }
  ],
  "sources": {
-  "yt_rss:SpaceX": "fail",
+  "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
   "yt_rss:Tesla": "ok",
   "yt_live:Tesla": "ok",
