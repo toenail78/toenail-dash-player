@@ -1,7 +1,32 @@
 {
- "updated": "2026-12-25T01:01:02.431615+00:00",
+ "updated": "2026-12-25T01:06:06.984083+00:00",
  "day_ct": "2026-12-24",
- "items": [],
+ "items": [
+  {
+   "id": "gn:CBMibkFVX3lxTE5uZkVydDJrVDZNbF9BRWVfV0NGalY3ZTAtZ3g5YjRsWlYxNXlkaTFlYzhIOVY3ZXN2bXdPSkh3Tl9hUVlfME9sTllKcEd0eVljZ0xlSzRpR0laQVNyY2MzRl8wRDhza3ZQR1FQU1B3",
+   "co": "Tesla",
+   "tier": "today",
+   "title": "4 New Tesla Models Making Their Debut In 2027",
+   "ts": "2026-12-24T21:00:00+00:00",
+   "ts_kind": "published",
+   "src": "Engadget via Google News",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZkVydDJrVDZNbF9BRWVfV0NGalY3ZTAtZ3g5YjRsWlYxNXlkaTFlYzhIOVY3ZXN2bXdPSkh3Tl9hUVlfME9sTllKcEd0eVljZ0xlSzRpR0laQVNyY2MzRl8wRDhza3ZQR1FQU1B3?oc=5",
+   "video": null,
+   "expires": "2026-12-25T04:06:06.984083+00:00"
+  },
+  {
+   "id": "gn:CBMingFBVV95cUxQV1JXUUUybUV0aTYzNE8zQjZYMERmZk1SWE9VRFIyWFNWeVFFQVBVSDlCWWl0NF84b3FWa3pBVjhzUnduckdXbXM0OVpKcExER0NUZTJKZ2RBX0haeE02a2VqNXFRbGwzak5vMklMOVFScUJfSWgydTlZSkhQOUU1cE5xdVlxTmhIRGdzZDZDQWpCOHkwQW1hWEIzT3JCQQ",
+   "co": "SpaceX",
+   "tier": "today",
+   "title": "William Blair Backs SpaceX Stock After First Full Starship Recovery",
+   "ts": "2026-12-24T19:17:38+00:00",
+   "ts_kind": "published",
+   "src": "Yahoo Finance via Google News",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1JXUUUybUV0aTYzNE8zQjZYMERmZk1SWE9VRFIyWFNWeVFFQVBVSDlCWWl0NF84b3FWa3pBVjhzUnduckdXbXM0OVpKcExER0NUZTJKZ2RBX0haeE02a2VqNXFRbGwzak5vMklMOVFScUJfSWgydTlZSkhQOUU1cE5xdVlxTmhIRGdzZDZDQWpCOHkwQW1hWEIzT3JCQQ?oc=5",
+   "video": null,
+   "expires": "2026-12-25T04:06:06.984083+00:00"
+  }
+ ],
  "sources": {
   "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
@@ -11,12 +36,12 @@
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
-  "gnews:Tesla": "fail",
-  "gnews:SpaceX": "fail",
+  "gnews:Tesla": "ok",
+  "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
-  "gnews:Neuralink": "ok",
+  "gnews:Neuralink": "fail",
   "gnews:Boring Co": "ok",
   "x_api": "unavailable:",
   "pinned": "ok"
