@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T06:00:20.513330+00:00",
+ "updated": "2026-12-25T06:15:54.377704+00:00",
  "day_ct": "2026-12-25",
  "items": [],
  "sources": {
-  "yt_rss:SpaceX": "fail",
+  "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
-  "yt_rss:Tesla": "ok",
+  "yt_rss:Tesla": "fail",
   "yt_live:Tesla": "ok",
   "yt_rss:Neuralink": "fail",
   "yt_live:Neuralink": "ok",
