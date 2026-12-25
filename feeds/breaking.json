@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:06:04.291128+00:00",
+ "updated": "2026-12-25T03:11:09.158100+00:00",
  "day_ct": "2026-12-24",
  "items": [
   {
@@ -12,7 +12,7 @@
    "src": "Engadget via Google News",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5uZkVydDJrVDZNbF9BRWVfV0NGalY3ZTAtZ3g5YjRsWlYxNXlkaTFlYzhIOVY3ZXN2bXdPSkh3Tl9hUVlfME9sTllKcEd0eVljZ0xlSzRpR0laQVNyY2MzRl8wRDhza3ZQR1FQU1B3?oc=5",
    "video": null,
-   "expires": "2026-12-25T06:06:04.291128+00:00"
+   "expires": "2026-12-25T06:11:09.158100+00:00"
   },
   {
    "id": "gn:CBMimwFBVV95cUxQOVFUT1RSTDV6UnlPdUp3a0FHWjZoVlk1cy05dUUyOXVGQTZVdnNnZ3ozMzdXUFlmbXdOamEybnRScXNDMzlSMUtlRHYtNXA2elNJTXVFbXNTbDFuRDYyYVJENU5XT0lqdEVmZGs0djRDRmtvTjdzLU5MWGN6OHdvUWpiTWNiLXdvNURWZl93aHFpbGZqNEJnUDMzaw",
@@ -24,7 +24,7 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOVFUT1RSTDV6UnlPdUp3a0FHWjZoVlk1cy05dUUyOXVGQTZVdnNnZ3ozMzdXUFlmbXdOamEybnRScXNDMzlSMUtlRHYtNXA2elNJTXVFbXNTbDFuRDYyYVJENU5XT0lqdEVmZGs0djRDRmtvTjdzLU5MWGN6OHdvUWpiTWNiLXdvNURWZl93aHFpbGZqNEJnUDMzaw?oc=5",
    "video": null,
-   "expires": "2026-12-25T06:06:04.291128+00:00"
+   "expires": "2026-12-25T06:11:09.158100+00:00"
   },
   {
    "id": "gn:CBMingFBVV95cUxQV1JXUUUybUV0aTYzNE8zQjZYMERmZk1SWE9VRFIyWFNWeVFFQVBVSDlCWWl0NF84b3FWa3pBVjhzUnduckdXbXM0OVpKcExER0NUZTJKZ2RBX0haeE02a2VqNXFRbGwzak5vMklMOVFScUJfSWgydTlZSkhQOUU1cE5xdVlxTmhIRGdzZDZDQWpCOHkwQW1hWEIzT3JCQQ",
@@ -36,15 +36,15 @@
    "src": "Yahoo Finance via Google News",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1JXUUUybUV0aTYzNE8zQjZYMERmZk1SWE9VRFIyWFNWeVFFQVBVSDlCWWl0NF84b3FWa3pBVjhzUnduckdXbXM0OVpKcExER0NUZTJKZ2RBX0haeE02a2VqNXFRbGwzak5vMklMOVFScUJfSWgydTlZSkhQOUU1cE5xdVlxTmhIRGdzZDZDQWpCOHkwQW1hWEIzT3JCQQ?oc=5",
    "video": null,
-   "expires": "2026-12-25T06:06:04.291128+00:00"
+   "expires": "2026-12-25T06:11:09.158100+00:00"
   }
  ],
  "sources": {
   "yt_rss:SpaceX": "ok",
   "yt_live:SpaceX": "ok",
-  "yt_rss:Tesla": "fail",
+  "yt_rss:Tesla": "ok",
   "yt_live:Tesla": "ok",
-  "yt_rss:Neuralink": "fail",
+  "yt_rss:Neuralink": "ok",
   "yt_live:Neuralink": "ok",
   "ll2": "ok",
   "xai_news": "ok",
