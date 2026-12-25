@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T06:31:23.956979+00:00",
+ "updated": "2026-12-25T06:36:45.831769+00:00",
  "day_ct": "2026-12-25",
  "items": [],
  "sources": {
-  "yt_rss:SpaceX": "ok",
+  "yt_rss:SpaceX": "fail",
   "yt_live:SpaceX": "ok",
   "yt_rss:Tesla": "fail",
   "yt_live:Tesla": "ok",
@@ -12,7 +12,7 @@
   "ll2": "ok",
   "xai_news": "ok",
   "gnews:Tesla": "ok",
-  "gnews:SpaceX": "fail",
+  "gnews:SpaceX": "ok",
   "gnews:Starlink": "ok",
   "gnews:xAI": "ok",
   "gnews:X": "ok",
