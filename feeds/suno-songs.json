@@ -1,0 +1,25 @@
+{
+  "updated_at": "2026-12-25T21:53:55-06:00",
+  "profile_url": "https://suno.com/@toenailx",
+  "library_url": "https://suno.com/me",
+  "songs": [
+    {
+      "id": "7fa20e8b-9587-46f9-b8af-750e0288d10c",
+      "title": "Talk to Grok Bot (Ep. 1)",
+      "duration": "2:43",
+      "url": "https://suno.com/song/7fa20e8b-9587-46f9-b8af-750e0288d10c"
+    },
+    {
+      "id": "3b77d97a-1617-4162-a81c-e1e500e1e63f",
+      "title": "Ask It, Flip It, Make It Real (Kids Ep. 2)",
+      "duration": "2:51",
+      "url": "https://suno.com/song/3b77d97a-1617-4162-a81c-e1e500e1e63f"
+    },
+    {
+      "id": "9ff0cd78-929e-4e35-8a54-c8fc331a98f8",
+      "title": "Make It Work While You Sleep (Adults Ep. 1)",
+      "duration": "3:46",
+      "url": "https://suno.com/song/9ff0cd78-929e-4e35-8a54-c8fc331a98f8"
+    }
+  ]
+}
